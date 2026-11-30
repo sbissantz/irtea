@@ -50,7 +50,7 @@ loglik_hand <- function(theta, x, beta) log(lik_hand(theta, x, beta))
 
 {{< include _revision-note.qmd >}}
 
-In diesem Kapitel üben Sie das Rasch-Modell [@moosbrugger2020]. Sie berechnen von Hand Lösungswahrscheinlichkeiten, Likelihoods und die Testinformation für einen Test aus vier Items mit bekannten Itemparametern. In @exr-rasch-r schätzen Sie das Modell in R für einen echten Datensatz und interpretieren den Output.
+In diesem Kapitel üben Sie das Rasch-Modell [@moosbrugger2020]. Sie berechnen von Hand Lösungswahrscheinlichkeiten, Likelihoods und die Testinformation für einen Test aus vier Items mit bekannten Itemparametern. In @exr-rasch-r sehen Sie, wie das Modell in R für einen echten Datensatz geschätzt werden kann, und lernen, den Output zu interpretieren.
 
 ::: {#exr-rasch-basics}
 ## Lösungswahrscheinlichkeiten
@@ -142,7 +142,7 @@ b. Warum passen die beiden anderen Grafiken nicht?
 ::: {#exr-rasch-likelihood}
 ## Likelihood eines Antwortmusters
 
-Vier Personen haben den Test (@tbl-rasch-b1) bearbeitet (1 = gelöst, 0 = nicht gelöst):
+Vier Personen haben den Test aus @tbl-rasch-b1 ($\beta_j = `r paste(fmt(b1), collapse = ", ")`$) bearbeitet (1 = gelöst, 0 = nicht gelöst):
 
 | Person | Item 1 | Item 2 | Item 3 | Item 4 | Summenwert |
 |---|---:|---:|---:|---:|---:|
@@ -159,27 +159,19 @@ Betrachten Sie das Antwortmuster von Person D, $\mathbf{u} = (`r paste(pattern, 
 |---|---:|---:|---:|---:|
 | $P_j(0)$ | $`r fmt(p_hand(0, b1[1]))`$ | $`r fmt(p_hand(0, b1[2]))`$ | $`r fmt(p_hand(0, b1[3]))`$ | $`r fmt(p_hand(0, b1[4]))`$ |
 
+a. Berechnen Sie die Likelihood $L(0)$ und die Log-Likelihood $\ell(0)$ für das Muster von Person D.
+
 ::: {.callout-note title="Hinweis" collapse="true"}
 $$
 L(\theta_i) = \prod_{j=1}^{m} P_j(\theta_i)^{u_{ij}} \bigl(1 - P_j(\theta_i)\bigr)^{1 - u_{ij}}
 $$
 
 $$
-\begin{aligned}
-\ell(\theta_i) &= \ln L(\theta_i) \\
-&= \sum_{j=1}^{m} \Bigl[u_{ij} \ln P_j(\theta_i) \\
-&\qquad + (1 - u_{ij}) \ln\bigl(1 - P_j(\theta_i)\bigr)\Bigr]
-\end{aligned}
+\ell(\theta_i) = \sum_{j=1}^{m} \Bigl[u_{ij} \ln P_j(\theta_i) + (1 - u_{ij}) \ln\bigl(1 - P_j(\theta_i)\bigr)\Bigr]
 $$
 
-- $i$: Person, $j$: Item, $m$: Anzahl der Items (hier $m = 4$)
-- $u_{ij}$: Antwort von Person $i$ auf Item $j$ (1 = gelöst, 0 = nicht gelöst)
-- $P_j(\theta_i)$: Wahrscheinlichkeit, dass eine Person mit der Fähigkeit $\theta_i$ Item $j$ löst
-
-Für ein gelöstes Item geht $P_j(\theta_i)$ ein, für ein nicht gelöstes $1 - P_j(\theta_i)$.
+$\ell(\theta_i) = \ln L(\theta_i)$ ist die Log-Likelihood. Dabei steht $i$ für die Person, $j$ für das Item und $m$ für die Anzahl der Items (hier $m = 4$); $u_{ij}$ ist die Antwort von Person $i$ auf Item $j$ (1 = gelöst, 0 = nicht gelöst). Für ein gelöstes Item geht also $P_j(\theta_i)$ ein, für ein nicht gelöstes $1 - P_j(\theta_i)$.
 :::
-
-a. Berechnen Sie die Likelihood $L(0)$ und die Log-Likelihood $\ell(0)$ für das Muster von Person D.
 
 ::: {.callout-tip title="Lösung" collapse="true"}
 $L(0) = `r fmt4(lik_hand(0, pattern, b1))`$, $\ell(0) = `r fmt(loglik_hand(0, pattern, b1))`$
@@ -191,10 +183,10 @@ b. Warum maximiert man in der Praxis meist die Log-Likelihood $\ell(\theta)$ sta
 $L(\theta)$ wird bei vielen Items extrem klein; $\ell(\theta)$ ist eine Summe, lässt sich stabil berechnen und hat ihr Maximum an derselben Stelle.
 :::
 
-c. Ist $L(-1)$ für dasselbe Muster größer oder kleiner als $L(0)$? Begründen Sie Ihre Antwort, ohne zu rechnen.
+c. Ist $L(-3)$ für dasselbe Muster größer oder kleiner als $L(0)$? Begründen Sie Ihre Antwort, ohne zu rechnen.
 
 ::: {.callout-tip title="Lösung" collapse="true"}
-Kleiner ($L(-1) = `r fmt4(lik_hand(-1, pattern, b1))`$): Person D hat drei Items gelöst, bei $\theta = -1$ erwartet man nur `r fmt(sum(p_hand(-1, b1)))` gelöste Items.
+Kleiner: Person D hat drei von vier Items gelöst, darunter die beiden schwersten. Eine Person mit so geringer Fähigkeit würde die meisten Items nicht lösen; das Muster passt deshalb noch schlechter zu $\theta = -3$ als zu $\theta = 0$.
 :::
 
 d. Welche der vier Personen erhalten im Rasch-Modell denselben Schätzwert $\hat{\theta}$? Begründen Sie Ihre Antwort.
@@ -213,7 +205,7 @@ A und B sowie C und D: Sie haben denselben Summenwert, und der ist im Rasch-Mode
 n_persons <- nrow(raven)
 ```
 
-Die Advanced Progressive Matrices von Raven sind ein sprachfreier Test des schlussfolgernden Denkens: Jede Aufgabe zeigt ein Muster aus Figuren, in dem ein Feld fehlt, und die Person wählt unter mehreren Antworten das passende Feld aus. @wicherts2012 haben die Daten von `r n_persons` Psychologiestudierenden veröffentlicht, die die Aufgaben 1 bis 33 dieses Tests bearbeitet haben. Sie stehen im Paket `irtea` als Datensatz `raven` bereit: Die Spalten `rav1` bis `rav33` enthalten die Antworten (1 = gelöst, 0 = nicht gelöst). Das Rasch-Modell wird mit dem Paket mirt geschätzt [@chalmers2012].
+Die Advanced Progressive Matrices von Raven sind ein sprachfreier Test des schlussfolgernden Denkens: Jede Aufgabe zeigt ein Muster aus Figuren, in dem ein Feld fehlt, und die Person wählt unter mehreren Antworten das passende Feld aus. @wicherts2012 haben die Daten von `r n_persons` Psychologiestudierenden veröffentlicht, die die Aufgaben 1 bis 33 dieses Tests bearbeitet haben. Sie stehen im Paket `irtea` als Datensatz `raven` bereit: Die Spalten `rav1` bis `rav33` stehen für die 33 Aufgaben und enthalten die Antworten (1 = gelöst, 0 = nicht gelöst). Das Rasch-Modell wird mit dem Paket mirt geschätzt [@chalmers2012].
 
 ```{r}
 #| label: raven-sum-scores
@@ -398,6 +390,8 @@ Nur eingeschränkt: Zwischen `r gap_low` ($\beta = `r fmt(max(below_hard))`$) un
 Die folgenden Aufgaben beziehen sich wieder auf die vier Items aus @tbl-rasch-b1 ($\beta_j = `r paste(fmt(b1), collapse = ", ")`$). Die Iteminformation $I_j(\theta)$ gibt an, wie genau Item $j$ Personen mit der Fähigkeit $\theta$ misst; die Testinformation $I(\theta)$ ist die Summe der Iteminformationen.
 
 ::: {.callout-note title="Hinweis" collapse="true"}
+Im Rasch-Modell gilt für die Iteminformation (in anderen Modellen, z. B. dem 2PL-Modell, sieht die Formel anders aus):
+
 $$
 I_j(\theta) = P_j(\theta) \cdot \bigl(1 - P_j(\theta)\bigr), \qquad I(\theta) = \sum_{j=1}^{m} I_j(\theta)
 $$
@@ -406,12 +400,12 @@ $$
 a. Eine Person hat die Fähigkeit $\theta = -1$. Berechnen Sie für jedes der vier Items die Lösungswahrscheinlichkeit $P_j(-1)$ und die Iteminformation $I_j(-1)$.
 
 ::: {.callout-tip title="Lösung" collapse="true"}
-| Item | $\theta - \beta_j$ | $P_j(-1)$ | $I_j(-1)$ |
+| Item | $P_j(-1)$ | $1 - P_j(-1)$ | $I_j(-1)$ |
 |---|---:|---:|---:|
-| 1 | $`r fmt(-1 - b1[1])`$ | $`r fmt(p_hand(-1, b1[1]))`$ | $`r fmt(info_hand(-1, b1[1]))`$ |
-| 2 | $`r fmt(-1 - b1[2])`$ | $`r fmt(p_hand(-1, b1[2]))`$ | $`r fmt(info_hand(-1, b1[2]))`$ |
-| 3 | $`r fmt(-1 - b1[3])`$ | $`r fmt(p_hand(-1, b1[3]))`$ | $`r fmt(info_hand(-1, b1[3]))`$ |
-| 4 | $`r fmt(-1 - b1[4])`$ | $`r fmt(p_hand(-1, b1[4]))`$ | $`r fmt(info_hand(-1, b1[4]))`$ |
+| 1 | $`r fmt(p_hand(-1, b1[1]))`$ | $`r fmt(1 - p_hand(-1, b1[1]))`$ | $`r fmt(info_hand(-1, b1[1]))`$ |
+| 2 | $`r fmt(p_hand(-1, b1[2]))`$ | $`r fmt(1 - p_hand(-1, b1[2]))`$ | $`r fmt(info_hand(-1, b1[2]))`$ |
+| 3 | $`r fmt(p_hand(-1, b1[3]))`$ | $`r fmt(1 - p_hand(-1, b1[3]))`$ | $`r fmt(info_hand(-1, b1[3]))`$ |
+| 4 | $`r fmt(p_hand(-1, b1[4]))`$ | $`r fmt(1 - p_hand(-1, b1[4]))`$ | $`r fmt(info_hand(-1, b1[4]))`$ |
 :::
 
 b. Berechnen Sie die Testinformation $I(-1)$ für diese Person.
