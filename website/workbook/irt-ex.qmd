@@ -1,6 +1,5 @@
 ---
 title: "7 Item-Response-Theorie"
-draft: true
 knitr:
   opts_chunk:
     comment: ""

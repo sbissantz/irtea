@@ -129,8 +129,6 @@ plot_mixed2 <- function() {
 }
 ```
 
-{{< include _revision-note.qmd >}}
-
 Runden Sie Ergebnisse bei Berechnungen kaufmännisch auf zwei Nachkommastellen. Alle Fälle und Daten sind fiktiv.
 
 ::: {#exr-taylor-russell}

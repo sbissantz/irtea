@@ -4,10 +4,6 @@ subtitle: "Diagnostische Rechenkompetenzen I"
 author: "Bißantz, S., Kuch, S. & Gürtler, R.-M."
 institute: "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau"
 pdf-link: diagnostic-i-inp.pdf
-# underscore decks skip _quarto.yml; remove these three lines when renaming
-lang: de
-bibliography: ../references.bib
-csl: ../apa.csl
 # readings of the matching lecture sessions (VL_PsyDia_02, VL_PsyDia_05)
 nocite: |
   @ziegler2012, @schmidtatzert2012
