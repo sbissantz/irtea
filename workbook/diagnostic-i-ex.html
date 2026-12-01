@@ -174,6 +174,10 @@ window.Quarto = {
  <span class="dropdown-text">05 Klassische Testtheorie</span></a>
   </li>  
         <li>
+    <a class="dropdown-item" href="../slides/diagnostic-i-inp.html">
+ <span class="dropdown-text">06 Diagnostische Rechenkompetenzen I</span></a>
+  </li>  
+        <li>
     <a class="dropdown-item" href="../slides/efa-inp.html">
  <span class="dropdown-text">08 Exploratorische Faktorenanalyse</span></a>
   </li>  
@@ -203,6 +207,10 @@ window.Quarto = {
         <li>
     <a class="dropdown-item" href="../workbook/diagnostic-i-ex.html">
  <span class="dropdown-text">6. Diagnostische Rechenkompetenzen I</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../workbook/irt-ex.html">
+ <span class="dropdown-text">7. Item-Response-Theorie</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="../workbook/efa-ex.html">
@@ -265,27 +273,14 @@ window.Quarto = {
 </header>
 
 
-<div class="callout callout-style-default callout-important callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Wichtig</span>Work in Progress
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Dieses Kapitel wird derzeit intern überarbeitet. Aufgaben, Daten und Lösungen können sich noch ändern. Bitte bearbeiten Sie die Aufgaben erst, wenn die Überarbeitung abgeschlossen ist und dieser Hinweis entfernt wurde.</p>
-</div>
-</div>
 <p>Runden Sie Ergebnisse bei Berechnungen kaufmännisch auf zwei Nachkommastellen. Alle Fälle und Daten sind fiktiv.</p>
 <div id="exr-taylor-russell" class="theorem exercise">
-<p><span class="theorem-title"><strong>Aufgabe 1 (Taylor-Russell-Tafeln)</strong></span> Ein Logistikunternehmen besetzt jedes Jahr Ausbildungsplätze. Für die Vorauswahl setzt die Personalabteilung einen Eignungstest ein. In diesem Jahr gehen <span class="math inline">\(n = 250\)</span> Bewerbungen für <span class="math inline">\(50\)</span> Ausbildungsplätze ein. Aus den Vorjahren ist bekannt, dass etwa die Hälfte aller Bewerber:innen die Ausbildung erfolgreich abschließen würde. Laut Testmanual beträgt die Kriteriumsvalidität dieses Eignungstests für den Ausbildungserfolg <span class="math inline">\(r_{tc} = 0.40\)</span>.</p>
+<p><span class="theorem-title"><strong>Aufgabe 1 (Taylor-Russell-Tafeln)</strong></span> Ein Logistikunternehmen besetzt jedes Jahr Ausbildungsplätze. Für die Vorauswahl setzt die Personalabteilung einen Eignungstest ein. In diesem Jahr gehen <span class="math inline">\(n = 250\)</span> Bewerbungen für <span class="math inline">\(50\)</span> Ausbildungsplätze ein. Aus den Vorjahren ist bekannt, dass etwa die Hälfte aller Bewerber:innen die Ausbildung erfolgreich abschließen würde. Laut Testmanual beträgt die Kriteriumsvalidität dieses Eignungstests für den Ausbildungserfolg <span class="math inline">\(r_{tc} = 0.50\)</span>.</p>
 <ol type="a">
 <li>Bestimmen Sie die Grundquote (<em>base rate</em>, BR) und die Selektionsquote (<em>selection ratio</em>, SR) für das Szenario. Erläutern Sie beide Begriffe in je einem Satz.</li>
 </ol>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -294,7 +289,7 @@ window.Quarto = {
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ul>
 <li>Grundquote: Anteil der Bewerber:innen, die ohne Testauswahl (d. h. bei zufälliger Auswahl) im Kriterium erfolgreich wären: BR = 0.50.</li>
@@ -962,6 +957,25 @@ Tabelle&nbsp;2: Taylor-Russell-Tafel für BR = .40 (Zeilen: Validität <span cla
 <li>Lesen Sie die Erfolgsquote für das Szenario aus der passenden Tafel ab. Wie viele der 50 ausgewählten Personen werden voraussichtlich die Ausbildung erfolgreich abschließen? Wie hoch ist der inkrementelle Wert dieses Eignungstests?</li>
 </ol>
 <div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tipp</span>Lösung
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Erfolgsquote (<a href="#tbl-tr50" class="quarto-xref">Tabelle&nbsp;1</a>, <span class="math inline">\(r_{tc} = 0.50\)</span>, SR = 0.20): 0.78. Erwartet werden <span class="math inline">\(0.78 \cdot 50 = 39\)</span> erfolgreiche Auszubildende. Ohne Test (Zufallsauswahl) wären es <span class="math inline">\(0.50 \cdot 50 = 25\)</span>. Der Test erhöht die Erfolgsquote um 28 Prozentpunkte (14 Personen mehr).</p>
+</div>
+</div>
+</div>
+<ol start="3" type="a">
+<li>Wie hoch wäre die Erfolgsquote, wenn Sie ein Verfahren mit <span class="math inline">\(r_{tc} = 0.00\)</span> heranziehen würden? Begründen Sie Ihre Antwort.</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -972,25 +986,6 @@ Tabelle&nbsp;2: Taylor-Russell-Tafel für BR = .40 (Zeilen: Validität <span cla
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-3" class="callout-3-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Erfolgsquote (<a href="#tbl-tr50" class="quarto-xref">Tabelle&nbsp;1</a>, <span class="math inline">\(r_{tc} = 0.40\)</span>, SR = 0.20): 0.72. Erwartet werden <span class="math inline">\(0.72 \cdot 50 = 36\)</span> erfolgreiche Auszubildende. Ohne Test (Zufallsauswahl) wären es <span class="math inline">\(0.50 \cdot 50 = 25\)</span>. Der Test erhöht die Erfolgsquote um 22 Prozentpunkte (11 Personen mehr).</p>
-</div>
-</div>
-</div>
-<ol start="3" type="a">
-<li>Wie hoch wäre die Erfolgsquote, wenn Sie ein Verfahren mit <span class="math inline">\(r_{tc} = 0.00\)</span> heranziehen würden? Begründen Sie Ihre Antwort.</li>
-</ol>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tipp</span>Lösung
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Die Erfolgsquote entspräche der Grundquote (0.50). Ein Test ohne Zusammenhang mit dem Kriterium liefert keine Information darüber, wer erfolgreich sein wird; die Auswahl ist dann so gut wie zufällig, unabhängig von der Selektionsquote.</p>
 </div>
@@ -1027,7 +1022,7 @@ Tabelle&nbsp;2: Taylor-Russell-Tafel für BR = .40 (Zeilen: Validität <span cla
 <p>Ergänzen Sie <span class="math inline">\(&gt;\)</span>, <span class="math inline">\(&lt;\)</span> oder <span class="math inline">\(=\)</span>: (i) <span class="math inline">\(a \, \_ \, c\)</span>, (ii) <span class="math inline">\(b \, \_ \, d\)</span>, (iii) <span class="math inline">\(a \, \_ \, b\)</span>, (iv) <span class="math inline">\(c \, \_ \, d\)</span>.</p></li>
 </ol>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1036,7 +1031,7 @@ Tabelle&nbsp;2: Taylor-Russell-Tafel für BR = .40 (Zeilen: Validität <span cla
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="i">
 <li><span class="math inline">\(a &lt; c\)</span>, (ii) <span class="math inline">\(b &lt; d\)</span>, (iii) <span class="math inline">\(a &gt; b\)</span>, (iv) <span class="math inline">\(c &gt; d\)</span>.</li>
@@ -1051,7 +1046,7 @@ Tabelle&nbsp;2: Taylor-Russell-Tafel für BR = .40 (Zeilen: Validität <span cla
 <div id="tbl-neo-norms" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-neo-norms-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabelle&nbsp;3: Normwerte des NEO-FFI nach dem NEO-FFI-Manual. NEU = Neurotizismus, EXT = Extraversion, OFF = Offenheit für Erfahrung, VER = Verträglichkeit, GEW = Gewissenhaftigkeit.
+Tabelle&nbsp;3: Normwerte des NEO-FFI nach dem NEO-FFI-Manual. N = Neurotizismus, E = Extraversion, O = Offenheit für Erfahrung, V = Verträglichkeit, G = Gewissenhaftigkeit.
 </figcaption>
 <div aria-describedby="tbl-neo-norms-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -1073,16 +1068,16 @@ Tabelle&nbsp;3: Normwerte des NEO-FFI nach dem NEO-FFI-Manual. NEU = Neurotizism
 <tr class="header">
 <th style="text-align: left;">Stichprobe</th>
 <th style="text-align: right;"><span class="math inline">\(N\)</span></th>
-<th style="text-align: right;"><span class="math inline">\(M\)</span> NEU</th>
-<th style="text-align: right;"><span class="math inline">\(s\)</span> NEU</th>
-<th style="text-align: right;"><span class="math inline">\(M\)</span> EXT</th>
-<th style="text-align: right;"><span class="math inline">\(s\)</span> EXT</th>
-<th style="text-align: right;"><span class="math inline">\(M\)</span> OFF</th>
-<th style="text-align: right;"><span class="math inline">\(s\)</span> OFF</th>
-<th style="text-align: right;"><span class="math inline">\(M\)</span> VER</th>
-<th style="text-align: right;"><span class="math inline">\(s\)</span> VER</th>
-<th style="text-align: right;"><span class="math inline">\(M\)</span> GEW</th>
-<th style="text-align: right;"><span class="math inline">\(s\)</span> GEW</th>
+<th style="text-align: right;"><span class="math inline">\(M_\text{N}\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(s_\text{N}\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(M_\text{E}\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(s_\text{E}\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(M_\text{O}\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(s_\text{O}\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(M_\text{V}\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(s_\text{V}\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(M_\text{G}\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(s_\text{G}\)</span></th>
 </tr>
 </thead>
 <tbody>
@@ -1277,7 +1272,7 @@ Tabelle&nbsp;3: Normwerte des NEO-FFI nach dem NEO-FFI-Manual. NEU = Neurotizism
 <li>Welche Normgruppe aus der Tabelle ist für Herrn K. am besten geeignet? Begründen Sie Ihre Wahl.</li>
 </ol>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1286,7 +1281,7 @@ Tabelle&nbsp;3: Normwerte des NEO-FFI nach dem NEO-FFI-Manual. NEU = Neurotizism
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Da keine nähere Fragestellung angegeben ist, wird Herrn K.s Wert an der bevölkerungsrepräsentativen Quotenstichprobe normiert (<span class="math inline">\(M = 32.61\)</span>, <span class="math inline">\(s = 6.11\)</span>).</p>
 </div>
@@ -1296,7 +1291,7 @@ Tabelle&nbsp;3: Normwerte des NEO-FFI nach dem NEO-FFI-Manual. NEU = Neurotizism
 <li>Berechnen Sie den <span class="math inline">\(z\)</span>-Wert und den <span class="math inline">\(T\)</span>-Wert für Herrn K. auf der Dimension Gewissenhaftigkeit. Verwenden Sie dafür die bevölkerungsrepräsentative Quotenstichprobe als Normgruppe. Interpretieren Sie das Ergebnis.</li>
 </ol>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1305,7 +1300,7 @@ Tabelle&nbsp;3: Normwerte des NEO-FFI nach dem NEO-FFI-Manual. NEU = Neurotizism
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><span class="math display">\[
 z = \frac{x - M}{s}, \qquad T = 50 + 10 \cdot z
@@ -1314,7 +1309,7 @@ z = \frac{x - M}{s}, \qquad T = 50 + 10 \cdot z
 </div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1323,7 +1318,7 @@ z = \frac{x - M}{s}, \qquad T = 50 + 10 \cdot z
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div id="callout-7" class="callout-7-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><span class="math inline">\(z = 0.88\)</span> und <span class="math inline">\(T = 58.82\)</span> (mit dem gerundeten <span class="math inline">\(z\)</span>-Wert ergibt sich <span class="math inline">\(T = 58.80\)</span>). Herr K. liegt leicht über dem Durchschnitt der Allgemeinbevölkerung.</p>
 </div>
@@ -1440,7 +1435,7 @@ PR_{\text{emp}}(x) = \frac{f_{\text{kum}}(x)}{N} \cdot 100
 <li>Berechnen Sie den empirischen Prozentrang für Herrn K. anhand der Häufigkeitstabelle.</li>
 </ol>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1449,7 +1444,7 @@ PR_{\text{emp}}(x) = \frac{f_{\text{kum}}(x)}{N} \cdot 100
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-9" class="callout-9-contents callout-collapse collapse">
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><span class="math inline">\(f_{\text{kum}}(34) = 197\)</span>, also <span class="math inline">\(PR_{\text{emp}} = 197 / 200 \cdot 100 = 98.50\)</span>.</p>
 </div>
@@ -1459,7 +1454,7 @@ PR_{\text{emp}}(x) = \frac{f_{\text{kum}}(x)}{N} \cdot 100
 <li>Berechnen Sie den Prozentrang von Herrn K. unter der Annahme normalverteilter Testwerte.</li>
 </ol>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1468,12 +1463,31 @@ PR_{\text{emp}}(x) = \frac{f_{\text{kum}}(x)}{N} \cdot 100
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-10" class="callout-10-contents callout-collapse collapse">
+<div id="callout-9" class="callout-9-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Berechnen Sie zunächst den <span class="math inline">\(z\)</span>-Wert und nutzen Sie <span class="math inline">\(PR_{\text{NV}} = 100 \cdot \Phi(z)\)</span>. In R berechnet <code>pnorm(z)</code> den Wert <span class="math inline">\(\Phi(z)\)</span>.</p>
 </div>
 </div>
 </div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tipp</span>Lösung
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-10" class="callout-10-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\(z = 1.50\)</span> und <span class="math inline">\(PR_{\text{NV}} = 100 \cdot \Phi(1.50) = 93.32\)</span>.</p>
+</div>
+</div>
+</div>
+<ol start="3" type="a">
+<li>Vergleichen Sie den empirischen mit dem normalverteilungsbasierten Prozentrang. Was fällt auf und wie lässt sich der Unterschied erklären?</li>
+</ol>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -1486,12 +1500,19 @@ PR_{\text{emp}}(x) = \frac{f_{\text{kum}}(x)}{N} \cdot 100
 </div>
 <div id="callout-11" class="callout-11-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><span class="math inline">\(z = 1.50\)</span> und <span class="math inline">\(PR_{\text{NV}} = 100 \cdot \Phi(1.50) = 93.32\)</span>.</p>
+<p>Der empirische Prozentrang (98.50) liegt deutlich über dem normalverteilungsbasierten (93.32). Die Rohwerte in der Normstichprobe sind nicht normalverteilt, sondern linksschief (mehr Personen mit hohen als mit niedrigen Werten). Empirische Prozentränge sind genauer, wenn die tatsächliche Verteilung von der Normalverteilung abweicht.</p>
 </div>
 </div>
 </div>
-<ol start="3" type="a">
-<li>Vergleichen Sie den empirischen mit dem normalverteilungsbasierten Prozentrang. Was fällt auf und wie lässt sich der Unterschied erklären?</li>
+</div>
+<div id="exr-decision-rules" class="theorem exercise">
+<p><span class="theorem-title"><strong>Aufgabe 4 (Entscheidungsregeln)</strong></span> Eine Kunsthochschule möchte Studierende für den Studiengang „Kreatives Gestalten“ auswählen. Dazu werden zwei diagnostische Hypothesen aufgestellt:</p>
+<ul>
+<li>H.1: Die Bewerberin bzw. der Bewerber verfügt über mindestens durchschnittliche intellektuelle Fähigkeiten (<span class="math inline">\(\text{IQ} \geq 100\)</span>).</li>
+<li>H.2: Die Bewerberin bzw. der Bewerber verfügt über mindestens durchschnittliche Kreativität (Kreativitätstest, <span class="math inline">\(T_{\text{Krea}} \geq 50\)</span>).</li>
+</ul>
+<ol type="a">
+<li>Formulieren Sie drei verschiedene Entscheidungsregeln (kompensatorische Regel, Oder-Regel, konjunktive Regel), mit denen die Kunsthochschule die beiden Hypothesen verknüpfen könnte.</li>
 </ol>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
@@ -1505,19 +1526,16 @@ PR_{\text{emp}}(x) = \frac{f_{\text{kum}}(x)}{N} \cdot 100
 </div>
 <div id="callout-12" class="callout-12-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Der empirische Prozentrang (98.50) liegt deutlich über dem normalverteilungsbasierten (93.32). Die Rohwerte in der Normstichprobe sind nicht normalverteilt, sondern linksschief (mehr Personen mit hohen als mit niedrigen Werten). Empirische Prozentränge sind genauer, wenn die tatsächliche Verteilung von der Normalverteilung abweicht.</p>
+<ol type="1">
+<li>Kompensatorische Regel: Zulassung, wenn die Summe der <span class="math inline">\(z\)</span>-Werte mindestens null beträgt: <span class="math inline">\(z_{\text{IQ}} + z_{\text{Krea}} \geq 0\)</span> (entspricht einem gemittelten <span class="math inline">\(T\)</span>-Wert von mindestens 50).</li>
+<li>Oder-Regel: Zulassung, wenn mindestens eine Hypothese zutrifft: <span class="math inline">\(\text{IQ} \geq 100\)</span> oder <span class="math inline">\(T_{\text{Krea}} \geq 50\)</span>.</li>
+<li>Konjunktive Regel: Zulassung, wenn beide Hypothesen zutreffen: <span class="math inline">\(\text{IQ} \geq 100\)</span> und <span class="math inline">\(T_{\text{Krea}} \geq 50\)</span>.</li>
+</ol>
 </div>
 </div>
 </div>
-</div>
-<div id="exr-decision-rules" class="theorem exercise">
-<p><span class="theorem-title"><strong>Aufgabe 4 (Entscheidungsregeln)</strong></span> Eine Kunsthochschule möchte Studierende für den Studiengang „Kreatives Gestalten“ auswählen. Dazu werden zwei diagnostische Hypothesen aufgestellt:</p>
-<ul>
-<li>H.1: Die Bewerberin bzw. der Bewerber verfügt über mindestens durchschnittliche intellektuelle Fähigkeiten (IQ <span class="math inline">\(\geq\)</span> 100).</li>
-<li>H.2: Die Bewerberin bzw. der Bewerber verfügt über mindestens durchschnittliche Kreativität (Kreativitätstest, <span class="math inline">\(T_{\text{Krea}} \geq 50\)</span>).</li>
-</ul>
-<ol type="a">
-<li>Formulieren Sie drei verschiedene Entscheidungsregeln (kompensatorische Regel, Oder-Regel, konjunktive Regel), mit denen die Kunsthochschule die beiden Hypothesen verknüpfen könnte.</li>
+<ol start="2" type="a">
+<li>Skizzieren Sie in einem Koordinatensystem (IQ von 60 bis 140 auf der <span class="math inline">\(x\)</span>-Achse, <span class="math inline">\(T_{\text{Krea}}\)</span> von 20 bis 80 auf der <span class="math inline">\(y\)</span>-Achse) die Akzeptanzbereiche (positiver Entscheidungsbereich) der konjunktiven Regel und der Oder-Regel. Markieren Sie jeweils den positiven Bereich und die Grenzlinien.</li>
 </ol>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
@@ -1531,16 +1549,31 @@ PR_{\text{emp}}(x) = \frac{f_{\text{kum}}(x)}{N} \cdot 100
 </div>
 <div id="callout-13" class="callout-13-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<ol type="1">
-<li>Kompensatorische Regel: Zulassung, wenn die Summe der <span class="math inline">\(z\)</span>-Werte mindestens null beträgt: <span class="math inline">\(z_{\text{IQ}} + z_{\text{Krea}} \geq 0\)</span> (entspricht einem gemittelten <span class="math inline">\(T\)</span>-Wert von mindestens 50).</li>
-<li>Oder-Regel: Zulassung, wenn mindestens eine Hypothese zutrifft: <span class="math inline">\(\text{IQ} \geq 100\)</span> oder <span class="math inline">\(T_{\text{Krea}} \geq 50\)</span>.</li>
-<li>Konjunktive Regel: Zulassung, wenn beide Hypothesen zutreffen: <span class="math inline">\(\text{IQ} \geq 100\)</span> und <span class="math inline">\(T_{\text{Krea}} \geq 50\)</span>.</li>
-</ol>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="diagnostic-i-ex_files/figure-html/unnamed-chunk-1-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Koordinatensystem mit IQ auf der x-Achse und Kreativität auf der y-Achse. Der Bereich der Ausgewählten der konjunktiven Regel ist der Quadrant rechts oberhalb der Grenzlinien bei IQ 100 und T-Wert 50." width="528"></p>
+</figure>
 </div>
 </div>
 </div>
-<ol start="2" type="a">
-<li>Skizzieren Sie in einem Koordinatensystem (IQ von 60 bis 140 auf der <span class="math inline">\(x\)</span>-Achse, <span class="math inline">\(T_{\text{Krea}}\)</span> von 20 bis 80 auf der <span class="math inline">\(y\)</span>-Achse) die Akzeptanzbereiche (positiver Entscheidungsbereich) der konjunktiven Regel und der Oder-Regel. Markieren Sie jeweils den positiven Bereich und die Grenzlinien.</li>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="diagnostic-i-ex_files/figure-html/unnamed-chunk-2-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Koordinatensystem mit IQ auf der x-Achse und Kreativität auf der y-Achse. Der Bereich der Ausgewählten der Oder-Regel umfasst drei Quadranten, nur der Bereich links unten mit IQ unter 100 und T-Wert unter 50 führt zur Ablehnung." width="528"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>Bei der konjunktiven Regel ist der Quadrant rechts oben positiv. Bei der Oder-Regel sind drei Quadranten positiv; nur der Bereich links unten (<span class="math inline">\(\text{IQ} &lt; 100\)</span> und <span class="math inline">\(T_{\text{Krea}} &lt; 50\)</span>) führt zu einer negativen Entscheidung.</p>
+</div>
+</div>
+</div>
+<p>Lisa bewirbt sich an der Kunsthochschule für den Studiengang „Kreatives Gestalten“ und bearbeitet beide Tests. Ihre Testergebnisse lauten: Im Intelligenztest erreicht sie <span class="math inline">\(\text{IQ} = 108\)</span>, im Kreativitätstest <span class="math inline">\(T_{\text{Krea}} = 44\)</span>.</p>
+<ol start="3" type="a">
+<li>Wie fällt die Entscheidung unter der kompensatorischen Regel, der Oder-Regel und der konjunktiven Regel aus?</li>
 </ol>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
@@ -1554,44 +1587,6 @@ PR_{\text{emp}}(x) = \frac{f_{\text{kum}}(x)}{N} \cdot 100
 </div>
 <div id="callout-14" class="callout-14-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<div class="cell" data-layout-align="center">
-<div class="cell-output-display">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="diagnostic-i-ex_files/figure-html/unnamed-chunk-1-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Koordinatensystem mit IQ auf der x-Achse und Kreativität auf der y-Achse. Der positive Bereich der konjunktiven Regel ist der Quadrant rechts oberhalb der Grenzlinien bei IQ 100 und T-Wert 50. Lisa liegt bei IQ 108 und T-Wert 44 außerhalb dieses Bereichs." width="528"></p>
-</figure>
-</div>
-</div>
-</div>
-<div class="cell" data-layout-align="center">
-<div class="cell-output-display">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="diagnostic-i-ex_files/figure-html/unnamed-chunk-2-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Koordinatensystem mit IQ auf der x-Achse und Kreativität auf der y-Achse. Der positive Bereich der Oder-Regel umfasst drei Quadranten, nur der Bereich links unten mit IQ unter 100 und T-Wert unter 50 ist negativ. Lisa liegt bei IQ 108 und T-Wert 44 im positiven Bereich." width="528"></p>
-</figure>
-</div>
-</div>
-</div>
-<p>Bei der konjunktiven Regel ist der Quadrant rechts oben positiv. Bei der Oder-Regel sind drei Quadranten positiv; nur der Bereich links unten (<span class="math inline">\(\text{IQ} &lt; 100\)</span> und <span class="math inline">\(T_{\text{Krea}} &lt; 50\)</span>) führt zu einer negativen Entscheidung.</p>
-</div>
-</div>
-</div>
-<p>Lisa bewirbt sich an der Kunsthochschule. Ihre Testergebnisse: IQ = 108, <span class="math inline">\(T_{\text{Krea}} = 44\)</span>.</p>
-<ol start="3" type="a">
-<li>Wie fällt die Entscheidung unter der kompensatorischen Regel, der Oder-Regel und der konjunktiven Regel aus?</li>
-</ol>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tipp</span>Lösung
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-15" class="callout-15-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
 <ul>
 <li>Kompensatorische Regel: <span class="math inline">\(z_{\text{IQ}} = 0.53\)</span>, <span class="math inline">\(z_{\text{Krea}} = -0.60\)</span>, Summe <span class="math inline">\(-0.07 &lt; 0\)</span>, also nicht zugelassen.</li>
 <li>Oder-Regel: zugelassen (<span class="math inline">\(\text{IQ} \geq 100\)</span>).</li>
@@ -1604,7 +1599,7 @@ PR_{\text{emp}}(x) = \frac{f_{\text{kum}}(x)}{N} \cdot 100
 <li>Skizzieren Sie die kompensatorische Regel im Koordinatensystem. Zeichnen Sie die Kompensationsgerade, markieren Sie den positiven Bereich und tragen Sie Lisas Ergebnis ein.</li>
 </ol>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1613,14 +1608,14 @@ PR_{\text{emp}}(x) = \frac{f_{\text{kum}}(x)}{N} \cdot 100
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-16" class="callout-16-contents callout-collapse collapse">
+<div id="callout-15" class="callout-15-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Kompensationsgerade: <span class="math inline">\(z_{\text{IQ}} + z_{\text{Krea}} = 0\)</span>, d. h. <span class="math inline">\(\frac{\text{IQ} - 100}{15} + \frac{T_{\text{Krea}} - 50}{10} = 0\)</span>.</p>
 </div>
 </div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1629,13 +1624,13 @@ PR_{\text{emp}}(x) = \frac{f_{\text{kum}}(x)}{N} \cdot 100
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-17" class="callout-17-contents callout-collapse collapse">
+<div id="callout-16" class="callout-16-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="diagnostic-i-ex_files/figure-html/unnamed-chunk-3-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Koordinatensystem mit IQ auf der x-Achse und Kreativität auf der y-Achse. Die Kompensationsgerade verläuft von links oben nach rechts unten, der positive Bereich liegt oberhalb der Geraden. Lisa bei IQ 108 und T-Wert 44 liegt knapp unterhalb der Geraden im negativen Bereich." width="528"></p>
+<p><img src="diagnostic-i-ex_files/figure-html/unnamed-chunk-3-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Koordinatensystem mit IQ auf der x-Achse und Kreativität auf der y-Achse. Die Kompensationsgerade verläuft von links oben nach rechts unten, der Bereich der Ausgewählten liegt oberhalb der Geraden. Lisa bei IQ 108 und T-Wert 44 liegt knapp unterhalb der Geraden im Bereich der Abgelehnten." width="528"></p>
 </figure>
 </div>
 </div>
@@ -1649,10 +1644,10 @@ PR_{\text{emp}}(x) = \frac{f_{\text{kum}}(x)}{N} \cdot 100
 <p><span class="theorem-title"><strong>Aufgabe 5 (Mischformen)</strong></span> In der Praxis werden die drei Entscheidungsregeln häufig zu Mischformen kombiniert. <a href="#fig-mixed-1" class="quarto-xref">Abbildung&nbsp;2</a> und <a href="#fig-mixed-2" class="quarto-xref">Abbildung&nbsp;3</a> zeigen zwei solche Mischformen, angewendet auf das Szenario der Kunsthochschule. Die Grenzen der Regeln sind in den Legenden angegeben.</p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div id="fig-mixed-1" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Koordinatensystem mit IQ auf der x-Achse und Kreativität auf der y-Achse. Der positive Bereich liegt rechts von IQ 115, oberhalb von T-Wert 60 und oberhalb der Kompensationsgeraden. Lisa bei IQ 108 und T-Wert 44 liegt im negativen Bereich." data-fig-align="center">
+<div id="fig-mixed-1" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Koordinatensystem mit IQ auf der x-Achse und Kreativität auf der y-Achse. Der Bereich der Ausgewählten liegt rechts von IQ 115, oberhalb von T-Wert 60 und oberhalb der Kompensationsgeraden. Lisa bei IQ 108 und T-Wert 44 liegt im Bereich der Abgelehnten." data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-mixed-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="diagnostic-i-ex_files/figure-html/fig-mixed-1-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Koordinatensystem mit IQ auf der x-Achse und Kreativität auf der y-Achse. Der positive Bereich liegt rechts von IQ 115, oberhalb von T-Wert 60 und oberhalb der Kompensationsgeraden. Lisa bei IQ 108 und T-Wert 44 liegt im negativen Bereich." width="528">
+<img src="diagnostic-i-ex_files/figure-html/fig-mixed-1-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Koordinatensystem mit IQ auf der x-Achse und Kreativität auf der y-Achse. Der Bereich der Ausgewählten liegt rechts von IQ 115, oberhalb von T-Wert 60 und oberhalb der Kompensationsgeraden. Lisa bei IQ 108 und T-Wert 44 liegt im Bereich der Abgelehnten." width="528">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-mixed-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Abbildung&nbsp;2: Mischform 1
@@ -1663,10 +1658,10 @@ Abbildung&nbsp;2: Mischform 1
 </div>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div id="fig-mixed-2" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Koordinatensystem mit IQ auf der x-Achse und Kreativität auf der y-Achse. Der positive Bereich liegt rechts oben, begrenzt durch IQ 100, T-Wert 50 und eine Gerade, auf der die Summe der z-Werte 2 beträgt. Lisa bei IQ 108 und T-Wert 44 liegt im negativen Bereich." data-fig-align="center">
+<div id="fig-mixed-2" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Koordinatensystem mit IQ auf der x-Achse und Kreativität auf der y-Achse. Der Bereich der Ausgewählten liegt rechts oben, begrenzt durch IQ 100, T-Wert 50 und eine Gerade, auf der die Summe der z-Werte 2 beträgt. Lisa bei IQ 108 und T-Wert 44 liegt im Bereich der Abgelehnten." data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-mixed-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="diagnostic-i-ex_files/figure-html/fig-mixed-2-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Koordinatensystem mit IQ auf der x-Achse und Kreativität auf der y-Achse. Der positive Bereich liegt rechts oben, begrenzt durch IQ 100, T-Wert 50 und eine Gerade, auf der die Summe der z-Werte 2 beträgt. Lisa bei IQ 108 und T-Wert 44 liegt im negativen Bereich." width="528">
+<img src="diagnostic-i-ex_files/figure-html/fig-mixed-2-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Koordinatensystem mit IQ auf der x-Achse und Kreativität auf der y-Achse. Der Bereich der Ausgewählten liegt rechts oben, begrenzt durch IQ 100, T-Wert 50 und eine Gerade, auf der die Summe der z-Werte 2 beträgt. Lisa bei IQ 108 und T-Wert 44 liegt im Bereich der Abgelehnten." width="528">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-mixed-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Abbildung&nbsp;3: Mischform 2
@@ -1677,6 +1672,25 @@ Abbildung&nbsp;3: Mischform 2
 </div>
 <ol type="a">
 <li>Beschreiben Sie die Entscheidungsregel in <a href="#fig-mixed-1" class="quarto-xref">Abbildung&nbsp;2</a>. Wie heißt diese Mischform, und aus welchen Regeln (kompensatorische Regel, Oder-Regel, konjunktive Regel) setzt sie sich zusammen? Wird Lisa nach dieser Entscheidungsregel angenommen oder nicht?</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tipp</span>Lösung
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-17" class="callout-17-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Schwache Oder-Regel aus Oder-Regel und kompensatorischer Regel: Ausgewählt wird, wer in mindestens einem Bereich einen Mindestwert erreicht (<span class="math inline">\(\text{IQ} \geq 115\)</span> oder <span class="math inline">\(T_{\text{Krea}} \geq 60\)</span>) oder wessen <span class="math inline">\(z\)</span>-Werte sich zu mindestens null summieren (<span class="math inline">\(z_{\text{IQ}} + z_{\text{Krea}} \geq 0\)</span>, entspricht einem gemittelten <span class="math inline">\(T\)</span>-Wert von mindestens 50). Lisa erreicht keine der beiden Schwellen und hat eine Summe von <span class="math inline">\(-0.07\)</span>: Lisa wird nicht angenommen.</p>
+</div>
+</div>
+</div>
+<ol start="2" type="a">
+<li>Beschreiben Sie die Entscheidungsregel in <a href="#fig-mixed-2" class="quarto-xref">Abbildung&nbsp;3</a>. Wie heißt diese Mischform, und aus welchen Regeln setzt sie sich zusammen? Wird Lisa nach dieser Entscheidungsregel angenommen oder nicht?</li>
 </ol>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
@@ -1690,12 +1704,19 @@ Abbildung&nbsp;3: Mischform 2
 </div>
 <div id="callout-18" class="callout-18-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Schwache Oder-Regel aus Oder-Regel und kompensatorischer Regel: Positiv ist, wer in mindestens einem Bereich einen Mindestwert erreicht (<span class="math inline">\(\text{IQ} \geq 115\)</span> oder <span class="math inline">\(T_{\text{Krea}} \geq 60\)</span>) oder wessen <span class="math inline">\(z\)</span>-Werte sich zu mindestens null summieren (<span class="math inline">\(z_{\text{IQ}} + z_{\text{Krea}} \geq 0\)</span>, entspricht einem gemittelten <span class="math inline">\(T\)</span>-Wert von mindestens 50). Lisa erreicht keine der beiden Schwellen und hat eine Summe von <span class="math inline">\(-0.07\)</span>: Lisa wird nicht angenommen.</p>
+<p>Schwach konjunktive Regel aus konjunktiver und kompensatorischer Regel: Beide Mindestwerte müssen erfüllt sein (<span class="math inline">\(\text{IQ} \geq 100\)</span> und <span class="math inline">\(T_{\text{Krea}} \geq 50\)</span>), zusätzlich muss die Summe der <span class="math inline">\(z\)</span>-Werte mindestens 2 betragen (<span class="math inline">\(z_{\text{IQ}} + z_{\text{Krea}} \geq 2\)</span>, entspricht einem gemittelten <span class="math inline">\(T\)</span>-Wert von mindestens 60). Lisa verfehlt mit <span class="math inline">\(T_{\text{Krea}} = 44\)</span> die Mindestanforderung: Lisa wird nicht angenommen.</p>
 </div>
 </div>
 </div>
-<ol start="2" type="a">
-<li>Beschreiben Sie die Entscheidungsregel in <a href="#fig-mixed-2" class="quarto-xref">Abbildung&nbsp;3</a>. Wie heißt diese Mischform, und aus welchen Regeln setzt sie sich zusammen? Wird Lisa nach dieser Entscheidungsregel angenommen oder nicht?</li>
+</div>
+<div id="exr-assessment-plans" class="theorem exercise">
+<p><span class="theorem-title"><strong>Aufgabe 6 (Untersuchungspläne)</strong></span> Für den Studiengang „Kreatives Gestalten“ (<a href="#exr-decision-rules" class="quarto-xref">Aufgabe&nbsp;4</a>) gehen insgesamt <span class="math inline">\(400\)</span> Bewerbungen ein. Die Hochschule entscheidet nach der konjunktiven Regel (<span class="math inline">\(\text{IQ} \geq 100\)</span> und <span class="math inline">\(T_{\text{Krea}} \geq 50\)</span>) und diskutiert zwei mögliche Abläufe:</p>
+<ol type="1">
+<li>Alle Bewerber:innen bearbeiten an einem gemeinsamen Testtag den Intelligenztest und den Kreativitätstest. Über die Zulassung wird entschieden, wenn beide Ergebnisse vorliegen.</li>
+<li>Alle Bewerber:innen bearbeiten zunächst einen Online-Intelligenztest von zu Hause aus. Wer <span class="math inline">\(\text{IQ} &lt; 100\)</span> erreicht, erhält eine Absage. Nur wer <span class="math inline">\(\text{IQ} \geq 100\)</span> erreicht, wird zum Kreativitätstest vor Ort eingeladen; danach wird über die Zulassung entschieden.</li>
+</ol>
+<ol type="a">
+<li>Um welche Art von Untersuchungsplan handelt es sich bei Ablauf 1?</li>
 </ol>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-19-contents" aria-controls="callout-19" aria-expanded="false" aria-label="Toggle callout">
@@ -1709,7 +1730,88 @@ Abbildung&nbsp;3: Mischform 2
 </div>
 <div id="callout-19" class="callout-19-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Schwach konjunktive Regel aus konjunktiver und kompensatorischer Regel: Beide Mindestwerte müssen erfüllt sein (<span class="math inline">\(\text{IQ} \geq 100\)</span> und <span class="math inline">\(T_{\text{Krea}} \geq 50\)</span>), zusätzlich muss die Summe der <span class="math inline">\(z\)</span>-Werte mindestens 2 betragen (<span class="math inline">\(z_{\text{IQ}} + z_{\text{Krea}} \geq 2\)</span>, entspricht einem gemittelten <span class="math inline">\(T\)</span>-Wert von mindestens 60). Lisa verfehlt mit <span class="math inline">\(T_{\text{Krea}} = 44\)</span> die Mindestanforderung: Lisa wird nicht angenommen.</p>
+<p>Einstufiger Untersuchungsplan, genauer eine nicht-sequenzielle Untersuchungsbatterie: Es werden mehrere Verfahren eingesetzt, und entschieden wird erst, wenn alle Informationen vorliegen.</p>
+</div>
+</div>
+</div>
+<ol start="2" type="a">
+<li>Handelt es sich bei Ablauf 2 um eine Vorauswahl (<em>pre-reject</em>), eine Vorentscheidung (<em>pre-select</em>) oder einen vollständig sequenziellen Untersuchungsplan? Begründen Sie Ihre Antwort.</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-20-contents" aria-controls="callout-20" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tipp</span>Lösung
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-20" class="callout-20-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Vorauswahl (<em>pre-reject</em>): Nach dem Intelligenztest werden Personen nur terminal ausgeschlossen, aber niemand wird terminal aufgenommen.</p>
+</div>
+</div>
+</div>
+<ol start="3" type="a">
+<li>Führt Ablauf 2 zu anderen Zulassungsentscheidungen als Ablauf 1? Begründen Sie Ihre Antwort.</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-21-contents" aria-controls="callout-21" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tipp</span>Lösung
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-21" class="callout-21-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Nein. Nach der konjunktiven Regel wird jede Person mit <span class="math inline">\(\text{IQ} &lt; 100\)</span> ohnehin abgelehnt, unabhängig von ihrem Kreativitätswert. Es ändert sich nur, wann entschieden wird.</p>
+</div>
+</div>
+</div>
+<ol start="4" type="a">
+<li>Die beiden Verfahren unterscheiden sich hinsichtlich ihres zeitlichen und finanziellen Aufwands erheblich: Die Durchführung des Online-Intelligenztests verursacht Kosten von ca. <span class="math inline">\(10\)</span> € pro Person. Der Kreativitätstest hingegen wird als individuelle Testung vor Ort durchgeführt und anschließend von zwei unabhängigen Jurymitgliedern ausgewertet. Die Kosten hierfür belaufen sich auf ca. <span class="math inline">\(120\)</span> € pro Person.</li>
+</ol>
+<p>Gehen Sie davon aus, dass die IQ-Werte der Bewerber:innen normalverteilt sind (<span class="math inline">\(M = 100\)</span>, <span class="math inline">\(SD = 15\)</span>). Begründen Sie unter Berücksichtigung dieser Annahme, weshalb Ablauf 2 gegenüber Ablauf 1 aus ökonomischer Perspektive deutlich vorteilhafter ist.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-22-contents" aria-controls="callout-22" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tipp</span>Lösung
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-22" class="callout-22-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Ablauf 1: <span class="math inline">\(400 \cdot (10 + 120) = 52\,000\)</span> €. Ablauf 2: Die Hälfte erreicht <span class="math inline">\(\text{IQ} \geq 100\)</span>, also <span class="math inline">\(400 \cdot 10 + 200 \cdot 120 = 28\,000\)</span> €. Ablauf 2 spart <span class="math inline">\(24\,000\)</span> € bei gleichen Entscheidungen, weil das teure Verfahren nur noch bei Personen eingesetzt wird, die nach dem günstigen Verfahren noch infrage kommen.</p>
+</div>
+</div>
+</div>
+<ol start="5" type="a">
+<li>Entwickeln Sie für die Kunsthochschule ein Beispiel für einen vollständig sequenziellen Untersuchungsplan. Legen Sie dabei fest, welche Bewerber:innen nach dem ersten Testverfahren unmittelbar (terminal) ausgeschlossen, welche unmittelbar aufgenommen werden und bei welchen Bewerber:innen eine weitere Diagnostik erforderlich ist. Beschreiben Sie, wie in der zweiten Auswahlstufe mit den verbleibenden Bewerber:innen verfahren wird. Nennen Sie je einen Vor- und einen Nachteil Ihres Plans.</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-23-contents" aria-controls="callout-23" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tipp</span>Lösung
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-23" class="callout-23-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Beispiel: Nach dem Intelligenztest werden Bewerber:innen mit <span class="math inline">\(\text{IQ} &lt; 85\)</span> terminal ausgeschlossen und Bewerber:innen mit <span class="math inline">\(\text{IQ} \geq 130\)</span> terminal aufgenommen. Alle übrigen bearbeiten den Kreativitätstest; über sie wird nach der kompensatorischen Regel aus <a href="#exr-decision-rules" class="quarto-xref">Aufgabe&nbsp;4</a> entschieden (<span class="math inline">\(z_{\text{IQ}} + z_{\text{Krea}} \geq 0\)</span>).</p>
+<ul>
+<li>Vorteil: Noch weniger Personen müssen den teuren Kreativitätstest bearbeiten; über eindeutige Fälle wird früh entschieden.</li>
+<li>Nachteil: Terminale Entscheidungen beruhen nur auf einem Teil der Informationen. Wer sehr intelligent, aber wenig kreativ ist, wird ohne Kreativitätstest in einen kreativen Studiengang aufgenommen (falsch-positive Entscheidung). Wer sehr kreativ ist, aber <span class="math inline">\(\text{IQ} &lt; 85\)</span> erreicht, wird ausgeschlossen, obwohl eine Kompensation möglich wäre (falsch-negative Entscheidung).</li>
+</ul>
 </div>
 </div>
 </div>
