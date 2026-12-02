@@ -15,6 +15,8 @@ invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))
 set.seed(14)
 ```
 
+{{< include _revision-note.qmd >}}
+
 Dieses Kapitel enthält keine Aufgaben. Es zeigt die fünf Messmodelle der Klassischen Testtheorie, die Sie in [Kapitel 13](guete-ii-ex.qmd) an Mittelwerten und Kovarianzmatrizen erkannt haben, als Bilder: jedes Modell als Pfaddiagramm mit seinen Parametern und als Liniendiagramm mit simulierten Personen. Alle Grafiken stammen aus dem R-Paket `irtea`. Wie Sie es installieren, steht auf der Seite [R-Paket](../package.qmd); danach laden Sie es mit:
 
 ```{r}
