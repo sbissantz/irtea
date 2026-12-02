@@ -193,11 +193,14 @@ $$ {#eq-sum-norm}
 ::: {.column width="50%"}
 **Mittelpunktsnormierung**
 
-Mittelwert der Personenparameter als Nullpunkt:
+Die durchschnittliche Fähigkeit der Personen wird als Nullpunkt festgelegt:
 
 $$
-\overline{\theta} = \frac{1}{N} \sum_{i=1}^{N} \theta_i = 0
+\mu_\theta = 0
 $$ {#eq-mean-norm}
+
+- $\theta > 0$: überdurchschnittlich
+- $\theta < 0$: unterdurchschnittlich
 :::
 ::::
 
@@ -242,98 +245,6 @@ plot_panel(
   "3PL",
   expression(c == 0, c == 0.10, c == 0.25)
 )
-```
-
-## 1PL-, 2PL- und 3PL-Modell
-
-:::: {.columns}
-::: {.column width="30%"}
-**1PL:** nur Schwierigkeit $\beta$
-
-$$
-P(\theta) = \frac{1}{1 + e^{-(\theta - \beta)}}
-$$
-:::
-
-::: {.column width="32%"}
-**2PL:** + Diskrimination $a$
-
-$$
-P(\theta) = \frac{1}{1 + e^{-a(\theta - \beta)}}
-$$
-:::
-
-::: {.column width="38%"}
-**3PL:** + Rateparameter $c$
-
-$$
-P(\theta) = c + \frac{1 - c}{1 + e^{-a(\theta - \beta)}}
-$$
-:::
-::::
-
-# Anwendung: IRT in R
-
-## R-Pakete für IRT
-
-:::: {.columns}
-::: {.column width="50%"}
-`library(mirt)`
-
-![](images/mirt-paper.png){width="65%" fig-alt="Titelseite des Artikels zum R-Paket mirt"}
-
-[@chalmers2012]
-:::
-
-::: {.column width="50%"}
-`library(eRm)`
-
-![](images/erm-paper.png){width="60%" fig-alt="Titelseite des Artikels zum R-Paket eRm"}
-
-[@mair2007]
-:::
-::::
-
-## library(mirt)
-
-**Zentrale Funktion:** `mirt()`
-
-**Argumente**
-
-- `data`: `matrix` oder `data.frame`, bei der jede Zeile die Antworten einer Person repräsentiert
-- `model`: Angabe der Anzahl der Faktoren oder eines mit `mirt.model()` definierten Objekts für komplexere Ladungsmuster
-- `itemtype`: Auswahl des IRT-Modells, z. B. „Rasch“, „2PL“ oder „3PL“ (Default ist 2PL)
-
-## Spickzettel – Rasch-Modell in R
-
-```{r}
-#| label: cheatsheet-fit
-#| eval: false
-#| echo: true
-# load the mirt package
-library(mirt)
-
-# Rasch model
-rm1 <- mirt(data = dat, model = 1, itemtype = "Rasch")
-#                   |           |                |
-#               data set    number of       model type
-#                       latent variables
-```
-
-## Spickzettel – Rasch-Modell in R
-
-```{r}
-#| label: cheatsheet-results
-#| eval: false
-#| echo: true
-# item difficulties
-coef(object = rm1, simplify = TRUE, IRTpars = TRUE)$items
-
-# person parameters
-rm1.thetas <- fscores(object = rm1, method = "EAP")
-
-# plot the item characteristic curve (ICC)
-itemplot(object = rm1, item = 1)
 ```
 
 # Danke & bis nächste Woche! {.unlisted}
