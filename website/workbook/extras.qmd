@@ -1,0 +1,228 @@
+---
+title: "14 Zusatzmaterial"
+knitr:
+  opts_chunk:
+    comment: ""
+---
+
+```{r}
+#| label: setup
+#| include: false
+# plot labels contain umlauts, which need a UTF-8 locale; the shell that runs
+# the render may start R in the C locale
+invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))
+# the line plots draw random persons
+set.seed(14)
+```
+
+Dieses Kapitel enthält keine Aufgaben. Es zeigt die fünf Messmodelle der Klassischen Testtheorie, die Sie in [Kapitel 13](guete-ii-ex.qmd) an Mittelwerten und Kovarianzmatrizen erkannt haben, als Bilder: jedes Modell als Pfaddiagramm mit seinen Parametern und als Liniendiagramm mit simulierten Personen. Alle Grafiken stammen aus dem R-Paket `irtea`. Wie Sie es installieren, steht auf der Seite [R-Paket](../package.qmd); danach laden Sie es mit:
+
+```{r}
+#| label: load-package
+library(irtea)
+```
+
+## Von der Vorlesung zu den Bildern
+
+Die Vorlesung bezeichnet die Person mit $i$ und den Test oder das Item mit $j$. Mit diesen Buchstaben lautet die Messmodellgleichung aus den Folien der Übung:
+
+$$
+x_{ij} = \alpha_j + \lambda_j \cdot \eta_i + \varepsilon_{ij}
+$$
+
+Dabei ist $\alpha_j$ der Achsenabschnitt (Interzept) des Items, $\lambda_j$ seine Ladung, $\eta_i$ der Wert der Person auf der latenten Variable und $\varepsilon_{ij}$ der Messfehler; die Fehler eines Items haben die Fehlervarianz $Var(\varepsilon_j)$. Die Grafiken und die Folien der Übung lassen den Personenindex weg und nummerieren die Items mit $x_1, x_2, \dots$; im Liniendiagramm ist jeder Punkt eine Person.
+
+Die Vorlesung unterscheidet die Modelle an den wahren Werten $\tau$ zweier Items; in diesen Bedingungen stehen $i$ und $j$ für zwei Items, nicht für Person und Item. @tbl-conditions ordnet den Bedingungen die Parameter der Items zu.
+
+| Parameter der Items | Bedingung in der Vorlesung | Modelle |
+|---------------------|----------------------------|---------|
+| gleiche Ladungen, gleiche Achsenabschnitte | $\tau_i = \tau_j$ | tau-parallel, tau-äquivalent |
+| gleiche Ladungen, verschiedene Achsenabschnitte | $\tau_i = \tau_j + \alpha$ | essenziell tau-parallel, essenziell tau-äquivalent |
+| verschiedene Ladungen | $\tau_i = \lambda \cdot \tau_j + \alpha$ | tau-kongenerisch |
+
+: Bedingungen der Vorlesung und Parameter der Items {#tbl-conditions}
+:::
+
+## Die fünf Modelle
+
+Zu jedem Modell erzeugt der Code ein Objekt `x` und zeigt es auf vier Arten: `x` gibt Mittelwerte und Kovarianzmatrix aus wie in Kapitel 13, `summary(x)` die Parameter der Items; darauf folgen das Pfaddiagramm und das Liniendiagramm. Das Pfaddiagramm zeigt die Parameter: Parameter, die bei allen Items gleich sind, stehen ohne Index. Das Liniendiagramm zeigt links für jedes Item die Gerade $\alpha_j + \lambda_j \cdot \eta$ mit den Antworten von 40 simulierten Personen, rechts deren Fehler. Mit `idealized = TRUE` sind die Parameter fest gewählt, sodass sich das Muster leicht erkennen lässt. Die Personen werden zufällig gezogen; wenn Sie den Code selbst ausführen, liegen die Punkte daher etwas anders.
+
+Die Tabelle, die `x` ausgibt, folgt aus den Parametern, die `summary(x)` zeigt. Die latente Variable $\eta$ hat den Mittelwert 0 und die Varianz 1, die Fehler haben den Mittelwert 0 und hängen weder mit $\eta$ noch untereinander zusammen. Daraus folgt:
+
+- Der Mittelwert eines Items ist sein Achsenabschnitt $\alpha_j$.
+- Die Varianz eines Items ist $Var(x_j) = \lambda_j^2 + Var(\varepsilon_j)$.
+- Die Kovarianz zweier Items $j$ und $k$ ist $Cov(x_j, x_k) = \lambda_j \cdot \lambda_k$.
+
+Ein Beispiel mit den Werten des essenziell tau-äquivalenten Modells unten: Alle Ladungen sind 0.7, also sind alle Kovarianzen $0.7 \cdot 0.7 = 0.49$. Mit den Fehlervarianzen 0.1, 0.3 und 0.6 sind die Varianzen $0.49 + 0.1 = 0.59$, $0.49 + 0.3 = 0.79$ und $0.49 + 0.6 = 1.09$.
+
+So hängt die Tabelle mit [Kapitel 13](guete-ii-ex.qmd) zusammen: Gleiche Kovarianzen dort entsprechen gleichen Ladungen hier. Sind die Ladungen gleich und die Varianzen trotzdem verschieden, liegt das an den Fehlervarianzen.
+
+### Tau-parallel
+
+```{r}
+#| label: parallel-tables
+x <- simulate_model("parallel", idealized = TRUE)
+x
+summary(x)
+```
+
+```{r}
+#| label: parallel-path
+#| fig-width: 7
+#| fig-height: 5.5
+#| fig-alt: "Pfaddiagramm des tau-parallelen Modells mit drei Items. Von der latenten Variable eta führen Pfeile mit der Ladung 0.7 zu allen Items, vom Dreieck mit der Konstante 1 Pfeile mit dem Achsenabschnitt 3.0. Alle Fehlervarianzen sind 0.3. Alle Werte stehen ohne Index."
+x |> plot(type = "path")
+```
+
+```{r}
+#| label: parallel-lines
+#| fig-width: 7
+#| fig-height: 5
+#| fig-alt: "Liniendiagramm des tau-parallelen Modells. Links liegen die Geraden der drei Items aufeinander und erscheinen als eine dicke, mehrfarbige Linie, um die die Antworten der Personen streuen. Rechts streuen die Fehler bei allen drei Items gleich stark."
+x |> plot()
+```
+
+Alle drei Items haben dieselbe Ladung, denselben Achsenabschnitt und dieselbe Fehlervarianz. In der Tabelle sind deshalb Mittelwerte, Varianzen und Kovarianzen jeweils gleich. Im Liniendiagramm liegen die Geraden aufeinander, und die Fehler streuen bei allen Items gleich stark.
+
+### Essenziell tau-parallel
+
+```{r}
+#| label: essentially-parallel-tables
+x <- simulate_model("essentially_parallel", idealized = TRUE)
+x
+summary(x)
+```
+
+```{r}
+#| label: essentially-parallel-path
+#| fig-width: 7
+#| fig-height: 5.5
+#| fig-alt: "Pfaddiagramm des essenziell tau-parallelen Modells mit drei Items. Alle Ladungen sind 0.7 und alle Fehlervarianzen 0.3; die Achsenabschnitte sind 4.2, 3.0 und 1.8 und stehen mit Index."
+x |> plot(type = "path")
+```
+
+```{r}
+#| label: essentially-parallel-lines
+#| fig-width: 7
+#| fig-height: 5
+#| fig-alt: "Liniendiagramm des essenziell tau-parallelen Modells. Links verlaufen die drei Geraden parallel und gegeneinander verschoben, die von Item 1 am höchsten. Rechts streuen die Fehler bei allen drei Items gleich stark."
+x |> plot()
+```
+
+Die Achsenabschnitte unterscheiden sich, Ladungen und Fehlervarianzen sind gleich. In der Tabelle unterscheiden sich daher nur die Mittelwerte. Die Geraden sind parallel gegeneinander verschoben, und die Fehler streuen gleich stark.
+
+### Tau-äquivalent
+
+```{r}
+#| label: tau-equivalent-tables
+x <- simulate_model("tau_equivalent", idealized = TRUE)
+x
+summary(x)
+```
+
+```{r}
+#| label: tau-equivalent-path
+#| fig-width: 7
+#| fig-height: 5.5
+#| fig-alt: "Pfaddiagramm des tau-äquivalenten Modells mit drei Items. Alle Ladungen sind 0.7 und alle Achsenabschnitte 3.0; die Fehlervarianzen sind 0.1, 0.3 und 0.6 und stehen mit Index."
+x |> plot(type = "path")
+```
+
+```{r}
+#| label: tau-equivalent-lines
+#| fig-width: 7
+#| fig-height: 5
+#| fig-alt: "Liniendiagramm des tau-äquivalenten Modells. Links liegen die Geraden der drei Items aufeinander. Rechts streuen die Fehler unterschiedlich stark, bei Item 1 am wenigsten und bei Item 3 am meisten."
+x |> plot()
+```
+
+Ladungen und Achsenabschnitte sind gleich, die Fehlervarianzen unterscheiden sich. In der Tabelle sind daher Mittelwerte und Kovarianzen gleich, die Varianzen nicht. Die Geraden liegen aufeinander, aber die Fehler streuen unterschiedlich stark: bei $x_1$ am wenigsten, bei $x_3$ am meisten.
+
+### Essenziell tau-äquivalent
+
+```{r}
+#| label: essentially-tau-equivalent-tables
+x <- simulate_model("essentially_tau_equivalent", idealized = TRUE)
+x
+summary(x)
+```
+
+```{r}
+#| label: essentially-tau-equivalent-path
+#| fig-width: 7
+#| fig-height: 5.5
+#| fig-alt: "Pfaddiagramm des essenziell tau-äquivalenten Modells mit drei Items. Alle Ladungen sind 0.7; die Achsenabschnitte 4.2, 3.0 und 1.8 und die Fehlervarianzen 0.1, 0.3 und 0.6 stehen mit Index."
+x |> plot(type = "path")
+```
+
+```{r}
+#| label: essentially-tau-equivalent-lines
+#| fig-width: 7
+#| fig-height: 5
+#| fig-alt: "Liniendiagramm des essenziell tau-äquivalenten Modells. Links verlaufen die drei Geraden parallel und gegeneinander verschoben. Rechts streuen die Fehler unterschiedlich stark, bei Item 1 am wenigsten und bei Item 3 am meisten."
+x |> plot()
+```
+
+Nur die Ladungen sind gleich, deshalb sind in der Tabelle nur die Kovarianzen gleich. Die Geraden sind parallel verschoben, und die Fehler streuen unterschiedlich stark. Die Beispiele oben zu $\tau_1 = \tau_2 + 1.2$ und zu den Varianzen rechnen mit diesen Werten.
+
+### Tau-kongenerisch
+
+```{r}
+#| label: tau-congeneric-tables
+x <- simulate_model("tau_congeneric", idealized = TRUE)
+x
+summary(x)
+```
+
+```{r}
+#| label: tau-congeneric-path
+#| fig-width: 7
+#| fig-height: 5.5
+#| fig-alt: "Pfaddiagramm des tau-kongenerischen Modells mit drei Items. Alle Werte stehen mit Index: Ladungen 0.4, 0.7 und 1.0, Achsenabschnitte 3.6, 3.0 und 2.4, Fehlervarianzen 0.1, 0.3 und 0.6."
+x |> plot(type = "path")
+```
+
+```{r}
+#| label: tau-congeneric-lines
+#| fig-width: 7
+#| fig-height: 5
+#| fig-alt: "Liniendiagramm des tau-kongenerischen Modells. Links sind die drei Geraden verschieden steil und schneiden sich in einem Punkt bei eta gleich 2. Rechts streuen die Fehler unterschiedlich stark."
+x |> plot()
+```
+
+Ladungen, Achsenabschnitte und Fehlervarianzen unterscheiden sich. In der Tabelle unterscheiden sich daher auch die Kovarianzen, etwa $0.4 \cdot 0.7 = 0.28$ für $x_1$ und $x_2$. Die Geraden sind verschieden steil und schneiden sich, hier bei $\eta = 2$.
+
+## Eigene Varianten
+
+Ohne `idealized = TRUE` zieht `simulate_model()` die Parameter zufällig, wie im Quiz. Mit `set.seed()` erhalten Sie bei jedem Aufruf dieselben Werte, mit `n_items` wählen Sie 3 bis 6 Items. `x` zeigt Mittelwerte und Kovarianzmatrix wie in Kapitel 13, `summary(x)` die gezogenen Parameter. `summary()` rundet auf zwei Dezimalstellen. Die Ladungen in diesem Beispiel haben mehr Stellen, daher ergeben die Formeln oben mit den gerundeten Werten die Tabelle nur ungefähr.
+
+```{r}
+#| label: own-model
+#| fig-width: 7
+#| fig-height: 5.5
+#| fig-alt: "Pfaddiagramm eines essenziell tau-äquivalenten Modells mit vier Items und zufällig gezogenen Parametern. Die Ladungen sind gleich und stehen ohne Index, Achsenabschnitte und Fehlervarianzen stehen mit Index."
+set.seed(2026)
+x <- simulate_model("essentially_tau_equivalent", n_items = 4)
+x
+summary(x)
+x |> plot(type = "path")
+```
+
+Mit `n` simuliert `simulate_model()` eine Stichprobe dieser Größe. Die Punkte im Liniendiagramm sind dann die Personen der Stichprobe, und die Muster des Modells gelten nur noch ungefähr.
+
+```{r}
+#| label: own-sample
+#| fig-width: 7
+#| fig-height: 5
+#| fig-alt: "Liniendiagramm einer simulierten Stichprobe von 300 Personen aus einem essenziell tau-äquivalenten Modell mit vier Items. Links verlaufen vier parallele Geraden mit vielen Punkten, rechts streuen die Fehler der vier Items unterschiedlich stark."
+set.seed(2026)
+simulate_model("essentially_tau_equivalent", n_items = 4, n = 300) |> plot()
+```
+
+## Zum Üben
+
+```r
+irtea::play_roulette()
+```
+
+Das Quiz zeigt in jeder Runde Mittelwerte und Kovarianzmatrix eines zufällig gezogenen Messmodells, und Sie bestimmen, welches Modell es ist; weitere Optionen finden Sie auf der Seite [R-Paket](../package.qmd).

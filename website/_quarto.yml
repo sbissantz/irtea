@@ -58,6 +58,8 @@ website:
             text: "12. Diagnostische Rechenkompetenzen II"
           - href: workbook/guete-ii-ex.qmd
             text: "13. Gütekriterien II"
+          - href: workbook/extras.qmd
+            text: "14. Zusatzmaterial"
       - href: package.qmd
         text: R-Paket
   page-footer:

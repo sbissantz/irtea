@@ -8,7 +8,8 @@ simulate_model(
   model = c("parallel", "essentially_parallel", "tau_equivalent",
     "essentially_tau_equivalent", "tau_congeneric"),
   n_items = 3,
-  n = NULL
+  n = NULL,
+  idealized = FALSE
 )
 }
 \arguments{
@@ -16,28 +17,50 @@ simulate_model(
 \code{"tau_equivalent"}, \code{"essentially_tau_equivalent"} und
 \code{"tau_congeneric"}.}
 
-\item{n_items}{Anzahl der Items, 3 bis 6.}
+\item{n_items}{Anzahl der Items, eine ganze Zahl von 3 bis 6.}
 
-\item{n}{Stichprobengröße. \code{NULL} (Voreinstellung) gibt die exakten
-modellimplizierten Werte zurück.}
+\item{n}{Stichprobengröße, eine ganze Zahl ab 10. \code{NULL} (Voreinstellung)
+gibt die exakten modellimplizierten Werte zurück.}
+
+\item{idealized}{\code{FALSE} (Voreinstellung) zieht die Parameter zufällig.
+\code{TRUE} wählt feste Parameter, bei jedem Aufruf dieselben, sodass sich das
+Muster des Modells leicht erkennen lässt. Bei drei Items sind die
+Achsenabschnitte gleich 3 oder 4.2, 3 und 1.8 (beim tau-kongenerischen
+Modell 3.6, 3 und 2.4), die Ladungen gleich 0.7 oder 0.4, 0.7 und 1, die
+Fehlervarianzen gleich 0.3 oder 0.1, 0.3 und 0.6. Bei mehr Items liegen
+die Werte in denselben Bereichen. Mit \code{n} bleibt die Stichprobe zufällig.}
 }
 \value{
 Eine Liste der Klasse \code{measurement_model} mit den Elementen
-\code{model}, \code{means} (Mittelwerte), \code{cov} (Kovarianzmatrix) und \code{n}; bei
-simulierten Werten zusätzlich \code{data} (die simulierten Antworten). Die
-Ausgabe zeigt nur Mittelwerte und Kovarianzmatrix, nicht das Modell.
+\code{model}, \code{means} (Mittelwerte), \code{cov} (Kovarianzmatrix), \code{n} sowie den
+Parametern \code{alpha} (Achsenabschnitte), \code{lambda} (Ladungen) und
+\code{error_var} (Fehlervarianzen). Bei simulierten Werten kommen \code{eta} (die
+Werte der Personen auf der latenten Variable) und \code{data} (die simulierten
+Antworten) hinzu. Die Ausgabe zeigt nur Mittelwerte und Kovarianzmatrix,
+nicht das Modell; \code{\link[=summary.measurement_model]{summary.measurement_model()}} zeigt seine Parameter,
+\code{\link[=plot.measurement_model]{plot.measurement_model()}} zeichnet es.
 }
 \description{
 Erzeugt Mittelwerte und Kovarianzmatrix von Items, die einem der fünf
-Messmodelle der Klassischen Testtheorie folgen. Die Parameter (Mittelwerte,
-Kovarianzen bzw. Ladungen, Fehlervarianzen) werden bei jedem Aufruf neu
-gezogen; mit \code{\link[=set.seed]{set.seed()}} lassen sich die Werte reproduzieren.
+Messmodelle der Klassischen Testtheorie folgen. Jedes Item \eqn{i} folgt
+der Modellgleichung
+\deqn{x_i = \alpha_i + \lambda_i \eta + \varepsilon_i}{x_i = alpha_i +
+lambda_i eta + epsilon_i}
+mit dem Achsenabschnitt \eqn{\alpha_i}, der Ladung \eqn{\lambda_i}, der
+latenten Variable \eqn{\eta \sim N(0, 1)}{eta ~ N(0, 1)} und dem Fehler
+\eqn{\varepsilon_i}{epsilon_i} mit der Fehlervarianz
+\eqn{\mathrm{Var}(\varepsilon_i)}{Var(epsilon_i)}.
+Die Parameter werden bei jedem Aufruf neu gezogen; mit \code{\link[=set.seed]{set.seed()}} lassen
+sich die Werte reproduzieren. Mit \code{idealized = TRUE} sind sie fest gewählt,
+sodass sich das Muster des Modells leicht erkennen lässt.
 }
 \details{
 Ohne \code{n} gibt die Funktion die exakten modellimplizierten Werte zurück, wie
 in den Tabellen der Vorlesung. Mit \code{n} simuliert sie eine Stichprobe dieser
-Größe und gibt deren Mittelwerte und Kovarianzmatrix zurück; dann gelten
-die Muster des Modells nur noch ungefähr.
+Größe: Sie zieht für jede Person einen Wert \eqn{\eta} und für jedes Item
+einen Fehler und berechnet die Antworten aus der Modellgleichung. Dann gibt
+sie Mittelwerte und Kovarianzmatrix der Stichprobe zurück, und die Muster
+des Modells gelten nur noch ungefähr.
 
 Die Modelle zeigen sich so in den Werten:\tabular{llll}{
    Modell \tab Mittelwerte \tab Varianzen \tab Kovarianzen \cr
@@ -52,9 +75,13 @@ Die Modelle zeigen sich so in den Werten:\tabular{llll}{
 set.seed(1)
 simulate_model("tau_equivalent", n_items = 4)
 
+# feste Parameter, bei denen sich das Muster leicht erkennen lässt
+simulate_model("tau_congeneric", idealized = TRUE)
+
 # simulierte Stichprobe: die Muster gelten nur noch ungefähr
 simulate_model("parallel", n = 300)
 }
 \seealso{
-\code{\link[=play_roulette]{play_roulette()}} zum Üben.
+\code{\link[=play_roulette]{play_roulette()}} zum Üben, \code{\link[=summary.measurement_model]{summary.measurement_model()}} für die
+Parameter, \code{\link[=plot.measurement_model]{plot.measurement_model()}} zum Zeichnen.
 }

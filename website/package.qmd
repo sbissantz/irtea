@@ -31,7 +31,7 @@ data(personality_items, package = "irtea")
 
 | Funktion | Zweck | Übungsheft |
 |----------|-------|------------|
-| `simulate_model()` | Erzeugt Mittelwerte und Kovarianzmatrix von Items, die einem der fünf Messmodelle der Klassischen Testtheorie folgen | [Kapitel 13](workbook/guete-ii-ex.qmd) |
+| `simulate_model()` | Erzeugt Mittelwerte und Kovarianzmatrix von Items, die einem der fünf Messmodelle der Klassischen Testtheorie folgen; `summary()` zeigt die Parameter des Modells, `plot()` zeichnet es als Linien- oder Pfaddiagramm | [Kapitel 13](workbook/guete-ii-ex.qmd), [Kapitel 14](workbook/extras.qmd) |
 | `play_roulette()` | Quiz in der Konsole: Erkennen Sie das Messmodell? | [Kapitel 13](workbook/guete-ii-ex.qmd) |
 
 Das Quiz starten Sie mit:
@@ -41,3 +41,12 @@ irtea::play_roulette()
 ```
 
 Mit `play_roulette(n_items = 4)` spielen Sie nur mit vier Items, mit `play_roulette(n = 300)` mit simulierten Stichproben, in denen die Muster nur noch ungefähr gelten.
+
+Mit `plot()` zeichnen Sie ein Messmodell als Liniendiagramm: links für jedes Item die Gerade mit den Antworten simulierter Personen, rechts deren Fehler. Mit `plot(type = "path")` zeichnen Sie es als Pfaddiagramm mit allen Parametern. Mit `idealized = TRUE` sind die Parameter fest gewählt, sodass sich das Muster des Modells leicht erkennen lässt:
+
+```r
+irtea::simulate_model("tau_equivalent", idealized = TRUE) |> plot()
+irtea::simulate_model("tau_equivalent", idealized = TRUE) |> plot(type = "path")
+```
+
+[Kapitel 14](workbook/extras.qmd) zeigt alle fünf Messmodelle in beiden Darstellungen.
