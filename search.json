@@ -49,18 +49,557 @@
     "text": "Zusatzaufgaben\n\nDie folgende Aufgabe ist nicht Teil der Vorlesung, kann Ihnen im Studium aber dennoch nützlich sein: Sie zeigt, wie eine Rezension nach dem aktuellen TBS-DTK abläuft. Die Rezension der SCL-90-R in Aufgabe 8 folgt dagegen noch dem älteren TBS-TK.\n\nAufgabe 10 (Der Ablauf einer TBS-DTK-Rezension) Die Abbildung zeigt den Ablauf einer Rezension nach dem TBS-DTK aus Aufgabe 6; drei Schritte fehlen.\n\n\n\n\n\n\n%%{init: {\"htmlLabels\": false, \"flowchart\": {\"htmlLabels\": false}, \"themeVariables\": {\"fontFamily\": \"Fira Sans\"}, \"themeCSS\": \"background-color: #fafafa;\"}}%%\nflowchart TB\n  classDef step fill:#3B528B,stroke:#3B528B,color:#fff\n  classDef gap fill:#fafafa,stroke:#3B528B,stroke-dasharray: 4 4,color:#23373b\n  classDef done fill:#5DC863,stroke:#5DC863,color:#23373b\n  select[\"Auswahl des Tests durch das DTK\"]:::step\n  commission[\"?\"]:::gap\n  party1[\"Partei 1: Prüfung und Bewertung\"]:::step\n  party2[\"Partei 2: Prüfung und Bewertung\"]:::step\n  joint[\"?\"]:::gap\n  check[\"Prüfung durch das DTK\"]:::step\n  comment[\"?\"]:::gap\n  publish[\"Publikation\"]:::done\n  select --&gt; commission\n  commission --&gt; party1\n  commission --&gt; party2\n  party1 --&gt; joint\n  party2 --&gt; joint\n  joint --&gt; check\n  check --&gt; comment\n  comment --&gt; publish\n\n\n\n\n\n\n\nErgänzen Sie die drei fehlenden Schritte.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nVon oben nach unten:\n\nBeauftragung von zwei Rezensions-Parteien\nGemeinsame Rezension\nStellungnahme der Testautor:innen\n\n\n\n\n\nWie arbeiten die beiden Rezensions-Parteien, bevor sie die gemeinsame Rezension verfassen?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nZwei Rezensions-Parteien beurteilen den Test zunächst unabhängig voneinander und anonym; erst danach verfassen sie eine gemeinsame Rezension, bei Uneinigkeit mit beiden Positionen. Die Testautor:innen dürfen nur auf sachliche Fehler hinweisen, nicht die Bewertungen ändern lassen. Bewertet wird kriterienorientiert, ohne Vergleich mit anderen Tests.\n\n\n\n\nWas geschieht, wenn sich die beiden Parteien nicht auf eine gemeinsame Fassung einigen können?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nDie Rezension stellt die unterschiedlichen Positionen dar; über die formalisierten Bewertungen entscheidet dann das DTK.\n\n\n\n\nWozu dürfen die Testautor:innen Stellung nehmen?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nNur zu sachlichen Fehlern im Entwurf der Rezension, nicht dazu, ob sie mit den Bewertungen einverstanden sind.\n\n\n\n\nFassen Sie aus Ihren Antworten zu den Teilen a bis d zusammen, was das Besondere an diesem Ablauf ist.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nZum Beispiel: Zwei unabhängige, anonyme Urteile werden erst danach zu einer gemeinsamen Rezension zusammengeführt, Uneinigkeit wird offen dargestellt, und die Testautor:innen können die Bewertungen nicht beeinflussen. So sollen die Rezensionen möglichst unabhängig und unvoreingenommen sein."
   },
   {
-    "objectID": "workbook/diagnostic-i-ex.html",
-    "href": "workbook/diagnostic-i-ex.html",
-    "title": "6 Diagnostische Rechenkompetenzen I",
+    "objectID": "workbook/construction-ex.html",
+    "href": "workbook/construction-ex.html",
+    "title": "4 Schritte der Testkonstruktion",
     "section": "",
-    "text": "Runden Sie Ergebnisse bei Berechnungen kaufmännisch auf zwei Nachkommastellen. Alle Fälle und Daten sind fiktiv."
+    "text": "In diesem Kapitel werden Sie anhand verschiedener Beispiele üben, welche Vorüberlegungen getroffen werden müssen, um ein Konstrukt mit einem Testverfahren zu erfassen. Insbesondere lernen Sie das Konstrukt Arbeitsengagement sowie ein Testverfahren zur Erfassung dieses Konstrukts kennen. In weiteren Aufgaben wird thematisiert, welche Antwortformate für welche Itemtypen geeignet sind und welche Vor- und Nachteile die verschiedenen Antwortformate haben.\n\nAufgabe 1 (Vorüberlegungen zur Abiturprüfung) Das Kultusministerium steht alljährlich vor der Aufgabe, neue und rechtssichere Abiturprüfungen im Fach Mathematik zu entwickeln. Welche Vorüberlegungen zur Konstruktdefinition müssen bei der Konzeption einer solchen Abschlussprüfung berücksichtigt werden? Gehen Sie dabei explizit auf die folgenden Aspekte ein:\n\nArt des gemessenen Merkmals\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nKontinuierlich (quantitativ), mehrdimensional, Trait\n\n\n\n\nTestart\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nLeistungstest\n\n\n\n\nZielgruppe\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nAbiturient:innen\n\n\n\n\nTestlänge\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nEine Länge, die in der Bearbeitungszeit (z. B. 240 min) gut zu bewältigen ist\n\n\n\n\nTestadministration\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nPaper-Pencil, Gruppentestung\n\n\n\n\nNützlichkeit (praktische Relevanz)\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nGegeben: Jedes Jahr wird eine neue Abiturprüfung benötigt, um die Mathematikleistung der Abiturient:innen korrekt einzuschätzen.\n\n\n\n\n\nAufgabe 2 (Methoden zur Eingrenzung des Konstrukts) Ein Forschungsteam plant einen Fragebogen zur Erfassung belastender Kindheitserfahrungen. Da es in der Fachliteratur keine einheitliche Definition dieses Konstrukts gibt, muss es zunächst eingegrenzt und operationalisiert werden. Welcher Ansatz zur Konstrukteingrenzung wird in den folgenden Beispielen jeweils beschrieben?\n\nDas Forschungsteam fasst die gängigen Ansätze, Modelle und Definitionen aus Fachzeitschriften und Lehrbüchern zusammen und entwickelt darauf aufbauend eine neue, integrierte Definition.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nLiteraturrecherche (Top-down)\n\n\n\n\nDie Forschenden führen standardisierte Interviews mit 38 Patient:innen einer klinischen Traumastation durch, um deren konkrete, subjektive Belastungserfahrungen in der Kindheit zu erfassen.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nStandardisiertes Befragungsinstrument, hier ein standardisiertes Interview (Bottom-up)\n\n\n\n\nSie befragen niedergelassene Kinderärzt:innen sowie Kinder- und Jugendlichenpsychotherapeut:innen, welche Kernmerkmale nach ihrer beruflichen Erfahrung eine belastende Kindheitserfahrung ausmachen.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nBefragung von Expert:innen (Top-down)\n\n\n\n\n\nAufgabe 3 (Konstrukt Arbeitsengagement) Bevor ein psychologisches Testverfahren entwickelt werden kann, muss die wichtigste Frage überhaupt beantwortet werden: Was genau soll eigentlich gemessen werden? Am Anfang steht immer die präzise Definition des sogenannten Konstrukts. Im Folgenden wird beispielhaft das Konstrukt Arbeitsengagement betrachtet. Eine mögliche Definition liefern Schaufeli et al. (2002) in ihrem Artikel:\n\n„Hence, engagement is defined as a positive, fulfilling, work-related state of mind that is characterized by vigor, dedication, and absorption. Rather than a momentary and specific state, engagement refers to a more persistent and pervasive affective-cognitive state that is not focused on any particular object, event, individual, or behavior. Vigor is characterized by high levels of energy and mental resilience while working, the willingness to invest effort in one’s work, and persistence even in the face of difficulties. Dedication is characterized by a sense of significance, enthusiasm, inspiration, pride, and challenge. Instead of involvement we prefer to use the term dedication. Although, involvement – like dedication (see above) – is usually defined in terms of psychological identification with one’s work or one’s job (Kanungo, 1982; Lawler and Hall, 1970), whereby the latter goes one step beyond, both quantitatively as well as qualitatively. In a qualitative [sic] sense, dedication refers to a particularly strong involvement that goes one step further than the usual level of identification. In a qualitative sense, dedication has a wider scope by not only referring to a particular cognitive or belief state but including the affective dimension as well. The final dimension of engagement, absorption, is characterized by being fully concentrated and deeply engrossed in one’s work, whereby time passes quickly and one has difficulties with detaching oneself from work. Being fully absorbed in one’s work comes close to what has been called ‚flow‘, a state of optimal experience that is characterized by focused attention, clear mind, mind and body unison, effortless concentration, complete control, loss of self-consciousness, distortion of time, and intrinsic enjoyment (Csikszentmihalyi, 1990). However, typically, flow is a more complex concept that includes many aspects and refers to rather particular, short-term ‚peak‘ experiences instead of a more pervasive and persistent state of mind, as is the case with engagement.“ (S. 74–75)\n\n\nGanz allgemein: Was ist ein Konstrukt?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nEin theoretisches, nicht direkt beobachtbares Konzept, das erst über beobachtbare Verhaltensweisen (Indikatoren) zugänglich wird.\n\n\n\nBestimmen Sie anhand der Definition die Art des Merkmals.\n\nKontinuierlich oder kategorial?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nKontinuierlich\n\n\n\n\nEindimensional oder mehrdimensional?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nMehrdimensional mit drei Dimensionen: Vigor (Energie und mentale Widerstandsfähigkeit), Dedication (Bedeutsamkeit, Begeisterung, Inspiration, Stolz und Herausforderung) und Absorption (Vertiefung in die Arbeit)\n\n\n\n\nStabile Eigenschaft (Trait) oder Zustand (State)?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nTrait: ein überdauernder Zustand, nicht ein einzelner Moment (ursprünglich mit „im Allgemeinen“-Instruktion). Eine State-Erfassung ist möglich, wenn die Fragestellung auf konkrete Zeiträume oder Situationen zielt.\n\n\n\n\n\nAufgabe 4 (Trait- und State-Instruktion für Arbeitsengagement) Arbeitsengagement lässt sich sowohl als stabiles Personenmerkmal (Trait) als auch als schwankender Zustand (State) konzipieren. Wie könnte eine Instruktion lauten, wenn mit den folgenden Items ein Trait erfasst werden soll, und wie, wenn ein State erfasst werden soll?\n\nIch bin begeistert von meiner Arbeit.\nIch fühle mich glücklich, wenn ich viel arbeite.\nBei der Arbeit strotze ich vor Energie.\nBei meiner Arbeit fühle ich mich stark und lebhaft.\nIch bin in meine Arbeit vertieft.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\nTrait: „In der folgenden Liste finden Sie Aussagen dazu, wie man die Arbeit erleben kann. Wählen Sie bitte die Antwort aus, die am besten auf Sie zutrifft.“ (1 = „nie“ bis 6 = „immer (jeden Tag)“)\nState: „Wie haben Sie heute Ihre Arbeit erlebt?“ (1 = „überhaupt nicht“ bis 5 = „sehr“); die Items stehen dann in der Vergangenheitsform („Ich war begeistert von meiner Arbeit.“).\n\n\n\n\n\n\nAufgabe 5 (UWES-3 zur Erfassung des Arbeitsengagements) Die Utrecht Work Engagement Scale (UWES) ist ein international verbreiteter Fragebogen zur Erfassung von Arbeitsengagement. Eine Kurzversion ist die UWES-3, die Schaufeli et al. (2019) in einer Validierungsstudie untersucht haben. Lesen Sie für die Beantwortung der Fragen die folgenden Auszüge aus ihrem Artikel:\n\nAbstract und Einführung (bis zum Satz „The aim of the current paper …“)\nAbschnitt Method, davon nur die Unterabschnitte\n\nSample and Procedure (nur die ersten zwei Sätze)\nMeasures (nur den Teil mit der Überschrift UWES-3)\n\nAbschnitt Discussion (nur bis zum Ende der Aufzählungen)\nAbschnitt Final Note\n\nBitte ziehen Sie daraus die fehlenden Informationen zu den „Vorüberlegungen“: Testart, Zielgruppe, Testlänge/Testzeit, Testadministration und Nützlichkeit.\n\nUm welche Testart handelt es sich bei der UWES-3?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nPsychometrischer Persönlichkeitstest/-fragebogen\n\n\n\n\nFür welche Zielgruppe wurde die UWES-3 konzipiert?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nBeschäftigte aus verschiedenen Berufskontexten; die Validierungsstudie nutzte Stichproben aus Finnland, Japan, den Niederlanden, Belgien (Flandern) und Spanien; die Ergebnisse sind nicht automatisch repräsentativ für alle Beschäftigten der jeweiligen Länder.\n\n\n\n\nWie viele Items enthält der Test und welche Dimension(en) wird/werden damit erfasst?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nInsgesamt 3 Items, je eines für Vigor, Dedication und Absorption\n\n\n\n\nWie ist die UWES-3 anzuwenden? Geben Sie bei jeder der beiden folgenden Aussagen an, ob sie zutrifft oder nicht.\n\nFür die UWES-3 wird in den zu lesenden Abschnitten nur die computerbasierte Anwendung empfohlen.\nIn den zu lesenden Abschnitten fehlt eine Empfehlung zur Einzel- oder Gruppentestung. Es ist aber davon auszugehen, dass die UWES-3 in beiden Formen angewendet werden kann.\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\nTrifft nicht zu.\nTrifft zu.\n\n\n\n\n\nWelche Argumente sprechen für die Nützlichkeit der UWES-3?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nHohe Ökonomie; Anwendung in großen Surveys und internationalen Studien möglich\n\n\n\n\n\nAufgabe 6 (Nomologisches Netzwerk des Arbeitsengagements) In der psychologischen Forschung reicht eine Definition nicht aus: Für eine hohe Konstruktvalidität muss ein Konstrukt auch präzise von anderen Konstrukten abgegrenzt werden. Nur so lässt sich prüfen, ob ein Test wirklich das misst, was er messen soll. Einen theoretischen Rahmen dafür bietet das nomologische Netzwerk (Cronbach & Meehl, 1955).\n\nErklären Sie in eigenen Worten, was ein nomologisches Netzwerk ist und warum es für den Nachweis der Konstruktvalidität eines Fragebogens wie der UWES-3 zur Erfassung des Arbeitsengagements unverzichtbar ist.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nEin theoretisch begründetes Muster erwarteter Beziehungen zwischen einem Konstrukt, verwandten Konstrukten, Einflussgrößen und Kriterien. Es liefert Validitätsevidenz, wenn das beobachtete Muster den Erwartungen entspricht: Es zeigt, wo sich Arbeitsengagement mit ähnlichen Konstrukten überschneidet und wo es sich von ihnen abgrenzt.\n\n\n\n\nLesen Sie nun die beiden Unterabschnitte Engagement and Employee Well-Being und Engagement and the Job Demands-Resources Model aus der Einführung des Artikels von Schaufeli et al. (2019). Geben Sie für jede der folgenden Variablen an, ob im Text ein Zusammenhang mit Arbeitsengagement angenommen wird. Falls ja: Ist er positiv oder negativ, und wie wird er theoretisch begründet?\n\nBurnout\nLangeweile (Job Boredom)\nArbeitszufriedenheit\nHinderliche Arbeitsanforderungen\nJob-Ressourcen\nPersönliche Ressourcen\nWorkaholism\nNarzissmus\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nBurnout und Langeweile sollten im Allgemeinen negativ mit Arbeitsengagement zusammenhängen. Workaholism ist theoretisch unterscheidbar; Richtung und Stärke können von der Operationalisierung abhängen. Arbeitszufriedenheit sollte positiv zusammenhängen, aber nicht identisch sein. Job- und persönliche Ressourcen werden gemäß JD-R-Modell eher positiv erwartet; hinderliche Arbeitsanforderungen eher negativ. Narzissmus wird im Text nicht erwähnt.\n\n\n\n\nAngenommen, Sie haben selbst einen Test zur Erfassung des Arbeitsengagements entwickelt und möchten ihn validieren. In Ihren Daten zeigt sich eine sehr hohe Korrelation (\\(r = 0.85\\)) zwischen Ihrem Test und einer bestehenden Skala für Arbeitszufriedenheit. Was sagt dieses Ergebnis über die Konstruktvalidität Ihres Messinstruments aus?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nHinweis auf eine mögliche Gefährdung der diskriminanten Validität: Die Abgrenzung von Arbeitszufriedenheit ist möglicherweise unzureichend. Die Korrelation allein beweist aber nicht, dass beide Konstrukte identisch sind; Definitionen, Iteminhalte, Messfehler und weitere Validitätsevidenz sind zu prüfen.\n\n\n\n\n\nAufgabe 7 (Fallbeispiel Prüfungsangst) Ein Forschungsteam entwickelt einen Fragebogen zur Erfassung von Prüfungsangst bei Schüler:innen kurz vor dem Mathematik-Abitur. Die Schule möchte sowohl besonders belastete Schüler:innen identifizieren als auch die durchschnittliche Prüfungsangst zwischen Klassen vergleichen. Der Fragebogen soll während einer Unterrichtsstunde eingesetzt werden.\n\nWelche Zielgruppe, Testart und Testadministration liegen nahe? Welche Informationen fehlen noch, bevor Sie die Testlänge festlegen?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\nZielgruppe: Schüler:innen der gymnasialen Oberstufe kurz vor dem Mathematik-Abitur\nTestart: psychometrischer Fragebogen zur Erfassung typischen Verhaltens (kein Leistungstest)\nAdministration: digitale oder papierbasierte Gruppentestung im Klassenverband\nFehlende Informationen: reine Bearbeitungszeit innerhalb der Unterrichtsstunde, geplante Struktur (eindimensional oder mit Subskalen), angestrebte Messgenauigkeit (Individualdiagnostik erfordert höhere Reliabilität und meist mehr Items als ein Klassenvergleich)\n\n\n\n\n\nSollte Prüfungsangst hier als Trait, als State oder je nach Fragestellung als beides operationalisiert werden?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\nState: für den Klassenvergleich und die akute Belastung direkt vor der Prüfung\nTrait: für die Identifikation besonders belasteter Schüler:innen, um zeitstabile Ängstlichkeit von der Tagesform zu trennen\nFazit: Kombination (zweigeteilter Test) oder Operationalisierung als situationsspezifischer Trait (generelle Angst bezogen auf das Setting „Mathe-Prüfung“) sinnvoll\n\n\n\n\n\nFormulieren Sie ein Item für eine State-Erfassung und eines für eine Trait-Erfassung.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\nState: „Wenn ich jetzt an das bevorstehende Mathematik-Abitur denke, schlägt mein Herz schneller.“\nTrait: „Vor Mathematikprüfungen bin ich meistens schon Tage vorher nervös.“\n\n\n\n\n\nWelche ethischen und praktischen Aspekte sind zu beachten, wenn die Ergebnisse zur Identifikation besonders belasteter Schüler:innen verwendet werden?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\nEthisch: Vertraulichkeit und Datenschutz, keine Stigmatisierung; Screening nur, wenn konkrete Hilfsangebote (z. B. Schulpsychologie) bereitstehen; informierte Einwilligung der Schüler:innen bzw. Erziehungsberechtigten\nPraktisch: Fehlklassifikationen durch Messfehler oder Verfälschung, daher keine Entscheidung allein auf Basis des Tests; das Ausfüllen direkt vor der Prüfung kann die Angst verstärken (Reaktivität)\n\n\n\n\n\nEine neue Skala für Prüfungsangst korreliert sehr hoch mit einer etablierten Skala für allgemeine Ängstlichkeit. Was bedeutet das für die Konstruktvalidität?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nDie diskriminante Validität ist gefährdet: Die Skala misst möglicherweise keine spezifische Prüfungsangst, sondern allgemeine Ängstlichkeit (Konstruktredundanz).\n\n\n\n\n\nAufgabe 8 (Antwortformate) Ordnen Sie jeder Situation eines der folgenden Formate zu:\n\nErgänzungsaufgabe\nKurzaufsatzaufgabe\nZuordnungsaufgabe\nUmordnungsaufgabe\nDichotome Auswahlaufgabe\nAuswahlaufgabe\nAnalogskala\nRatingskala\nAtypisches Antwortformat\n\n\nEine Person ergänzt einen fehlenden Fachbegriff.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nErgänzungsaufgabe\n\n\n\n\nEine Person verfasst einen kurzen freien Text zu einer Fragestellung.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nKurzaufsatzaufgabe\n\n\n\n\nBegriffe werden passenden Definitionen zugeordnet.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nZuordnungsaufgabe\n\n\n\n\nBegriffe werden nach einer Regel sortiert.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nUmordnungsaufgabe\n\n\n\n\nEine Person beantwortet eine Ja/Nein-Frage zu einer Einstellung.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nDichotome Auswahlaufgabe\n\n\n\n\nEine Person wählt in einem Wissenstest eine Antwort aus mehreren Alternativen.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nAuswahlaufgabe\n\n\n\n\nEine Person markiert ihre aktuelle Zufriedenheit auf einer visuellen Linie.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nAnalogskala\n\n\n\n\nEine Person gibt auf einer Skala mit graduell abgestuften Antwortkategorien an, wie sehr sie einer Aussage zustimmt.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nRatingskala\n\n\n\n\nEine Person bearbeitet eine Aufgabe in einem Konzentrationstest mit besonderer Aufgabenstruktur.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nAtypisches Antwortformat\n\n\n\n\n\nAufgabe 9 (Vor- und Nachteile der Aufgabenformate)  \n\nFür welche Aufgabenformate benötigt man ein Kodierschema?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nErgänzungsaufgaben, Kurzaufsatzaufgaben\n\n\n\n\nSortieren Sie die Aufgabentypen nach der Wahrscheinlichkeit, mit der man die richtige Lösung erraten bzw. zufällig angeben kann: dichotome Aufgabe, Kurzaufsatzaufgabe, Zuordnungsaufgabe, Ergänzungsaufgabe.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nVon der geringsten zur höchsten Ratewahrscheinlichkeit: Kurzaufsatzaufgabe, Ergänzungsaufgabe, Zuordnungsaufgabe, dichotome Aufgabe\n\n\n\n\nWelches Antwortformat eignet sich besonders gut, um Kreativität zu erfassen?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nKurzaufsatzaufgaben\n\n\n\n\n\nAufgabe 10 (Antwortalternativen bei Auswahl- und Zuordnungsaufgaben)  \n\nWorauf muss bei der Generierung von Antwortalternativen für Auswahlaufgaben in Leistungstests besonders geachtet werden, worauf in Persönlichkeitstests?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\nAllgemein: Anzahl der Antwortkategorien\nLeistungstests: mehrere disjunkte Antwortkategorien, Qualität der Distraktoren, Anzahl der richtigen Antworten (meist nur eine)\nPersönlichkeitstests: disjunkte Antwortkategorien, Exhaustivität\n\n\n\n\n\nWie lässt sich bei Zuordnungsaufgaben die Ratewahrscheinlichkeit senken?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nViele Antwortalternativen; attraktive Distraktoren\n\n\n\n\n\nAufgabe 11 (Unglücklich gewählte Antwortformate) Warum sind die Antwortformate der folgenden Items unglücklich gewählt?\n\nIch reise gerne allein.\n\nNiemals\nSelten\nKaum\nImmer\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nDie Abstufungen sind sehr unterschiedlich; „selten“ und „kaum“ sind schwer zu unterscheiden.\n\n\n\n\nWas war die wichtigste Bezugsperson in Ihrer Kindheit?\n\nMeine Mutter\nMein Vater\nMein Bruder\nMeine Schwester\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nNicht exhaustiv: Andere Personen können nicht angegeben werden.\n\n\n\n\nWie lautet die Hauptstadt von Nicaragua?\n\nManagua\nTegucigalpa\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nDichotomes Antwortformat mit einer Ratewahrscheinlichkeit von 50 %\n\n\n\n\nBitte geben Sie Ihren derzeitigen Beziehungsstand an.\n\nSingle\nIn einer Beziehung\nGeschieden\nVerheiratet\nVerwitwet\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nNicht disjunkt: Man kann z. B. geschieden oder verwitwet und trotzdem in einer Beziehung sein.\n\n\n\n\nWie ist Ihre Stimmung in diesem Augenblick?\nsehr schlecht |————————————×————————————————————————| sehr gut\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nDie Differenziertheit der Messung entspricht in der Regel nicht der Differenziertheit des Urteils.\n\n\n\n\nWie sehr stimmen Sie dieser Aussage zu: „Atomkraft sollte abgeschafft werden.“\n\nStimme gar nicht zu\nStimme eher nicht zu\nTeils/teils\nStimme eher zu\nStimme völlig zu\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nDie Mittelkategorie kann aus anderen Gründen als einer mittleren Ausprägung gewählt werden (fehlende Motivation, Verständnisprobleme, Antwortverweigerung). Eine zusätzliche Kategorie „keine Angabe“ vermeidet Reaktanz.\n\n\n\n\nWie oft machen Sie Sport?\n\n0 – nie\n1 – sehr selten\n2 – selten\n3 – ab und zu\n4 – oft\n5 – sehr oft\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nDie Zahlen suggerieren Intervallskalenniveau, obwohl die Abstände zwischen den sehr unterschiedlichen Abstufungen nicht gleich groß sein müssen. Die vielen Stufen können die Befragten überfordern; durchschnittliche Zeitangaben pro Woche wären eventuell sinnvoller.\n\n\n\n\nWie oft trinken Sie Alkohol?\n\nNie\nManchmal\nImmer\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nZu wenige Stufen: Die meisten Befragten würden „manchmal“ wählen, das Item differenziert kaum zwischen Personen. Besser wären zusätzlich „selten“ und „oft“ oder durchschnittliche Mengenangaben pro Woche.\n\n\n\n\n\n\n\n\nLiteratur\n\nCronbach, L. J., & Meehl, P. E. (1955). Construct validity in psychological tests. Psychological Bulletin, 52(4), 281–302. https://doi.org/10.1037/h0040957\n\n\nSchaufeli, W. B., Salanova, M., González-Romá, V., & Bakker, A. B. (2002). The measurement of engagement and burnout: A two sample confirmatory factor analytic approach. Journal of Happiness Studies, 3(1), 71–92. https://doi.org/10.1023/A:1015630930326\n\n\nSchaufeli, W. B., Shimazu, A., Hakanen, J., Salanova, M., & De Witte, H. (2019). An ultra-short measure for work engagement: The UWES-3 validation across five countries. European Journal of Psychological Assessment, 35(4), 577–591. https://doi.org/10.1027/1015-5759/a000430"
   },
   {
-    "objectID": "workbook/diagnostic-i-ex.html#literatur",
-    "href": "workbook/diagnostic-i-ex.html#literatur",
-    "title": "6 Diagnostische Rechenkompetenzen I",
+    "objectID": "slides/basics-inp.html#einordnung",
+    "href": "slides/basics-inp.html#einordnung",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Einordnung",
+    "text": "Einordnung\nB.F.3 Übung zu Diagnostik/Testtheorie\nBasis dieser Übung bilden die zwei Vorlesungen\n\nB.F.1 Grundlagen der Diagnostik\nB.F.2 Grundlagen der Testtheorie\n\nWeitere Informationen finden Sie im Modulhandbuch."
+  },
+  {
+    "objectID": "slides/basics-inp.html#rahmenbedingungen",
+    "href": "slides/basics-inp.html#rahmenbedingungen",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Rahmenbedingungen",
+    "text": "Rahmenbedingungen\n\n\n\n\n\n\nVoraussetzungen für die Vergabe von Leistungspunkten\n\n\n\nInsgesamt vier unangekündigte Übungsaufgaben\nBearbeitung der Übungsaufgaben in Präsenzsitzungen\nAktive Teilnahme an mindestens zwei Übungsaufgaben\nUnterschrift auf der Anwesenheitsliste gilt als Nachweis"
+  },
+  {
+    "objectID": "slides/basics-inp.html#auswahl-an-lernzielen",
+    "href": "slides/basics-inp.html#auswahl-an-lernzielen",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Auswahl an Lernzielen",
+    "text": "Auswahl an Lernzielen\n\nFormulierung einer diagnostischen Fragestellung\nVerständnis der Gütekriterien für Erfassungsmethoden\nVerständnis der Stärken und Schwächen gängiger Testtheorien\nBestimmung von Itemkennwerten und Gütekriterien\nVerdichtung von Informationen zu einem diagnostischen Urteil"
+  },
+  {
+    "objectID": "slides/basics-inp.html#semesterübersicht",
+    "href": "slides/basics-inp.html#semesterübersicht",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Semesterübersicht",
+    "text": "Semesterübersicht\n\n\n\n\n\n\n\n\nNr.\nDatum\nThema\n\n\n\n\n1\nab 20.10.\nEinführung & Rechenkompetenzen\n\n\n2\nab 27.10.\nRechenkompetenzen\n\n\n3\nab 03.11.\nGütekriterien\n\n\n4\nab 10.11.\nSchritte der Testkonstruktion & Erstellung eines Testentwurfs\n\n\n\n\nLektürewoche\n\n\n5\nab 24.11.\nKlassische Testtheorie\n\n\n6\nab 01.12.\nDiagnostische Rechenkompetenzen I\n\n\n7\nab 08.12.\nItem-Response-Theorie\n\n\n8\nab 15.12.\nExploratorische Faktorenanalyse I\n\n\n\n\nWeihnachtsferien\n\n\n9\nab 05.01.\nExploratorische Faktorenanalyse II\n\n\n10\nab 12.01.\nItemanalyse I\n\n\n11\nab 19.01.\nItemanalyse II, Itemselektion und Testrevision\n\n\n12\nab 26.01.\nDiagnostische Rechenkompetenzen II\n\n\n13\nab 02.02.\nGütekriterien II"
+  },
+  {
+    "objectID": "slides/basics-inp.html#übungsmöglichkeiten-kommunikation",
+    "href": "slides/basics-inp.html#übungsmöglichkeiten-kommunikation",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Übungsmöglichkeiten & Kommunikation",
+    "text": "Übungsmöglichkeiten & Kommunikation\n\nSynchron: zu den offiziellen Gruppenzeiten\nAsynchron: z. B. in selbstorganisierten Lerngruppen"
+  },
+  {
+    "objectID": "slides/basics-inp.html#synchrone-übungsmöglichkeiten",
+    "href": "slides/basics-inp.html#synchrone-übungsmöglichkeiten",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Synchrone Übungsmöglichkeiten",
+    "text": "Synchrone Übungsmöglichkeiten\nDie Übung bietet die Möglichkeit\n\nFragen zu stellen\nAufgaben zu bearbeiten\nErgebnisse zu diskutieren"
+  },
+  {
+    "objectID": "slides/basics-inp.html#übungsaufgaben",
+    "href": "slides/basics-inp.html#übungsaufgaben",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Übungsaufgaben",
+    "text": "Übungsaufgaben\nEs gibt zahlreiche Übungsaufgaben\n\nNicht alle stehen im Fokus der Präsenzsitzungen\nErgebnisse zu allen Aufgaben stehen im Übungsheft (ohne Lösungswege)\nSelbststudium ist ein elementarer Bestandteil\nSelbstorganisierte Lerngruppen sind ein bewährtes Mittel"
+  },
+  {
+    "objectID": "slides/basics-inp.html#lernressourcen",
+    "href": "slides/basics-inp.html#lernressourcen",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Lernressourcen",
+    "text": "Lernressourcen\n\nVorlesungsfolien und -inhalte\nÜbungsinhalte und -aufgaben auf der Homepage\nWeiterführende Literatur (z. B. Moosbrugger & Kelava, 2020)\nGoogle & Künstliche Intelligenz als Hilfsmittel, nicht als Ersatz!\n\nMaßgeblich sind die Inhalte der Vorlesung, danach die der Übung. Die weiterführende Literatur erhalten Sie in der RPTU-Bibliothek."
+  },
+  {
+    "objectID": "slides/basics-inp.html#übungen",
+    "href": "slides/basics-inp.html#übungen",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Übungen",
+    "text": "Übungen\nÜbungen zu diesem Thema: Übungsheft, Kapitel 1 & 2"
+  },
+  {
+    "objectID": "slides/basics-inp.html#literatur",
+    "href": "slides/basics-inp.html#literatur",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
     "section": "Literatur",
     "text": "Literatur\n\n\nMoosbrugger, H., & Kelava, A. (Hrsg.). (2020). Testtheorie und Fragebogenkonstruktion (3. Aufl.). Springer Berlin Heidelberg. https://doi.org/10.1007/978-3-662-61532-4"
+  },
+  {
+    "objectID": "slides/construction-inp.html#semesterübersicht",
+    "href": "slides/construction-inp.html#semesterübersicht",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Semesterübersicht",
+    "text": "Semesterübersicht\n\n\n\n\n\n\n\n\nNr.\nDatum\nThema\n\n\n\n\n1\nab 20.10.\nEinführung & Rechenkompetenzen\n\n\n2\nab 27.10.\nRechenkompetenzen\n\n\n3\nab 03.11.\nGütekriterien\n\n\n4\nab 10.11.\nSchritte der Testkonstruktion & Erstellung eines Testentwurfs\n\n\n\n\nLektürewoche\n\n\n5\nab 24.11.\nKlassische Testtheorie\n\n\n6\nab 01.12.\nDiagnostische Rechenkompetenzen I\n\n\n7\nab 08.12.\nItem-Response-Theorie\n\n\n8\nab 15.12.\nExploratorische Faktorenanalyse I\n\n\n\n\nWeihnachtsferien\n\n\n9\nab 05.01.\nExploratorische Faktorenanalyse II\n\n\n10\nab 12.01.\nItemanalyse I\n\n\n11\nab 19.01.\nItemanalyse II, Itemselektion und Testrevision\n\n\n12\nab 26.01.\nDiagnostische Rechenkompetenzen II\n\n\n13\nab 02.02.\nGütekriterien II"
+  },
+  {
+    "objectID": "slides/construction-inp.html#schritte-der-testkonstruktion",
+    "href": "slides/construction-inp.html#schritte-der-testkonstruktion",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Schritte der Testkonstruktion",
+    "text": "Schritte der Testkonstruktion\n\nKonstruktdefinition\nItemgenerierung & Erstellung eines Testentwurfs\n(Qualitative) Pilotierung des ersten Testentwurfs & Revision\nEmpirische Überprüfung des zweiten Testentwurfs & Revision\nEmpirische Überprüfung (ggf. erneute Revision)\nValidierung\nNormierung"
+  },
+  {
+    "objectID": "slides/construction-inp.html#vorüberlegungen-merkmal-und-testart",
+    "href": "slides/construction-inp.html#vorüberlegungen-merkmal-und-testart",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Vorüberlegungen: Merkmal und Testart",
+    "text": "Vorüberlegungen: Merkmal und Testart\n\nArt des Merkmals\n\nKontinuierlich oder kategorial?\nEindimensional oder mehrdimensional?\nStabile Eigenschaft (Trait) oder Zustand (State)?\n\nTestart\n\nLeistungstest\nPersönlichkeitstest/-fragebogen\nProjektive Verfahren etc."
+  },
+  {
+    "objectID": "slides/construction-inp.html#vorüberlegungen-rahmenbedingungen",
+    "href": "slides/construction-inp.html#vorüberlegungen-rahmenbedingungen",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Vorüberlegungen: Rahmenbedingungen",
+    "text": "Vorüberlegungen: Rahmenbedingungen\n\nZielgruppe\nTestlänge und Testzeit\nTestadministration\n\nPaper-Pencil oder Computer?\nEinzel- oder Gruppentestung?\n\nNützlichkeit"
+  },
+  {
+    "objectID": "slides/construction-inp.html#eingrenzung-des-merkmals",
+    "href": "slides/construction-inp.html#eingrenzung-des-merkmals",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Eingrenzung des Merkmals",
+    "text": "Eingrenzung des Merkmals\nErstellung der Konstruktdefinition: Vorgehensweisen\n\nTop-down: zuerst Konstruktdefinition erstellen, dann Items generieren\n\nV. a. sinnvoll, wenn schon Wissen über das Konstrukt vorhanden ist\n\nBottom-up: zuerst Items generieren, dann Konstruktdefinition erstellen\n\nV. a. sinnvoll bei neuen Konstrukten\n\nBeide Vorgehensweisen können auch kombiniert werden"
+  },
+  {
+    "objectID": "slides/construction-inp.html#methoden-zur-eingrenzung-des-merkmals",
+    "href": "slides/construction-inp.html#methoden-zur-eingrenzung-des-merkmals",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Methoden zur Eingrenzung des Merkmals",
+    "text": "Methoden zur Eingrenzung des Merkmals\nTop-down\n\nBefragung von Expert:innen (ggf. auch Laien)\nLiteraturrecherche (Bücher, Überblicksartikel, Datenbanken, bestehende Verfahren)\n\nBottom-up\n\nItems generieren, gemeinsame Aspekte als Grundlage der Konstruktdefinition\nStandardisierte Beobachtungs- oder Befragungsinstrumente (z. B. Critical Incident Technique)\n\n→ Alle Methoden liefern Indikatoren des Konstrukts und Zusammenhänge zu anderen Konstrukten („nomologisches Netzwerk“)"
+  },
+  {
+    "objectID": "slides/construction-inp.html#item--und-antwortformate",
+    "href": "slides/construction-inp.html#item--und-antwortformate",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Item- und Antwortformate",
+    "text": "Item- und Antwortformate\nWelche beiden grundlegenden Itemformate werden unterschieden?\n\nSingle-Stimulus: Es wird jeweils nur ein Itemstamm vorgegeben.\nForced-Choice: Es werden gleichzeitig zwei oder mehr Itemstämme vorgegeben.\n\nItemstamm und Antwortformat sind eine untrennbare Einheit.\n\nDas Antwortformat ist die reaktive Komponente des Items.\nMit dem Antwortformat wird die Reaktion auf einen Stimulus (Itemstamm) kodiert.\nDie Konstruktion des Antwortformats muss auf den Iteminhalt angepasst werden."
+  },
+  {
+    "objectID": "slides/construction-inp.html#antwortformate",
+    "href": "slides/construction-inp.html#antwortformate",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Antwortformate",
+    "text": "Antwortformate\n\nFreies Antwortformat\n\nBeantwortung des Items ist nicht oder nur in geringem Maße durch Antwortvorgaben eingeschränkt\n\nGebundenes Antwortformat\n\nVorgabe konkreter Lösungsmöglichkeiten oder Antwortalternativen\n\nAtypische Antwortformate\n\nZ. B. Durchstreichtests"
+  },
+  {
+    "objectID": "slides/construction-inp.html#fehlerquellen-bei-der-itembeantwortung",
+    "href": "slides/construction-inp.html#fehlerquellen-bei-der-itembeantwortung",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Fehlerquellen bei der Itembeantwortung",
+    "text": "Fehlerquellen bei der Itembeantwortung\nSystematische Fehler erzeugen konstruktirrelevante Varianz und verringern dadurch die Validität.\n\nVerzerrungstendenzen\n\nAntwortstile\nSozial erwünschtes Antworten\nUnaufmerksames Antworten\n\nMotivation\nReihenfolgeeffekte\nNegativ gepolte Items"
+  },
+  {
+    "objectID": "slides/construction-inp.html#itemformulierung-i",
+    "href": "slides/construction-inp.html#itemformulierung-i",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Itemformulierung I",
+    "text": "Itemformulierung I\n\nItems positiv formulieren, Negationen vermeiden (v. a. doppelte Verneinungen!)\nEinfache Satzkonstruktionen\nFachbegriffe und Abkürzungen vermeiden\nVorwissen und Sprache an die Zielgruppe anpassen; schwierige Begriffe ggf. definieren\nMehrdeutigkeit vermeiden\nNur ein Sachverhalt/Gedanke\nVerallgemeinerungen vermeiden"
+  },
+  {
+    "objectID": "slides/construction-inp.html#itemformulierung-ii",
+    "href": "slides/construction-inp.html#itemformulierung-ii",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Itemformulierung II",
+    "text": "Itemformulierung II\n\nHäufigkeits- und Intensitätsangaben vermeiden oder geeignet spezifizieren\nReferenzzeitspanne eindeutig definieren\nDecken- oder Bodeneffekte vermeiden\nAktualität: kurzlebige Inhalte vermeiden\nImplizite Wertungen vermeiden\nSuggestion vermeiden\nMerkmalskonfundierung vermeiden\nAntwortrichtung festlegen"
+  },
+  {
+    "objectID": "slides/construction-inp.html#schlechte-items",
+    "href": "slides/construction-inp.html#schlechte-items",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Schlechte Items",
+    "text": "Schlechte Items\n\nItems können von Testautor:in und Teilnehmer:in unterschiedlich verstanden werden.\nItems können von unterschiedlichen Teilnehmer:innen unterschiedlich verstanden werden.\nItems können Teilnehmer:innen irritieren oder verärgern.\nItems können zu sinnlosem Antworten führen.\n…\n\n→ Folge: Man misst nicht das, was man messen möchte!"
+  },
+  {
+    "objectID": "slides/construction-inp.html#reihenfolge-der-items",
+    "href": "slides/construction-inp.html#reihenfolge-der-items",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Reihenfolge der Items",
+    "text": "Reihenfolge der Items\nWas ist zu beachten?\nMotivation\n\nZ. B. aufsteigende Schwierigkeit in Leistungstests („Eisbrecher“)\n\nAktualisierungseffekte\n\nUnabhängigkeit der Items sollte sichergestellt werden\n\nKonsistenzeffekte\n\nKonsistentes Antworten\nGegenmaßnahmen: Pufferaufgaben, Randomisierung oder ausbalancierte Reihenfolge"
+  },
+  {
+    "objectID": "slides/construction-inp.html#instruktion",
+    "href": "slides/construction-inp.html#instruktion",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Instruktion",
+    "text": "Instruktion\nWas ist zu beachten?\nMotivation und Verständnis\n\nZur Mitarbeit animieren\nKlare Handlungsanweisungen (z. B. Antwortmodus erläutern)\nVerständlichkeit ggf. in einer Pilotstudie mit unterschiedlichen Instruktionen absichern\n\nAnonymität\n\nDatenschutz\nErhöht die Bereitschaft zu ehrlichen Antworten"
+  },
+  {
+    "objectID": "slides/construction-inp.html#weitere-bestandteile-des-testentwurfs",
+    "href": "slides/construction-inp.html#weitere-bestandteile-des-testentwurfs",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Weitere Bestandteile des Testentwurfs",
+    "text": "Weitere Bestandteile des Testentwurfs\nInstruktion\n\nJe nach Test ein Beispielitem mit Beispielantwort\nAnweisung, spontan und wahrheitsgetreu zu antworten und keine Items auszulassen\n\nDemografische Angaben\n\nAm Anfang oder am Ende des Tests erheben\nAuf notwendige Auskünfte beschränken\n\nLayout\n\nSprachlich und optisch ansprechend, an die Zielgruppe angepasst\nÜbersichtlich, erleichtert die Bearbeitung"
+  },
+  {
+    "objectID": "slides/construction-inp.html#pilotstudie",
+    "href": "slides/construction-inp.html#pilotstudie",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Pilotstudie",
+    "text": "Pilotstudie\nZiel: Verständnisprobleme und technische Probleme aufdecken und lösen\nMethoden\n\nRetrospektive Befragung\nInterview der Testleitung (Debriefing)\nVerhaltenskodierung\nKognitives Vortesten/Technik des lauten Denkens"
+  },
+  {
+    "objectID": "slides/construction-inp.html#übungen",
+    "href": "slides/construction-inp.html#übungen",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Übungen",
+    "text": "Übungen\nÜbungen zu diesem Thema: Übungsheft, Kapitel 4"
+  },
+  {
+    "objectID": "slides/construction-inp.html#literatur",
+    "href": "slides/construction-inp.html#literatur",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Literatur",
+    "text": "Literatur\n\n\nBandalos, D. L. (2018). Measurement theory and applications for the social sciences. Guilford Press.\n\n\nMoosbrugger, H., & Kelava, A. (Hrsg.). (2020). Testtheorie und Fragebogenkonstruktion (3. Aufl.). Springer Berlin Heidelberg. https://doi.org/10.1007/978-3-662-61532-4"
+  },
+  {
+    "objectID": "slides/diagnostic-i-inp.html#semesterübersicht",
+    "href": "slides/diagnostic-i-inp.html#semesterübersicht",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Semesterübersicht",
+    "text": "Semesterübersicht\n\n\n\n\n\n\n\n\nNr.\nDatum\nThema\n\n\n\n\n1\nab 20.10.\nEinführung & Rechenkompetenzen\n\n\n2\nab 27.10.\nRechenkompetenzen\n\n\n3\nab 03.11.\nGütekriterien\n\n\n4\nab 10.11.\nSchritte der Testkonstruktion & Erstellung eines Testentwurfs\n\n\n\n\nLektürewoche\n\n\n5\nab 24.11.\nKlassische Testtheorie\n\n\n6\nab 01.12.\nDiagnostische Rechenkompetenzen I\n\n\n7\nab 08.12.\nItem-Response-Theorie\n\n\n8\nab 15.12.\nExploratorische Faktorenanalyse I\n\n\n\n\nWeihnachtsferien\n\n\n9\nab 05.01.\nExploratorische Faktorenanalyse II\n\n\n10\nab 12.01.\nItemanalyse I\n\n\n11\nab 19.01.\nItemanalyse II, Itemselektion und Testrevision\n\n\n12\nab 26.01.\nDiagnostische Rechenkompetenzen II\n\n\n13\nab 02.02.\nGütekriterien II"
+  },
+  {
+    "objectID": "slides/diagnostic-i-inp.html#themen-der-heutigen-sitzung",
+    "href": "slides/diagnostic-i-inp.html#themen-der-heutigen-sitzung",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Themen der heutigen Sitzung",
+    "text": "Themen der heutigen Sitzung\nDiagnostische Rechenkompetenzen I\n\nPlanungsphase\n\nHypothesen formulieren\nEinschub: Normwerte\nEntscheidungsregeln\n\nDurchführungsphase\n\nUntersuchungspläne\nTaylor-Russell-Tafeln"
+  },
+  {
+    "objectID": "slides/diagnostic-i-inp.html#der-diagnostische-prozess",
+    "href": "slides/diagnostic-i-inp.html#der-diagnostische-prozess",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Der diagnostische Prozess",
+    "text": "Der diagnostische Prozess\n\n\nAbbildung 1: In Anlehnung an Ziegler & Bühner (2012, Abbildung 2, S. 16)"
+  },
+  {
+    "objectID": "slides/diagnostic-i-inp.html#ausdifferenzierung-der-fragestellung",
+    "href": "slides/diagnostic-i-inp.html#ausdifferenzierung-der-fragestellung",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Ausdifferenzierung der Fragestellung",
+    "text": "Ausdifferenzierung der Fragestellung\n\nDie globale Fragestellung ist oft sehr abstrakt\nSie wird in spezifische Fragestellungen ausdifferenziert, die zusammen die globale Fragestellung beantworten\n\nBeispiel\n\nGlobal: Ist Erik für ein Kunststudium geeignet?\nSpezifisch: Ist Erik in zwei Kreativitätstests überdurchschnittlich kreativ?"
+  },
+  {
+    "objectID": "slides/diagnostic-i-inp.html#hypothesenformulierung",
+    "href": "slides/diagnostic-i-inp.html#hypothesenformulierung",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Hypothesenformulierung",
+    "text": "Hypothesenformulierung\n\n\nEine spezifische Fragestellung kann aus einer oder mehreren Hypothesen bestehen.\nBeispiel\n\nH.1: Ist Eriks Kreativität in Kreativitätstest A im Vergleich zu Gleichaltrigen überdurchschnittlich (T &gt; 60)?\nH.2: Ist Eriks Kreativität in Kreativitätstest B im Vergleich zu Gleichaltrigen überdurchschnittlich (T &gt; 60)?\n\n\nAspekte\n\nEin Sachverhalt pro Hypothese\nHypothese als Frage formulieren\nTrennscharfe Hypothesen\nBezug zur globalen Fragestellung\nNormbezug\nRichtung/Cut-off-Setzung"
+  },
+  {
+    "objectID": "slides/diagnostic-i-inp.html#normwerte",
+    "href": "slides/diagnostic-i-inp.html#normwerte",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Normwerte",
+    "text": "Normwerte\n\n\nNormorientierte Testwertinterpretation\n\nAusprägung der Person auf dem Konstrukt relativ zu einer relevanten Bezugsgruppe bestimmen\nIndividuellen Testwert in einen Normwert transformieren\n\n\n\n\n\n\n\n\n\n\nAbbildung 2: In Anlehnung an Moosbrugger & Kelava (2020)"
+  },
+  {
+    "objectID": "slides/diagnostic-i-inp.html#entscheidungsregeln-1",
+    "href": "slides/diagnostic-i-inp.html#entscheidungsregeln-1",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Entscheidungsregeln",
+    "text": "Entscheidungsregeln\nVor der Untersuchung festlegen, wie die Hypothesen beantwortet werden:\n\nKompensatorische Regel: Informationen zu verschiedenen Konstrukten/aus verschiedenen Verfahren werden zu einem Wert zusammengefasst; derselbe Gesamtwert kann durch verschiedene Merkmalskombinationen hervorgerufen werden\nOder-Regel: Die Werte werden nicht verrechnet, sondern es reicht, in einem der Bereiche die Anforderung zu erfüllen\nKonjunktive Regel: Merkmale sind nicht kompensierbar; in jedem Merkmalsbereich müssen bestimmte Mindestanforderungen erfüllt werden\nMischformen: schwach konjunktiv, schwache Oder-Regel"
+  },
+  {
+    "objectID": "slides/diagnostic-i-inp.html#der-diagnostische-prozess-1",
+    "href": "slides/diagnostic-i-inp.html#der-diagnostische-prozess-1",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Der diagnostische Prozess",
+    "text": "Der diagnostische Prozess\n\n\nAbbildung 3: In Anlehnung an Ziegler & Bühner (2012, Abbildung 2, S. 16)"
+  },
+  {
+    "objectID": "slides/diagnostic-i-inp.html#untersuchungspläne",
+    "href": "slides/diagnostic-i-inp.html#untersuchungspläne",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Untersuchungspläne",
+    "text": "Untersuchungspläne\n\n\nEinstufige Untersuchungspläne\n\nSingle Screen\nNicht-sequenzielle Untersuchungsbatterie\n\n\nMehrstufige Untersuchungspläne\n\nVorauswahl (pre-reject)\nVorentscheidung (pre-select)\nVollständig sequenzieller Untersuchungsplan"
+  },
+  {
+    "objectID": "slides/diagnostic-i-inp.html#taylor-russell-tafeln",
+    "href": "slides/diagnostic-i-inp.html#taylor-russell-tafeln",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Taylor-Russell-Tafeln",
+    "text": "Taylor-Russell-Tafeln\nBegriffe im Kontext eines Auswahlverfahrens:\n\nTrefferquote: Anteil Geeigneter unter den Ausgewählten (Werte in den Taylor-Russell-Tafeln)\nGrundquote: Anteil Geeigneter unter allen Bewerber:innen\n\nBei mehrstufigen Untersuchungsplänen: Trefferquote der vorangegangenen Stufe\n\nSelektionsquote: Anteil auszuwählender Bewerber:innen"
+  },
+  {
+    "objectID": "slides/diagnostic-i-inp.html#grundquote-selektionsquote-und-trefferquote",
+    "href": "slides/diagnostic-i-inp.html#grundquote-selektionsquote-und-trefferquote",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Grundquote, Selektionsquote und Trefferquote",
+    "text": "Grundquote, Selektionsquote und Trefferquote\n\n\n\nAbbildung 4: In Anlehnung an Ziegler & Bühner (2012, Abbildung 6, S. 112)"
+  },
+  {
+    "objectID": "slides/diagnostic-i-inp.html#übungen",
+    "href": "slides/diagnostic-i-inp.html#übungen",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Übungen",
+    "text": "Übungen\nÜbungen zu diesem Thema: Übungsheft, Kapitel 6"
+  },
+  {
+    "objectID": "slides/diagnostic-i-inp.html#literatur",
+    "href": "slides/diagnostic-i-inp.html#literatur",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Literatur",
+    "text": "Literatur\n\n\nMoosbrugger, H., & Kelava, A. (Hrsg.). (2020). Testtheorie und Fragebogenkonstruktion (3. Aufl.). Springer Berlin Heidelberg. https://doi.org/10.1007/978-3-662-61532-4\n\n\nSchmidt-Atzert, L., & Amelang, M. (2012). Psychologische Diagnostik (5. Aufl.). Springer Berlin Heidelberg. https://doi.org/10.1007/978-3-642-17001-0\n\n\nZiegler, M., & Bühner, M. (2012). Grundlagen der psychologischen Diagnostik. VS Verlag für Sozialwissenschaften. https://doi.org/10.1007/978-3-531-93423-5"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "",
+    "text": "Diese Seite bündelt die Materialien zur Übung B.F.3 an der RPTU Kaiserslautern-Landau.\n\nFolien: die Folien jeder Sitzung als Präsentation (HTML).\nÜbungsheft: Aufgaben zu jedem Thema.\nR-Paket: Datensätze für die Aufgaben, installierbar in R.\n\nEin Link zur PDF-Version der Folien ist auf der Titelfolie."
+  },
+  {
+    "objectID": "package.html",
+    "href": "package.html",
+    "title": "R-Paket irtea",
+    "section": "",
+    "text": "Das Paket irtea enthält die Datensätze für die Aufgaben im Übungsheft und Funktionen zum Üben."
+  },
+  {
+    "objectID": "package.html#installation",
+    "href": "package.html#installation",
+    "title": "R-Paket irtea",
+    "section": "Installation",
+    "text": "Installation\ninstall.packages(\"pak\")\npak::pak(\"sbissantz/irtea\")"
+  },
+  {
+    "objectID": "package.html#datensätze",
+    "href": "package.html#datensätze",
+    "title": "R-Paket irtea",
+    "section": "Datensätze",
+    "text": "Datensätze\n\n\n\nDatensatz\nInhalt\nÜbungsheft\n\n\n\n\npersonality_items\nAntworten von 7 Personen auf 3 Items\nKapitel 1 & 2\n\n\ntest_anxiety\nAntworten von 2000 Personen auf 20 Items zur Prüfungsangst (simuliert)\nKapitel 8 & 9\n\n\nhmt_short\nAntworten von 800 Personen auf die sechs Aufgaben der Kurzform des Hagen Matrices Test, am Computer oder am Smartphone (simuliert)\nKapitel 11\n\n\n\nEinen Datensatz laden Sie mit:\ndata(personality_items, package = \"irtea\")"
+  },
+  {
+    "objectID": "package.html#funktionen",
+    "href": "package.html#funktionen",
+    "title": "R-Paket irtea",
+    "section": "Funktionen",
+    "text": "Funktionen\n\n\n\nFunktion\nZweck\nÜbungsheft\n\n\n\n\nsimulate_model()\nErzeugt Mittelwerte und Kovarianzmatrix von Items, die einem der fünf Messmodelle der Klassischen Testtheorie folgen; summary() zeigt die Parameter des Modells, plot() zeichnet es als Linien- oder Pfaddiagramm\nKapitel 13, Kapitel 14\n\n\nplay_roulette()\nQuiz in der Konsole: Erkennen Sie das Messmodell?\nKapitel 13\n\n\n\nDas Quiz starten Sie mit:\nirtea::play_roulette()\nVoreingestellt ist eine Runde; mit play_roulette(rounds = 5) spielen Sie fünf Runden hintereinander und erfahren am Ende, wie viele Messmodelle Sie richtig erkannt haben. Mit play_roulette(n_items = 4) spielen Sie nur mit vier Items, mit play_roulette(n = 300) mit simulierten Stichproben, in denen die Muster nur noch ungefähr gelten.\nMit plot() zeichnen Sie ein Messmodell als Liniendiagramm: links für jedes Item die Gerade mit den Antworten simulierter Personen, rechts deren Fehler. Mit plot(type = \"path\") zeichnen Sie es als Pfaddiagramm mit allen Parametern. Mit idealized = TRUE sind die Parameter fest gewählt, sodass sich das Muster des Modells leicht erkennen lässt:\nirtea::simulate_model(\"tau_equivalent\", idealized = TRUE) |&gt; plot()\nirtea::simulate_model(\"tau_equivalent\", idealized = TRUE) |&gt; plot(type = \"path\")\nKapitel 14 zeigt alle fünf Messmodelle in beiden Darstellungen."
+  },
+  {
+    "objectID": "slides/efa-inp.html#semesterübersicht",
+    "href": "slides/efa-inp.html#semesterübersicht",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Semesterübersicht",
+    "text": "Semesterübersicht\n\n\n\n\n\n\n\n\nNr.\nDatum\nThema\n\n\n\n\n1\nab 20.10.\nEinführung & Rechenkompetenzen\n\n\n2\nab 27.10.\nRechenkompetenzen\n\n\n3\nab 03.11.\nGütekriterien\n\n\n4\nab 10.11.\nSchritte der Testkonstruktion & Erstellung eines Testentwurfs\n\n\n\n\nLektürewoche\n\n\n5\nab 24.11.\nKlassische Testtheorie\n\n\n6\nab 01.12.\nDiagnostische Rechenkompetenzen I\n\n\n7\nab 08.12.\nItem-Response-Theorie\n\n\n8\nab 15.12.\nExploratorische Faktorenanalyse I\n\n\n\n\nWeihnachtsferien\n\n\n9\nab 05.01.\nExploratorische Faktorenanalyse II\n\n\n10\nab 12.01.\nItemanalyse I\n\n\n11\nab 19.01.\nItemanalyse II, Itemselektion und Testrevision\n\n\n12\nab 26.01.\nDiagnostische Rechenkompetenzen II\n\n\n13\nab 02.02.\nGütekriterien II"
+  },
+  {
+    "objectID": "slides/efa-inp.html#datenreduktion-vs.-struktursuche",
+    "href": "slides/efa-inp.html#datenreduktion-vs.-struktursuche",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Datenreduktion vs. Struktursuche",
+    "text": "Datenreduktion vs. Struktursuche\n\nDatenreduktion\n\nz. B. Hauptkomponentenanalyse\nz. B. Clusteranalyse\n\nStruktursuche\n\nz. B. explorative Likert-Skalierung\nz. B. Hauptachsenanalyse\nz. B. Maximum-Likelihood-Faktorenanalyse"
+  },
+  {
+    "objectID": "slides/efa-inp.html#faktorenanalyse-disclaimer",
+    "href": "slides/efa-inp.html#faktorenanalyse-disclaimer",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Faktorenanalyse: Disclaimer",
+    "text": "Faktorenanalyse: Disclaimer\n\nUnfortunately, factor analysis is frequently misunderstood and often misused. Some researchers appear to use factor analysis as a kind of divining rod, hoping to find gold hidden underneath tons of dirt. But there is nothing magical about the technique. . . . Factor analysis will yield meaningful results only when the research was meaningful to begin with. (Gregory, 2015, S. 165)"
+  },
+  {
+    "objectID": "slides/efa-inp.html#faktorenanalyse-ein-hürdenlauf",
+    "href": "slides/efa-inp.html#faktorenanalyse-ein-hürdenlauf",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Faktorenanalyse: ein Hürdenlauf",
+    "text": "Faktorenanalyse: ein Hürdenlauf\n\nExtraktionsproblem\nRotationsproblem\nAnzahl zu extrahierender Faktoren"
+  },
+  {
+    "objectID": "slides/efa-inp.html#minimal-voraussetzungen-der-faktorenanalyse",
+    "href": "slides/efa-inp.html#minimal-voraussetzungen-der-faktorenanalyse",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "(Minimal-)Voraussetzungen der Faktorenanalyse",
+    "text": "(Minimal-)Voraussetzungen der Faktorenanalyse\nIst die Daten- bzw. Korrelationsmatrix zur faktorenanalytischen Auswertung „geeignet“? Ansätze sind u.a.\n\nBartlett-Test\nKaiser-Meyer-Olkin-Kriterium"
+  },
+  {
+    "objectID": "slides/efa-inp.html#extraktionsproblem",
+    "href": "slides/efa-inp.html#extraktionsproblem",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Extraktionsproblem",
+    "text": "Extraktionsproblem\nWie ermittelt man die zur Reproduktion nötigen Faktoren/Komponenten? Ansätze sind u.a.\n\nBestimmung der Hauptkomponenten (PCA)\nIterative Bestimmung der Hauptachsen (PAF)\nSuche nach den plausibelsten Werten (MLFA)"
+  },
+  {
+    "objectID": "slides/efa-inp.html#rotationsproblem",
+    "href": "slides/efa-inp.html#rotationsproblem",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Rotationsproblem",
+    "text": "Rotationsproblem\nWie rotiert man die erhaltene Ladungsmatrix derart, dass eine möglichst einfach interpretierbare Lösung daraus hervorgeht? Ansätze sind u.a.\n\nVisuelle Rotation\nOrthogonale Rotation (z. B. Varimax)\nOblique Rotation (z. B. Oblimin)\n\nDie Entscheidung für eine Rotationsmethode sollte (weitgehend) auf Überlegungen zu Zwischenfaktorkorrelationen basieren!"
+  },
+  {
+    "objectID": "slides/efa-inp.html#problem-der-anzahl-zu-extrahierender-faktoren",
+    "href": "slides/efa-inp.html#problem-der-anzahl-zu-extrahierender-faktoren",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Problem der Anzahl zu extrahierender Faktoren",
+    "text": "Problem der Anzahl zu extrahierender Faktoren\nWie ermittle ich die Anzahl der zu extrahierenden Faktoren, ohne sie zu kennen? Ansätze sind u.a.\n\nKaiser-Guttman-Kriterium\nScree-Test\nHorns Parallelanalyse\nHull-Methode1\nBayesianische exploratorische Faktorenanalyse\n\n\n\n\n\nEine von zahlreichen Weiterentwicklungen der drei „klassischen Verfahren“ (Lorenzo-Seva et al., 2011; Timmerman et al., 2018)."
+  },
+  {
+    "objectID": "slides/efa-inp.html#übungen",
+    "href": "slides/efa-inp.html#übungen",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Übungen",
+    "text": "Übungen\nÜbungen zu diesem Thema: Übungsheft, Kapitel 8 & 9"
+  },
+  {
+    "objectID": "slides/efa-inp.html#literatur",
+    "href": "slides/efa-inp.html#literatur",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Literatur",
+    "text": "Literatur\n\n\nGregory, R. J. (2015). Psychological Testing: History, Principles, and Applications (7. Aufl.). Pearson.\n\n\nLorenzo-Seva, U., Timmerman, M. E., & Kiers, H. A. L. (2011). The Hull Method for Selecting the Number of Common Factors. Multivariate Behavioral Research, 46(2), 340–364. https://doi.org/10.1080/00273171.2011.564527\n\n\nTimmerman, M. E., Lorenzo-Seva, U., & Ceulemans, E. (2018). The Number of Factors Problem. In P. Irwing, T. Booth, & D. J. Hughes (Hrsg.), The Wiley Handbook of Psychometric Testing (S. 305–324). Wiley. https://doi.org/10.1002/9781118489772.ch11"
+  },
+  {
+    "objectID": "slides/ctt-inp.html#semesterübersicht",
+    "href": "slides/ctt-inp.html#semesterübersicht",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Semesterübersicht",
+    "text": "Semesterübersicht\n\n\n\n\n\n\n\n\nNr.\nDatum\nThema\n\n\n\n\n1\nab 20.10.\nEinführung & Rechenkompetenzen\n\n\n2\nab 27.10.\nRechenkompetenzen\n\n\n3\nab 03.11.\nGütekriterien\n\n\n4\nab 10.11.\nSchritte der Testkonstruktion & Erstellung eines Testentwurfs\n\n\n\n\nLektürewoche\n\n\n5\nab 24.11.\nKlassische Testtheorie\n\n\n6\nab 01.12.\nDiagnostische Rechenkompetenzen I\n\n\n7\nab 08.12.\nItem-Response-Theorie\n\n\n8\nab 15.12.\nExploratorische Faktorenanalyse I\n\n\n\n\nWeihnachtsferien\n\n\n9\nab 05.01.\nExploratorische Faktorenanalyse II\n\n\n10\nab 12.01.\nItemanalyse I\n\n\n11\nab 19.01.\nItemanalyse II, Itemselektion und Testrevision\n\n\n12\nab 26.01.\nDiagnostische Rechenkompetenzen II\n\n\n13\nab 02.02.\nGütekriterien II"
+  },
+  {
+    "objectID": "slides/ctt-inp.html#themen-der-heutigen-sitzung",
+    "href": "slides/ctt-inp.html#themen-der-heutigen-sitzung",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Themen der heutigen Sitzung",
+    "text": "Themen der heutigen Sitzung\nKlassische Testtheorie (KTT)\n\nGrundannahmen\nReliabilität\nMessmodelle"
+  },
+  {
+    "objectID": "slides/ctt-inp.html#wozu-eine-testtheorie",
+    "href": "slides/ctt-inp.html#wozu-eine-testtheorie",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Wozu eine Testtheorie?",
+    "text": "Wozu eine Testtheorie?\n\n\n\n\n\nWie hängen Messung und latentes Konstrukt zusammen?\nWelche Rolle spielen Messfehler?\nWie kann ich einen Test-Score berechnen und interpretieren?\nWie muss mein Test konstruiert sein?"
+  },
+  {
+    "objectID": "slides/ctt-inp.html#der-ansatz-der-klassischen-testtheorie",
+    "href": "slides/ctt-inp.html#der-ansatz-der-klassischen-testtheorie",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Der Ansatz der Klassischen Testtheorie",
+    "text": "Der Ansatz der Klassischen Testtheorie\nModell der Klassischen Testtheorie\n\\[\nX = T + E \\tag{1}\n\\]\n\n\\(T\\): Wahrer Wert\n\\(X\\): Beobachtungswert, Testwert\n\\(E\\): Fehlerkomponente, Messfehler\nHäufig ist \\(X\\) der Summenscore von \\(k\\) Items \\(i=1,\\dots,k\\), sodass:\n\n\\[\nX = \\sum_{i=1}^k x_i \\tag{2}\n\\]"
+  },
+  {
+    "objectID": "slides/ctt-inp.html#grundannahmen-1",
+    "href": "slides/ctt-inp.html#grundannahmen-1",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Grundannahmen",
+    "text": "Grundannahmen\n\n\nPopulation\n\nPersonen sind (daraus) eine Zufallsstichprobe\nFür jede Person liegt theoretisch eine infinite Anzahl von Messergebnissen vor\n\n\nItemuniversum\n\nAlle Items stammen aus einem infiniten Itemuniversum\nJedes Item (darin) ist zur Messung der latenten Variable geeignet\n\n\nVerwandte Konzepte: interindividuelle und intraindividuelle Merkmalsverteilung"
+  },
+  {
+    "objectID": "slides/ctt-inp.html#werteverteilungen-gedankenexperiment",
+    "href": "slides/ctt-inp.html#werteverteilungen-gedankenexperiment",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Werteverteilungen & Gedankenexperiment",
+    "text": "Werteverteilungen & Gedankenexperiment\n\n\n\n\n\n\n\n\n\n\nAbbildung 1: Intra- (dunkel) und interindividuelle (hell) Werteverteilungen\n\n\n\n\n\n\n\n\n\n\n\n\nGedankenexperiment\n\n\nHätten wir die Möglichkeit, eine Person unzählige Male unter den gleichen Bedingungen zu messen, dann erhielten wir eine (Normal-)Verteilung ihrer Messwerte. Der Mittelwert der intraindividuellen Messwerte entspräche dem wahren Wert der Person.\n\n\n\n\n\\[\nE \\sim \\mathrm{N}(0, \\sigma^2) \\tag{3}\n\\]"
+  },
+  {
+    "objectID": "slides/ctt-inp.html#fluktuationsphänomen",
+    "href": "slides/ctt-inp.html#fluktuationsphänomen",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Fluktuationsphänomen",
+    "text": "Fluktuationsphänomen\n\n\nUnsystematische Fehlerkomponente\n\\[\n\\mathbb{E}(E) = 0 \\tag{4}\n\\]\n\nAnnahme: Messfehler sind Fluktuationen\nFluktuationen gleichen sich im Mittel aus\nFolge: Summe der Beobachtungswerte entspricht erwartungsgemäß dem wahren Wert\n\n\n\n\n\n\n\n\n\n\nAbbildung 2: Zufällige Fehlerwerte streuen ohne Muster um 0"
+  },
+  {
+    "objectID": "slides/ctt-inp.html#fluktuationsphänomen-1",
+    "href": "slides/ctt-inp.html#fluktuationsphänomen-1",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Fluktuationsphänomen",
+    "text": "Fluktuationsphänomen\n\nAnnahme: Wenn die Störeinflüsse zufällig sind, gleichen sie sich im Mittel aus\nImplikation: Mittel der Beobachtungswerte entspricht dem wahren Wert\n\nVermutung als formale Implikation\n\\[\n\\mathbb{E}(E) = 0 \\tag{4}\n\\]\n\\[\n\\mathbb{E}(X) = T \\tag{5}\n\\]"
+  },
+  {
+    "objectID": "slides/ctt-inp.html#das-problem-wiederholter-messung",
+    "href": "slides/ctt-inp.html#das-problem-wiederholter-messung",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Das Problem wiederholter Messung",
+    "text": "Das Problem wiederholter Messung\n\n\nDas Problem wiederholter Messung\nWir messen (oft) nur ein einziges Mal und ziehen damit (zufällig) aus der Verteilung der intraindividuellen Messwerte. Der Messwert ist ein Schätzer für den wahren Wert der Person, der wegen des Messfehlers unter oder über dem Messwert liegen kann.\n\n\n\n\n\n\n\nGedankenexperiment\n\n\nHätten wir die Möglichkeit, eine Person unzählige Male unter den gleichen Bedingungen zu messen, dann erhielten wir eine (Normal-)Verteilung ihrer Messwerte, wobei im Mittel über alle intraindividuellen Messwerte die Beobachtungswerte dem wahren Wert der Person entsprechen."
+  },
+  {
+    "objectID": "slides/ctt-inp.html#reliabilität-nach-der-ktt",
+    "href": "slides/ctt-inp.html#reliabilität-nach-der-ktt",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Reliabilität nach der KTT",
+    "text": "Reliabilität nach der KTT\n\nAussage über die Qualität eines Messinstruments, Tests, einer Skala\n„Qualität“ in der KTT bedeutet…\n\nAbwesenheit von Messfehlern\nKonsistente Messwerte bei wiederholter Messung einer LV\nAkkuratheit bei der Messung von wahren Werten (Coaley, 2014)\n\n\nReliabilität (\\(\\text{Rel}\\))\n\\[\n\\begin{split}\n\\text{Rel}(X) & = \\frac{\\text{Var}(T)}{\\text{Var}(X)} = \\frac{\\text{Var}(T)}{\\text{Var}(T) + \\text{Var}(E)} \\\\\n\\text{Rel}(X) & \\in [0,1]\n\\end{split} \\tag{6}\n\\]"
+  },
+  {
+    "objectID": "slides/ctt-inp.html#methoden-der-reliabilitätsschätzung",
+    "href": "slides/ctt-inp.html#methoden-der-reliabilitätsschätzung",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Methoden der Reliabilitätsschätzung",
+    "text": "Methoden der Reliabilitätsschätzung\nDas Berechnungsproblem\n\\(\\text{Rel}(X)\\) ist nicht (direkt) berechenbar, da wir z. B. \\(\\text{Var}(T)\\) nicht kennen.\nMögliche Lösungsansätze\n\n\na. Klassische Methoden:\n\nVerschiedene Items, die dasselbe Merkmal messen\nWiederholte Messung anhand desselben oder mehrerer Tests\nMethoden: Retest-, Paralleltest- und Testhalbierungsreliabilität, interne Konsistenz\n\n\nb. Modellbasierte Methoden\n\nMessmodelle\nBeruhen auf Stichprobenkennwerten (Kovarianzen und Korrelationen)"
+  },
+  {
+    "objectID": "slides/ctt-inp.html#wieso-interessieren-wir-uns-für-messmodelle",
+    "href": "slides/ctt-inp.html#wieso-interessieren-wir-uns-für-messmodelle",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Wieso interessieren wir uns für Messmodelle?",
+    "text": "Wieso interessieren wir uns für Messmodelle?\n\n\n\n\nEs kann nützlich sein, zwei gleichwertige Versionen desselben Tests zu haben („Parallelformen“).\n\nMesswiederholung\nGruppentestung\n…\n\n\\(\\rightarrow\\) Wie lässt sich überprüfen, ob die Testwerte vergleichbar sind?"
+  },
+  {
+    "objectID": "slides/ctt-inp.html#messmodellgleichung",
+    "href": "slides/ctt-inp.html#messmodellgleichung",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Messmodellgleichung",
+    "text": "Messmodellgleichung\nWahre Werte und Messmodellgleichung\nDer wahre Wert einer Person auf Item \\(i\\) wird definiert als:\n\\[\n\\tau_i = \\alpha_i + \\lambda_i \\cdot \\eta \\tag{7}\n\\]\nDie beobachtete Antwort \\(x_i\\) setzt sich zusammen aus:\n\\[\nx_i = \\alpha_i + \\lambda_i \\cdot \\eta + \\varepsilon_i \\tag{8}\n\\]\n\n\n\n\\(\\alpha_i\\): Interzept (Schwierigkeitsparameter)\n\\(\\lambda_i\\): Ladung (Trennschärfeparameter)\n\n\n\n\\(\\eta\\): Latente Variable\n\\(\\varepsilon_i\\): Messfehler\n\n\n(vgl. Moosbrugger & Kelava, 2020, S. 283)"
+  },
+  {
+    "objectID": "slides/ctt-inp.html#übersicht-eindimensionaler-messmodelle",
+    "href": "slides/ctt-inp.html#übersicht-eindimensionaler-messmodelle",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Übersicht eindimensionaler Messmodelle",
+    "text": "Übersicht eindimensionaler Messmodelle\n\n\n\n\n\n\n\n\n\n\n\n\n\nMessmodelle machen unterschiedliche Annahmen über die Modellparameter (Interzept, Ladung, Fehlervarianz) der Items\nDaraus lassen sich Konsequenzen für die Itemmittelwerte, Itemvarianzen und Itemkovarianzen ableiten"
+  },
+  {
+    "objectID": "slides/ctt-inp.html#abschließende-bemerkungen",
+    "href": "slides/ctt-inp.html#abschließende-bemerkungen",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Abschließende Bemerkungen",
+    "text": "Abschließende Bemerkungen\n\n\nProbleme der True-Score-Logik\n\nDie Grundgleichung bleibt empirisch ungeprüft (siehe: Gleichung 1)\nAnnahme zu Messfehlern oft problematisch\n\n\nBorsbooms Konklusion\n\nHowever, although various authors have warned against it, the platonic true score interpretation is like an alien in a B-movie: no matter how hard you beat it up, it keeps coming back. (Borsboom, 2005, S. 32)"
+  },
+  {
+    "objectID": "slides/ctt-inp.html#übungen",
+    "href": "slides/ctt-inp.html#übungen",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Übungen",
+    "text": "Übungen\nÜbungen zu diesem Thema: Übungsheft, Kapitel 5"
+  },
+  {
+    "objectID": "slides/ctt-inp.html#literatur",
+    "href": "slides/ctt-inp.html#literatur",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Literatur",
+    "text": "Literatur\n\n\nBorsboom, D. (2005). Measuring the Mind: Conceptual Issues in Contemporary Psychometrics. Cambridge University Press. https://doi.org/10.1017/CBO9780511490026\n\n\nCoaley, K. (2014). An Introduction to Psychological Assessment and Psychometrics (2. Aufl.). SAGE Publications.\n\n\nMoosbrugger, H., & Kelava, A. (Hrsg.). (2020). Testtheorie und Fragebogenkonstruktion (3. Aufl.). Springer Berlin Heidelberg. https://doi.org/10.1007/978-3-662-61532-4"
+  },
+  {
+    "objectID": "slides/ctt-inp.html#tau-kongenerisches-messmodell",
+    "href": "slides/ctt-inp.html#tau-kongenerisches-messmodell",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "\\(\\tau\\)-kongenerisches Messmodell",
+    "text": "\\(\\tau\\)-kongenerisches Messmodell\n\n\nMesswerte-Zerlegung\n\\[\n\\begin{split}\nx_i &= \\alpha_i + \\lambda_i \\cdot \\eta + \\varepsilon_i \\\\\nx_j &= \\alpha_j + \\lambda_j \\cdot \\eta + \\varepsilon_j \\\\\n& i \\ne j\n\\end{split}\n\\]"
+  },
+  {
+    "objectID": "slides/ctt-inp.html#essentiell-tau-äquivalentes-messmodell",
+    "href": "slides/ctt-inp.html#essentiell-tau-äquivalentes-messmodell",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Essentiell \\(\\tau\\)-äquivalentes Messmodell",
+    "text": "Essentiell \\(\\tau\\)-äquivalentes Messmodell\n\n\nRestriktion\n\\[\n\\lambda_i = \\lambda_j\n\\]\nMesswerte-Zerlegung\n\\[\n\\begin{split}\nx_i &= \\alpha_i + \\lambda \\cdot \\eta + \\varepsilon_i \\\\\nx_j &= \\alpha_j + \\lambda \\cdot \\eta + \\varepsilon_j \\\\\n& i \\ne j\n\\end{split}\n\\]"
+  },
+  {
+    "objectID": "slides/ctt-inp.html#tau-äquivalentes-messmodell",
+    "href": "slides/ctt-inp.html#tau-äquivalentes-messmodell",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "\\(\\tau\\)-äquivalentes Messmodell",
+    "text": "\\(\\tau\\)-äquivalentes Messmodell\n\n\nRestriktionen\n\\[\n\\begin{split}\n\\lambda_i = \\lambda_j \\\\\n\\alpha_i = \\alpha_j\n\\end{split}\n\\]\nMesswerte-Zerlegung\n\\[\n\\begin{split}\nx_i &= \\alpha + \\lambda \\cdot \\eta + \\varepsilon_i \\\\\nx_j &= \\alpha + \\lambda \\cdot \\eta + \\varepsilon_j \\\\\n& i \\ne j\n\\end{split}\n\\]"
+  },
+  {
+    "objectID": "slides/ctt-inp.html#essentiell-tau-paralleles-messmodell",
+    "href": "slides/ctt-inp.html#essentiell-tau-paralleles-messmodell",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Essentiell \\(\\tau\\)-paralleles Messmodell",
+    "text": "Essentiell \\(\\tau\\)-paralleles Messmodell\n\n\nRestriktionen\n\\[\n\\begin{split}\n\\lambda_i = \\lambda_j \\\\\n\\text{Var}(\\varepsilon_i) = \\text{Var}(\\varepsilon_j)\n\\end{split}\n\\]\nMesswerte-Zerlegung\n\\[\n\\begin{split}\nx_i &= \\alpha_i + \\lambda \\cdot \\eta + \\varepsilon_i \\\\\nx_j &= \\alpha_j + \\lambda \\cdot \\eta + \\varepsilon_j \\\\\n& i \\ne j \\\\\n& \\text{Var}(\\varepsilon_i) = \\text{Var}(\\varepsilon_j)\n\\end{split}\n\\]"
+  },
+  {
+    "objectID": "slides/ctt-inp.html#tau-paralleles-messmodell",
+    "href": "slides/ctt-inp.html#tau-paralleles-messmodell",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "\\(\\tau\\)-paralleles Messmodell",
+    "text": "\\(\\tau\\)-paralleles Messmodell\n\n\nRestriktionen\n\\[\n\\begin{split}\n\\lambda_i = \\lambda_j \\\\\n\\alpha_i = \\alpha_j \\\\\n\\text{Var}(\\varepsilon_i) = \\text{Var}(\\varepsilon_j)\n\\end{split}\n\\]\nMesswerte-Zerlegung\n\\[\n\\begin{split}\nx_i &= \\alpha + \\lambda \\cdot \\eta + \\varepsilon_i \\\\\nx_j &= \\alpha + \\lambda \\cdot \\eta + \\varepsilon_j \\\\\n& i \\ne j \\\\\n& \\text{Var}(\\varepsilon_i) = \\text{Var}(\\varepsilon_j)\n\\end{split}\n\\]"
   },
   {
     "objectID": "slides/guete-inp.html#semesterübersicht",
@@ -266,557 +805,53 @@
     "text": "Literatur\n\n\nMoosbrugger, H., & Kelava, A. (Hrsg.). (2020). Testtheorie und Fragebogenkonstruktion (3. Aufl.). Springer Berlin Heidelberg. https://doi.org/10.1007/978-3-662-61532-4"
   },
   {
-    "objectID": "slides/ctt-inp.html#semesterübersicht",
-    "href": "slides/ctt-inp.html#semesterübersicht",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Semesterübersicht",
-    "text": "Semesterübersicht\n\n\n\n\n\n\n\n\nNr.\nDatum\nThema\n\n\n\n\n1\nab 20.10.\nEinführung & Rechenkompetenzen\n\n\n2\nab 27.10.\nRechenkompetenzen\n\n\n3\nab 03.11.\nGütekriterien\n\n\n4\nab 10.11.\nSchritte der Testkonstruktion & Erstellung eines Testentwurfs\n\n\n\n\nLektürewoche\n\n\n5\nab 24.11.\nKlassische Testtheorie\n\n\n6\nab 01.12.\nDiagnostische Rechenkompetenzen I\n\n\n7\nab 08.12.\nItem-Response-Theorie\n\n\n8\nab 15.12.\nExploratorische Faktorenanalyse I\n\n\n\n\nWeihnachtsferien\n\n\n9\nab 05.01.\nExploratorische Faktorenanalyse II\n\n\n10\nab 12.01.\nItemanalyse I\n\n\n11\nab 19.01.\nItemanalyse II, Itemselektion und Testrevision\n\n\n12\nab 26.01.\nDiagnostische Rechenkompetenzen II\n\n\n13\nab 02.02.\nGütekriterien II"
-  },
-  {
-    "objectID": "slides/ctt-inp.html#themen-der-heutigen-sitzung",
-    "href": "slides/ctt-inp.html#themen-der-heutigen-sitzung",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Themen der heutigen Sitzung",
-    "text": "Themen der heutigen Sitzung\nKlassische Testtheorie (KTT)\n\nGrundannahmen\nReliabilität\nMessmodelle"
-  },
-  {
-    "objectID": "slides/ctt-inp.html#wozu-eine-testtheorie",
-    "href": "slides/ctt-inp.html#wozu-eine-testtheorie",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Wozu eine Testtheorie?",
-    "text": "Wozu eine Testtheorie?\n\n\n\n\n\nWie hängen Messung und latentes Konstrukt zusammen?\nWelche Rolle spielen Messfehler?\nWie kann ich einen Test-Score berechnen und interpretieren?\nWie muss mein Test konstruiert sein?"
-  },
-  {
-    "objectID": "slides/ctt-inp.html#der-ansatz-der-klassischen-testtheorie",
-    "href": "slides/ctt-inp.html#der-ansatz-der-klassischen-testtheorie",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Der Ansatz der Klassischen Testtheorie",
-    "text": "Der Ansatz der Klassischen Testtheorie\nModell der Klassischen Testtheorie\n\\[\nX = T + E \\tag{1}\n\\]\n\n\\(T\\): Wahrer Wert\n\\(X\\): Beobachtungswert, Testwert\n\\(E\\): Fehlerkomponente, Messfehler\nHäufig ist \\(X\\) der Summenscore von \\(k\\) Items \\(i=1,\\dots,k\\), sodass:\n\n\\[\nX = \\sum_{i=1}^k x_i \\tag{2}\n\\]"
-  },
-  {
-    "objectID": "slides/ctt-inp.html#grundannahmen-1",
-    "href": "slides/ctt-inp.html#grundannahmen-1",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Grundannahmen",
-    "text": "Grundannahmen\n\n\nPopulation\n\nPersonen sind (daraus) eine Zufallsstichprobe\nFür jede Person liegt theoretisch eine infinite Anzahl von Messergebnissen vor\n\n\nItemuniversum\n\nAlle Items stammen aus einem infiniten Itemuniversum\nJedes Item (darin) ist zur Messung der latenten Variable geeignet\n\n\nVerwandte Konzepte: interindividuelle und intraindividuelle Merkmalsverteilung"
-  },
-  {
-    "objectID": "slides/ctt-inp.html#werteverteilungen-gedankenexperiment",
-    "href": "slides/ctt-inp.html#werteverteilungen-gedankenexperiment",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Werteverteilungen & Gedankenexperiment",
-    "text": "Werteverteilungen & Gedankenexperiment\n\n\n\n\n\n\n\n\n\n\nAbbildung 1: Intra- (dunkel) und interindividuelle (hell) Werteverteilungen\n\n\n\n\n\n\n\n\n\n\n\n\nGedankenexperiment\n\n\nHätten wir die Möglichkeit, eine Person unzählige Male unter den gleichen Bedingungen zu messen, dann erhielten wir eine (Normal-)Verteilung ihrer Messwerte. Der Mittelwert der intraindividuellen Messwerte entspräche dem wahren Wert der Person.\n\n\n\n\n\\[\nE \\sim \\mathrm{N}(0, \\sigma^2) \\tag{3}\n\\]"
-  },
-  {
-    "objectID": "slides/ctt-inp.html#fluktuationsphänomen",
-    "href": "slides/ctt-inp.html#fluktuationsphänomen",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Fluktuationsphänomen",
-    "text": "Fluktuationsphänomen\n\n\nUnsystematische Fehlerkomponente\n\\[\n\\mathbb{E}(E) = 0 \\tag{4}\n\\]\n\nAnnahme: Messfehler sind Fluktuationen\nFluktuationen gleichen sich im Mittel aus\nFolge: Summe der Beobachtungswerte entspricht erwartungsgemäß dem wahren Wert\n\n\n\n\n\n\n\n\n\n\nAbbildung 2: Zufällige Fehlerwerte streuen ohne Muster um 0"
-  },
-  {
-    "objectID": "slides/ctt-inp.html#fluktuationsphänomen-1",
-    "href": "slides/ctt-inp.html#fluktuationsphänomen-1",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Fluktuationsphänomen",
-    "text": "Fluktuationsphänomen\n\nAnnahme: Wenn die Störeinflüsse zufällig sind, gleichen sie sich im Mittel aus\nImplikation: Mittel der Beobachtungswerte entspricht dem wahren Wert\n\nVermutung als formale Implikation\n\\[\n\\mathbb{E}(E) = 0 \\tag{4}\n\\]\n\\[\n\\mathbb{E}(X) = T \\tag{5}\n\\]"
-  },
-  {
-    "objectID": "slides/ctt-inp.html#das-problem-wiederholter-messung",
-    "href": "slides/ctt-inp.html#das-problem-wiederholter-messung",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Das Problem wiederholter Messung",
-    "text": "Das Problem wiederholter Messung\n\n\nDas Problem wiederholter Messung\nWir messen (oft) nur ein einziges Mal und ziehen damit (zufällig) aus der Verteilung der intraindividuellen Messwerte. Der Messwert ist ein Schätzer für den wahren Wert der Person, der wegen des Messfehlers unter oder über dem Messwert liegen kann.\n\n\n\n\n\n\n\nGedankenexperiment\n\n\nHätten wir die Möglichkeit, eine Person unzählige Male unter den gleichen Bedingungen zu messen, dann erhielten wir eine (Normal-)Verteilung ihrer Messwerte, wobei im Mittel über alle intraindividuellen Messwerte die Beobachtungswerte dem wahren Wert der Person entsprechen."
-  },
-  {
-    "objectID": "slides/ctt-inp.html#reliabilität-nach-der-ktt",
-    "href": "slides/ctt-inp.html#reliabilität-nach-der-ktt",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Reliabilität nach der KTT",
-    "text": "Reliabilität nach der KTT\n\nAussage über die Qualität eines Messinstruments, Tests, einer Skala\n„Qualität“ in der KTT bedeutet…\n\nAbwesenheit von Messfehlern\nKonsistente Messwerte bei wiederholter Messung einer LV\nAkkuratheit bei der Messung von wahren Werten (Coaley, 2014)\n\n\nReliabilität (\\(\\text{Rel}\\))\n\\[\n\\begin{split}\n\\text{Rel}(X) & = \\frac{\\text{Var}(T)}{\\text{Var}(X)} = \\frac{\\text{Var}(T)}{\\text{Var}(T) + \\text{Var}(E)} \\\\\n\\text{Rel}(X) & \\in [0,1]\n\\end{split} \\tag{6}\n\\]"
-  },
-  {
-    "objectID": "slides/ctt-inp.html#methoden-der-reliabilitätsschätzung",
-    "href": "slides/ctt-inp.html#methoden-der-reliabilitätsschätzung",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Methoden der Reliabilitätsschätzung",
-    "text": "Methoden der Reliabilitätsschätzung\nDas Berechnungsproblem\n\\(\\text{Rel}(X)\\) ist nicht (direkt) berechenbar, da wir z. B. \\(\\text{Var}(T)\\) nicht kennen.\nMögliche Lösungsansätze\n\n\na. Klassische Methoden:\n\nVerschiedene Items, die dasselbe Merkmal messen\nWiederholte Messung anhand desselben oder mehrerer Tests\nMethoden: Retest-, Paralleltest- und Testhalbierungsreliabilität, interne Konsistenz\n\n\nb. Modellbasierte Methoden\n\nMessmodelle\nBeruhen auf Stichprobenkennwerten (Kovarianzen und Korrelationen)"
-  },
-  {
-    "objectID": "slides/ctt-inp.html#wieso-interessieren-wir-uns-für-messmodelle",
-    "href": "slides/ctt-inp.html#wieso-interessieren-wir-uns-für-messmodelle",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Wieso interessieren wir uns für Messmodelle?",
-    "text": "Wieso interessieren wir uns für Messmodelle?\n\n\n\n\nEs kann nützlich sein, zwei gleichwertige Versionen desselben Tests zu haben („Parallelformen“).\n\nMesswiederholung\nGruppentestung\n…\n\n\\(\\rightarrow\\) Wie lässt sich überprüfen, ob die Testwerte vergleichbar sind?"
-  },
-  {
-    "objectID": "slides/ctt-inp.html#messmodellgleichung",
-    "href": "slides/ctt-inp.html#messmodellgleichung",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Messmodellgleichung",
-    "text": "Messmodellgleichung\nWahre Werte und Messmodellgleichung\nDer wahre Wert einer Person auf Item \\(i\\) wird definiert als:\n\\[\n\\tau_i = \\alpha_i + \\lambda_i \\cdot \\eta \\tag{7}\n\\]\nDie beobachtete Antwort \\(x_i\\) setzt sich zusammen aus:\n\\[\nx_i = \\alpha_i + \\lambda_i \\cdot \\eta + \\varepsilon_i \\tag{8}\n\\]\n\n\n\n\\(\\alpha_i\\): Interzept (Schwierigkeitsparameter)\n\\(\\lambda_i\\): Ladung (Trennschärfeparameter)\n\n\n\n\\(\\eta\\): Latente Variable\n\\(\\varepsilon_i\\): Messfehler\n\n\n(vgl. Moosbrugger & Kelava, 2020, S. 283)"
-  },
-  {
-    "objectID": "slides/ctt-inp.html#übersicht-eindimensionaler-messmodelle",
-    "href": "slides/ctt-inp.html#übersicht-eindimensionaler-messmodelle",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Übersicht eindimensionaler Messmodelle",
-    "text": "Übersicht eindimensionaler Messmodelle\n\n\n\n\n\n\n\n\n\n\n\n\n\nMessmodelle machen unterschiedliche Annahmen über die Modellparameter (Interzept, Ladung, Fehlervarianz) der Items\nDaraus lassen sich Konsequenzen für die Itemmittelwerte, Itemvarianzen und Itemkovarianzen ableiten"
-  },
-  {
-    "objectID": "slides/ctt-inp.html#abschließende-bemerkungen",
-    "href": "slides/ctt-inp.html#abschließende-bemerkungen",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Abschließende Bemerkungen",
-    "text": "Abschließende Bemerkungen\n\n\nProbleme der True-Score-Logik\n\nDie Grundgleichung bleibt empirisch ungeprüft (siehe: Gleichung 1)\nAnnahme zu Messfehlern oft problematisch\n\n\nBorsbooms Konklusion\n\nHowever, although various authors have warned against it, the platonic true score interpretation is like an alien in a B-movie: no matter how hard you beat it up, it keeps coming back. (Borsboom, 2005, S. 32)"
-  },
-  {
-    "objectID": "slides/ctt-inp.html#übungen",
-    "href": "slides/ctt-inp.html#übungen",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Übungen",
-    "text": "Übungen\nÜbungen zu diesem Thema: Übungsheft, Kapitel 5"
-  },
-  {
-    "objectID": "slides/ctt-inp.html#literatur",
-    "href": "slides/ctt-inp.html#literatur",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Literatur",
-    "text": "Literatur\n\n\nBorsboom, D. (2005). Measuring the Mind: Conceptual Issues in Contemporary Psychometrics. Cambridge University Press. https://doi.org/10.1017/CBO9780511490026\n\n\nCoaley, K. (2014). An Introduction to Psychological Assessment and Psychometrics (2. Aufl.). SAGE Publications.\n\n\nMoosbrugger, H., & Kelava, A. (Hrsg.). (2020). Testtheorie und Fragebogenkonstruktion (3. Aufl.). Springer Berlin Heidelberg. https://doi.org/10.1007/978-3-662-61532-4"
-  },
-  {
-    "objectID": "slides/ctt-inp.html#tau-kongenerisches-messmodell",
-    "href": "slides/ctt-inp.html#tau-kongenerisches-messmodell",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "\\(\\tau\\)-kongenerisches Messmodell",
-    "text": "\\(\\tau\\)-kongenerisches Messmodell\n\n\nMesswerte-Zerlegung\n\\[\n\\begin{split}\nx_i &= \\alpha_i + \\lambda_i \\cdot \\eta + \\varepsilon_i \\\\\nx_j &= \\alpha_j + \\lambda_j \\cdot \\eta + \\varepsilon_j \\\\\n& i \\ne j\n\\end{split}\n\\]"
-  },
-  {
-    "objectID": "slides/ctt-inp.html#essentiell-tau-äquivalentes-messmodell",
-    "href": "slides/ctt-inp.html#essentiell-tau-äquivalentes-messmodell",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Essentiell \\(\\tau\\)-äquivalentes Messmodell",
-    "text": "Essentiell \\(\\tau\\)-äquivalentes Messmodell\n\n\nRestriktion\n\\[\n\\lambda_i = \\lambda_j\n\\]\nMesswerte-Zerlegung\n\\[\n\\begin{split}\nx_i &= \\alpha_i + \\lambda \\cdot \\eta + \\varepsilon_i \\\\\nx_j &= \\alpha_j + \\lambda \\cdot \\eta + \\varepsilon_j \\\\\n& i \\ne j\n\\end{split}\n\\]"
-  },
-  {
-    "objectID": "slides/ctt-inp.html#tau-äquivalentes-messmodell",
-    "href": "slides/ctt-inp.html#tau-äquivalentes-messmodell",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "\\(\\tau\\)-äquivalentes Messmodell",
-    "text": "\\(\\tau\\)-äquivalentes Messmodell\n\n\nRestriktionen\n\\[\n\\begin{split}\n\\lambda_i = \\lambda_j \\\\\n\\alpha_i = \\alpha_j\n\\end{split}\n\\]\nMesswerte-Zerlegung\n\\[\n\\begin{split}\nx_i &= \\alpha + \\lambda \\cdot \\eta + \\varepsilon_i \\\\\nx_j &= \\alpha + \\lambda \\cdot \\eta + \\varepsilon_j \\\\\n& i \\ne j\n\\end{split}\n\\]"
-  },
-  {
-    "objectID": "slides/ctt-inp.html#essentiell-tau-paralleles-messmodell",
-    "href": "slides/ctt-inp.html#essentiell-tau-paralleles-messmodell",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Essentiell \\(\\tau\\)-paralleles Messmodell",
-    "text": "Essentiell \\(\\tau\\)-paralleles Messmodell\n\n\nRestriktionen\n\\[\n\\begin{split}\n\\lambda_i = \\lambda_j \\\\\n\\text{Var}(\\varepsilon_i) = \\text{Var}(\\varepsilon_j)\n\\end{split}\n\\]\nMesswerte-Zerlegung\n\\[\n\\begin{split}\nx_i &= \\alpha_i + \\lambda \\cdot \\eta + \\varepsilon_i \\\\\nx_j &= \\alpha_j + \\lambda \\cdot \\eta + \\varepsilon_j \\\\\n& i \\ne j \\\\\n& \\text{Var}(\\varepsilon_i) = \\text{Var}(\\varepsilon_j)\n\\end{split}\n\\]"
-  },
-  {
-    "objectID": "slides/ctt-inp.html#tau-paralleles-messmodell",
-    "href": "slides/ctt-inp.html#tau-paralleles-messmodell",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "\\(\\tau\\)-paralleles Messmodell",
-    "text": "\\(\\tau\\)-paralleles Messmodell\n\n\nRestriktionen\n\\[\n\\begin{split}\n\\lambda_i = \\lambda_j \\\\\n\\alpha_i = \\alpha_j \\\\\n\\text{Var}(\\varepsilon_i) = \\text{Var}(\\varepsilon_j)\n\\end{split}\n\\]\nMesswerte-Zerlegung\n\\[\n\\begin{split}\nx_i &= \\alpha + \\lambda \\cdot \\eta + \\varepsilon_i \\\\\nx_j &= \\alpha + \\lambda \\cdot \\eta + \\varepsilon_j \\\\\n& i \\ne j \\\\\n& \\text{Var}(\\varepsilon_i) = \\text{Var}(\\varepsilon_j)\n\\end{split}\n\\]"
-  },
-  {
-    "objectID": "slides/efa-inp.html#semesterübersicht",
-    "href": "slides/efa-inp.html#semesterübersicht",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Semesterübersicht",
-    "text": "Semesterübersicht\n\n\n\n\n\n\n\n\nNr.\nDatum\nThema\n\n\n\n\n1\nab 20.10.\nEinführung & Rechenkompetenzen\n\n\n2\nab 27.10.\nRechenkompetenzen\n\n\n3\nab 03.11.\nGütekriterien\n\n\n4\nab 10.11.\nSchritte der Testkonstruktion & Erstellung eines Testentwurfs\n\n\n\n\nLektürewoche\n\n\n5\nab 24.11.\nKlassische Testtheorie\n\n\n6\nab 01.12.\nDiagnostische Rechenkompetenzen I\n\n\n7\nab 08.12.\nItem-Response-Theorie\n\n\n8\nab 15.12.\nExploratorische Faktorenanalyse I\n\n\n\n\nWeihnachtsferien\n\n\n9\nab 05.01.\nExploratorische Faktorenanalyse II\n\n\n10\nab 12.01.\nItemanalyse I\n\n\n11\nab 19.01.\nItemanalyse II, Itemselektion und Testrevision\n\n\n12\nab 26.01.\nDiagnostische Rechenkompetenzen II\n\n\n13\nab 02.02.\nGütekriterien II"
-  },
-  {
-    "objectID": "slides/efa-inp.html#datenreduktion-vs.-struktursuche",
-    "href": "slides/efa-inp.html#datenreduktion-vs.-struktursuche",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Datenreduktion vs. Struktursuche",
-    "text": "Datenreduktion vs. Struktursuche\n\nDatenreduktion\n\nz. B. Hauptkomponentenanalyse\nz. B. Clusteranalyse\n\nStruktursuche\n\nz. B. explorative Likert-Skalierung\nz. B. Hauptachsenanalyse\nz. B. Maximum-Likelihood-Faktorenanalyse"
-  },
-  {
-    "objectID": "slides/efa-inp.html#faktorenanalyse-disclaimer",
-    "href": "slides/efa-inp.html#faktorenanalyse-disclaimer",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Faktorenanalyse: Disclaimer",
-    "text": "Faktorenanalyse: Disclaimer\n\nUnfortunately, factor analysis is frequently misunderstood and often misused. Some researchers appear to use factor analysis as a kind of divining rod, hoping to find gold hidden underneath tons of dirt. But there is nothing magical about the technique. . . . Factor analysis will yield meaningful results only when the research was meaningful to begin with. (Gregory, 2015, S. 165)"
-  },
-  {
-    "objectID": "slides/efa-inp.html#faktorenanalyse-ein-hürdenlauf",
-    "href": "slides/efa-inp.html#faktorenanalyse-ein-hürdenlauf",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Faktorenanalyse: ein Hürdenlauf",
-    "text": "Faktorenanalyse: ein Hürdenlauf\n\nExtraktionsproblem\nRotationsproblem\nAnzahl zu extrahierender Faktoren"
-  },
-  {
-    "objectID": "slides/efa-inp.html#minimal-voraussetzungen-der-faktorenanalyse",
-    "href": "slides/efa-inp.html#minimal-voraussetzungen-der-faktorenanalyse",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "(Minimal-)Voraussetzungen der Faktorenanalyse",
-    "text": "(Minimal-)Voraussetzungen der Faktorenanalyse\nIst die Daten- bzw. Korrelationsmatrix zur faktorenanalytischen Auswertung „geeignet“? Ansätze sind u.a.\n\nBartlett-Test\nKaiser-Meyer-Olkin-Kriterium"
-  },
-  {
-    "objectID": "slides/efa-inp.html#extraktionsproblem",
-    "href": "slides/efa-inp.html#extraktionsproblem",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Extraktionsproblem",
-    "text": "Extraktionsproblem\nWie ermittelt man die zur Reproduktion nötigen Faktoren/Komponenten? Ansätze sind u.a.\n\nBestimmung der Hauptkomponenten (PCA)\nIterative Bestimmung der Hauptachsen (PAF)\nSuche nach den plausibelsten Werten (MLFA)"
-  },
-  {
-    "objectID": "slides/efa-inp.html#rotationsproblem",
-    "href": "slides/efa-inp.html#rotationsproblem",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Rotationsproblem",
-    "text": "Rotationsproblem\nWie rotiert man die erhaltene Ladungsmatrix derart, dass eine möglichst einfach interpretierbare Lösung daraus hervorgeht? Ansätze sind u.a.\n\nVisuelle Rotation\nOrthogonale Rotation (z. B. Varimax)\nOblique Rotation (z. B. Oblimin)\n\nDie Entscheidung für eine Rotationsmethode sollte (weitgehend) auf Überlegungen zu Zwischenfaktorkorrelationen basieren!"
-  },
-  {
-    "objectID": "slides/efa-inp.html#problem-der-anzahl-zu-extrahierender-faktoren",
-    "href": "slides/efa-inp.html#problem-der-anzahl-zu-extrahierender-faktoren",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Problem der Anzahl zu extrahierender Faktoren",
-    "text": "Problem der Anzahl zu extrahierender Faktoren\nWie ermittle ich die Anzahl der zu extrahierenden Faktoren, ohne sie zu kennen? Ansätze sind u.a.\n\nKaiser-Guttman-Kriterium\nScree-Test\nHorns Parallelanalyse\nHull-Methode1\nBayesianische exploratorische Faktorenanalyse\n\n\n\n\n\nEine von zahlreichen Weiterentwicklungen der drei „klassischen Verfahren“ (Lorenzo-Seva et al., 2011; Timmerman et al., 2018)."
-  },
-  {
-    "objectID": "slides/efa-inp.html#übungen",
-    "href": "slides/efa-inp.html#übungen",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Übungen",
-    "text": "Übungen\nÜbungen zu diesem Thema: Übungsheft, Kapitel 8 & 9"
-  },
-  {
-    "objectID": "slides/efa-inp.html#literatur",
-    "href": "slides/efa-inp.html#literatur",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Literatur",
-    "text": "Literatur\n\n\nGregory, R. J. (2015). Psychological Testing: History, Principles, and Applications (7. Aufl.). Pearson.\n\n\nLorenzo-Seva, U., Timmerman, M. E., & Kiers, H. A. L. (2011). The Hull Method for Selecting the Number of Common Factors. Multivariate Behavioral Research, 46(2), 340–364. https://doi.org/10.1080/00273171.2011.564527\n\n\nTimmerman, M. E., Lorenzo-Seva, U., & Ceulemans, E. (2018). The Number of Factors Problem. In P. Irwing, T. Booth, & D. J. Hughes (Hrsg.), The Wiley Handbook of Psychometric Testing (S. 305–324). Wiley. https://doi.org/10.1002/9781118489772.ch11"
-  },
-  {
-    "objectID": "package.html",
-    "href": "package.html",
-    "title": "R-Paket irtea",
+    "objectID": "workbook/diagnostic-i-ex.html",
+    "href": "workbook/diagnostic-i-ex.html",
+    "title": "6 Diagnostische Rechenkompetenzen I",
     "section": "",
-    "text": "Das Paket irtea enthält die Datensätze für die Aufgaben im Übungsheft und Funktionen zum Üben."
+    "text": "Runden Sie Ergebnisse bei Berechnungen kaufmännisch auf zwei Nachkommastellen. Alle Fälle und Daten sind fiktiv."
   },
   {
-    "objectID": "package.html#installation",
-    "href": "package.html#installation",
-    "title": "R-Paket irtea",
-    "section": "Installation",
-    "text": "Installation\ninstall.packages(\"pak\")\npak::pak(\"sbissantz/irtea\")"
-  },
-  {
-    "objectID": "package.html#datensätze",
-    "href": "package.html#datensätze",
-    "title": "R-Paket irtea",
-    "section": "Datensätze",
-    "text": "Datensätze\n\n\n\nDatensatz\nInhalt\nÜbungsheft\n\n\n\n\npersonality_items\nAntworten von 7 Personen auf 3 Items\nKapitel 1 & 2\n\n\ntest_anxiety\nAntworten von 2000 Personen auf 20 Items zur Prüfungsangst (simuliert)\nKapitel 8 & 9\n\n\nhmt_short\nAntworten von 800 Personen auf die sechs Aufgaben der Kurzform des Hagen Matrices Test, am Computer oder am Smartphone (simuliert)\nKapitel 11\n\n\n\nEinen Datensatz laden Sie mit:\ndata(personality_items, package = \"irtea\")"
-  },
-  {
-    "objectID": "package.html#funktionen",
-    "href": "package.html#funktionen",
-    "title": "R-Paket irtea",
-    "section": "Funktionen",
-    "text": "Funktionen\n\n\n\nFunktion\nZweck\nÜbungsheft\n\n\n\n\nsimulate_model()\nErzeugt Mittelwerte und Kovarianzmatrix von Items, die einem der fünf Messmodelle der Klassischen Testtheorie folgen\nKapitel 13\n\n\nplay_roulette()\nQuiz in der Konsole: Erkennen Sie das Messmodell?\nKapitel 13\n\n\n\nDas Quiz starten Sie mit:\nirtea::play_roulette()\nMit play_roulette(n_items = 4) spielen Sie nur mit vier Items, mit play_roulette(n = 300) mit simulierten Stichproben, in denen die Muster nur noch ungefähr gelten."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "",
-    "text": "Diese Seite bündelt die Materialien zur Übung B.F.3 an der RPTU Kaiserslautern-Landau.\n\nFolien: die Folien jeder Sitzung als Präsentation (HTML).\nÜbungsheft: Aufgaben zu jedem Thema.\nR-Paket: Datensätze für die Aufgaben, installierbar in R.\n\nEin Link zur PDF-Version der Folien ist auf der Titelfolie."
-  },
-  {
-    "objectID": "slides/diagnostic-i-inp.html#semesterübersicht",
-    "href": "slides/diagnostic-i-inp.html#semesterübersicht",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Semesterübersicht",
-    "text": "Semesterübersicht\n\n\n\n\n\n\n\n\nNr.\nDatum\nThema\n\n\n\n\n1\nab 20.10.\nEinführung & Rechenkompetenzen\n\n\n2\nab 27.10.\nRechenkompetenzen\n\n\n3\nab 03.11.\nGütekriterien\n\n\n4\nab 10.11.\nSchritte der Testkonstruktion & Erstellung eines Testentwurfs\n\n\n\n\nLektürewoche\n\n\n5\nab 24.11.\nKlassische Testtheorie\n\n\n6\nab 01.12.\nDiagnostische Rechenkompetenzen I\n\n\n7\nab 08.12.\nItem-Response-Theorie\n\n\n8\nab 15.12.\nExploratorische Faktorenanalyse I\n\n\n\n\nWeihnachtsferien\n\n\n9\nab 05.01.\nExploratorische Faktorenanalyse II\n\n\n10\nab 12.01.\nItemanalyse I\n\n\n11\nab 19.01.\nItemanalyse II, Itemselektion und Testrevision\n\n\n12\nab 26.01.\nDiagnostische Rechenkompetenzen II\n\n\n13\nab 02.02.\nGütekriterien II"
-  },
-  {
-    "objectID": "slides/diagnostic-i-inp.html#themen-der-heutigen-sitzung",
-    "href": "slides/diagnostic-i-inp.html#themen-der-heutigen-sitzung",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Themen der heutigen Sitzung",
-    "text": "Themen der heutigen Sitzung\nDiagnostische Rechenkompetenzen I\n\nPlanungsphase\n\nHypothesen formulieren\nEinschub: Normwerte\nEntscheidungsregeln\n\nDurchführungsphase\n\nUntersuchungspläne\nTaylor-Russell-Tafeln"
-  },
-  {
-    "objectID": "slides/diagnostic-i-inp.html#der-diagnostische-prozess",
-    "href": "slides/diagnostic-i-inp.html#der-diagnostische-prozess",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Der diagnostische Prozess",
-    "text": "Der diagnostische Prozess\n\n\nAbbildung 1: In Anlehnung an Ziegler & Bühner (2012, Abbildung 2, S. 16)"
-  },
-  {
-    "objectID": "slides/diagnostic-i-inp.html#ausdifferenzierung-der-fragestellung",
-    "href": "slides/diagnostic-i-inp.html#ausdifferenzierung-der-fragestellung",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Ausdifferenzierung der Fragestellung",
-    "text": "Ausdifferenzierung der Fragestellung\n\nDie globale Fragestellung ist oft sehr abstrakt\nSie wird in spezifische Fragestellungen ausdifferenziert, die zusammen die globale Fragestellung beantworten\n\nBeispiel\n\nGlobal: Ist Erik für ein Kunststudium geeignet?\nSpezifisch: Ist Erik in zwei Kreativitätstests überdurchschnittlich kreativ?"
-  },
-  {
-    "objectID": "slides/diagnostic-i-inp.html#hypothesenformulierung",
-    "href": "slides/diagnostic-i-inp.html#hypothesenformulierung",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Hypothesenformulierung",
-    "text": "Hypothesenformulierung\n\n\nEine spezifische Fragestellung kann aus einer oder mehreren Hypothesen bestehen.\nBeispiel\n\nH.1: Ist Eriks Kreativität in Kreativitätstest A im Vergleich zu Gleichaltrigen überdurchschnittlich (T &gt; 60)?\nH.2: Ist Eriks Kreativität in Kreativitätstest B im Vergleich zu Gleichaltrigen überdurchschnittlich (T &gt; 60)?\n\n\nAspekte\n\nEin Sachverhalt pro Hypothese\nHypothese als Frage formulieren\nTrennscharfe Hypothesen\nBezug zur globalen Fragestellung\nNormbezug\nRichtung/Cut-off-Setzung"
-  },
-  {
-    "objectID": "slides/diagnostic-i-inp.html#normwerte",
-    "href": "slides/diagnostic-i-inp.html#normwerte",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Normwerte",
-    "text": "Normwerte\n\n\nNormorientierte Testwertinterpretation\n\nAusprägung der Person auf dem Konstrukt relativ zu einer relevanten Bezugsgruppe bestimmen\nIndividuellen Testwert in einen Normwert transformieren\n\n\n\n\n\n\n\n\n\n\nAbbildung 2: In Anlehnung an Moosbrugger & Kelava (2020)"
-  },
-  {
-    "objectID": "slides/diagnostic-i-inp.html#entscheidungsregeln-1",
-    "href": "slides/diagnostic-i-inp.html#entscheidungsregeln-1",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Entscheidungsregeln",
-    "text": "Entscheidungsregeln\nVor der Untersuchung festlegen, wie die Hypothesen beantwortet werden:\n\nKompensatorische Regel: Informationen zu verschiedenen Konstrukten/aus verschiedenen Verfahren werden zu einem Wert zusammengefasst; derselbe Gesamtwert kann durch verschiedene Merkmalskombinationen hervorgerufen werden\nOder-Regel: Die Werte werden nicht verrechnet, sondern es reicht, in einem der Bereiche die Anforderung zu erfüllen\nKonjunktive Regel: Merkmale sind nicht kompensierbar; in jedem Merkmalsbereich müssen bestimmte Mindestanforderungen erfüllt werden\nMischformen: schwach konjunktiv, schwache Oder-Regel"
-  },
-  {
-    "objectID": "slides/diagnostic-i-inp.html#der-diagnostische-prozess-1",
-    "href": "slides/diagnostic-i-inp.html#der-diagnostische-prozess-1",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Der diagnostische Prozess",
-    "text": "Der diagnostische Prozess\n\n\nAbbildung 3: In Anlehnung an Ziegler & Bühner (2012, Abbildung 2, S. 16)"
-  },
-  {
-    "objectID": "slides/diagnostic-i-inp.html#untersuchungspläne",
-    "href": "slides/diagnostic-i-inp.html#untersuchungspläne",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Untersuchungspläne",
-    "text": "Untersuchungspläne\n\n\nEinstufige Untersuchungspläne\n\nSingle Screen\nNicht-sequenzielle Untersuchungsbatterie\n\n\nMehrstufige Untersuchungspläne\n\nVorauswahl (pre-reject)\nVorentscheidung (pre-select)\nVollständig sequenzieller Untersuchungsplan"
-  },
-  {
-    "objectID": "slides/diagnostic-i-inp.html#taylor-russell-tafeln",
-    "href": "slides/diagnostic-i-inp.html#taylor-russell-tafeln",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Taylor-Russell-Tafeln",
-    "text": "Taylor-Russell-Tafeln\nBegriffe im Kontext eines Auswahlverfahrens:\n\nTrefferquote: Anteil Geeigneter unter den Ausgewählten (Werte in den Taylor-Russell-Tafeln)\nGrundquote: Anteil Geeigneter unter allen Bewerber:innen\n\nBei mehrstufigen Untersuchungsplänen: Trefferquote der vorangegangenen Stufe\n\nSelektionsquote: Anteil auszuwählender Bewerber:innen"
-  },
-  {
-    "objectID": "slides/diagnostic-i-inp.html#grundquote-selektionsquote-und-trefferquote",
-    "href": "slides/diagnostic-i-inp.html#grundquote-selektionsquote-und-trefferquote",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Grundquote, Selektionsquote und Trefferquote",
-    "text": "Grundquote, Selektionsquote und Trefferquote\n\n\n\nAbbildung 4: In Anlehnung an Ziegler & Bühner (2012, Abbildung 6, S. 112)"
-  },
-  {
-    "objectID": "slides/diagnostic-i-inp.html#übungen",
-    "href": "slides/diagnostic-i-inp.html#übungen",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Übungen",
-    "text": "Übungen\nÜbungen zu diesem Thema: Übungsheft, Kapitel 6"
-  },
-  {
-    "objectID": "slides/diagnostic-i-inp.html#literatur",
-    "href": "slides/diagnostic-i-inp.html#literatur",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Literatur",
-    "text": "Literatur\n\n\nMoosbrugger, H., & Kelava, A. (Hrsg.). (2020). Testtheorie und Fragebogenkonstruktion (3. Aufl.). Springer Berlin Heidelberg. https://doi.org/10.1007/978-3-662-61532-4\n\n\nSchmidt-Atzert, L., & Amelang, M. (2012). Psychologische Diagnostik (5. Aufl.). Springer Berlin Heidelberg. https://doi.org/10.1007/978-3-642-17001-0\n\n\nZiegler, M., & Bühner, M. (2012). Grundlagen der psychologischen Diagnostik. VS Verlag für Sozialwissenschaften. https://doi.org/10.1007/978-3-531-93423-5"
-  },
-  {
-    "objectID": "slides/construction-inp.html#semesterübersicht",
-    "href": "slides/construction-inp.html#semesterübersicht",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Semesterübersicht",
-    "text": "Semesterübersicht\n\n\n\n\n\n\n\n\nNr.\nDatum\nThema\n\n\n\n\n1\nab 20.10.\nEinführung & Rechenkompetenzen\n\n\n2\nab 27.10.\nRechenkompetenzen\n\n\n3\nab 03.11.\nGütekriterien\n\n\n4\nab 10.11.\nSchritte der Testkonstruktion & Erstellung eines Testentwurfs\n\n\n\n\nLektürewoche\n\n\n5\nab 24.11.\nKlassische Testtheorie\n\n\n6\nab 01.12.\nDiagnostische Rechenkompetenzen I\n\n\n7\nab 08.12.\nItem-Response-Theorie\n\n\n8\nab 15.12.\nExploratorische Faktorenanalyse I\n\n\n\n\nWeihnachtsferien\n\n\n9\nab 05.01.\nExploratorische Faktorenanalyse II\n\n\n10\nab 12.01.\nItemanalyse I\n\n\n11\nab 19.01.\nItemanalyse II, Itemselektion und Testrevision\n\n\n12\nab 26.01.\nDiagnostische Rechenkompetenzen II\n\n\n13\nab 02.02.\nGütekriterien II"
-  },
-  {
-    "objectID": "slides/construction-inp.html#schritte-der-testkonstruktion",
-    "href": "slides/construction-inp.html#schritte-der-testkonstruktion",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Schritte der Testkonstruktion",
-    "text": "Schritte der Testkonstruktion\n\nKonstruktdefinition\nItemgenerierung & Erstellung eines Testentwurfs\n(Qualitative) Pilotierung des ersten Testentwurfs & Revision\nEmpirische Überprüfung des zweiten Testentwurfs & Revision\nEmpirische Überprüfung (ggf. erneute Revision)\nValidierung\nNormierung"
-  },
-  {
-    "objectID": "slides/construction-inp.html#vorüberlegungen-merkmal-und-testart",
-    "href": "slides/construction-inp.html#vorüberlegungen-merkmal-und-testart",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Vorüberlegungen: Merkmal und Testart",
-    "text": "Vorüberlegungen: Merkmal und Testart\n\nArt des Merkmals\n\nKontinuierlich oder kategorial?\nEindimensional oder mehrdimensional?\nStabile Eigenschaft (Trait) oder Zustand (State)?\n\nTestart\n\nLeistungstest\nPersönlichkeitstest/-fragebogen\nProjektive Verfahren etc."
-  },
-  {
-    "objectID": "slides/construction-inp.html#vorüberlegungen-rahmenbedingungen",
-    "href": "slides/construction-inp.html#vorüberlegungen-rahmenbedingungen",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Vorüberlegungen: Rahmenbedingungen",
-    "text": "Vorüberlegungen: Rahmenbedingungen\n\nZielgruppe\nTestlänge und Testzeit\nTestadministration\n\nPaper-Pencil oder Computer?\nEinzel- oder Gruppentestung?\n\nNützlichkeit"
-  },
-  {
-    "objectID": "slides/construction-inp.html#eingrenzung-des-merkmals",
-    "href": "slides/construction-inp.html#eingrenzung-des-merkmals",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Eingrenzung des Merkmals",
-    "text": "Eingrenzung des Merkmals\nErstellung der Konstruktdefinition: Vorgehensweisen\n\nTop-down: zuerst Konstruktdefinition erstellen, dann Items generieren\n\nV. a. sinnvoll, wenn schon Wissen über das Konstrukt vorhanden ist\n\nBottom-up: zuerst Items generieren, dann Konstruktdefinition erstellen\n\nV. a. sinnvoll bei neuen Konstrukten\n\nBeide Vorgehensweisen können auch kombiniert werden"
-  },
-  {
-    "objectID": "slides/construction-inp.html#methoden-zur-eingrenzung-des-merkmals",
-    "href": "slides/construction-inp.html#methoden-zur-eingrenzung-des-merkmals",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Methoden zur Eingrenzung des Merkmals",
-    "text": "Methoden zur Eingrenzung des Merkmals\nTop-down\n\nBefragung von Expert:innen (ggf. auch Laien)\nLiteraturrecherche (Bücher, Überblicksartikel, Datenbanken, bestehende Verfahren)\n\nBottom-up\n\nItems generieren, gemeinsame Aspekte als Grundlage der Konstruktdefinition\nStandardisierte Beobachtungs- oder Befragungsinstrumente (z. B. Critical Incident Technique)\n\n→ Alle Methoden liefern Indikatoren des Konstrukts und Zusammenhänge zu anderen Konstrukten („nomologisches Netzwerk“)"
-  },
-  {
-    "objectID": "slides/construction-inp.html#item--und-antwortformate",
-    "href": "slides/construction-inp.html#item--und-antwortformate",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Item- und Antwortformate",
-    "text": "Item- und Antwortformate\nWelche beiden grundlegenden Itemformate werden unterschieden?\n\nSingle-Stimulus: Es wird jeweils nur ein Itemstamm vorgegeben.\nForced-Choice: Es werden gleichzeitig zwei oder mehr Itemstämme vorgegeben.\n\nItemstamm und Antwortformat sind eine untrennbare Einheit.\n\nDas Antwortformat ist die reaktive Komponente des Items.\nMit dem Antwortformat wird die Reaktion auf einen Stimulus (Itemstamm) kodiert.\nDie Konstruktion des Antwortformats muss auf den Iteminhalt angepasst werden."
-  },
-  {
-    "objectID": "slides/construction-inp.html#antwortformate",
-    "href": "slides/construction-inp.html#antwortformate",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Antwortformate",
-    "text": "Antwortformate\n\nFreies Antwortformat\n\nBeantwortung des Items ist nicht oder nur in geringem Maße durch Antwortvorgaben eingeschränkt\n\nGebundenes Antwortformat\n\nVorgabe konkreter Lösungsmöglichkeiten oder Antwortalternativen\n\nAtypische Antwortformate\n\nZ. B. Durchstreichtests"
-  },
-  {
-    "objectID": "slides/construction-inp.html#fehlerquellen-bei-der-itembeantwortung",
-    "href": "slides/construction-inp.html#fehlerquellen-bei-der-itembeantwortung",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Fehlerquellen bei der Itembeantwortung",
-    "text": "Fehlerquellen bei der Itembeantwortung\nSystematische Fehler erzeugen konstruktirrelevante Varianz und verringern dadurch die Validität.\n\nVerzerrungstendenzen\n\nAntwortstile\nSozial erwünschtes Antworten\nUnaufmerksames Antworten\n\nMotivation\nReihenfolgeeffekte\nNegativ gepolte Items"
-  },
-  {
-    "objectID": "slides/construction-inp.html#itemformulierung-i",
-    "href": "slides/construction-inp.html#itemformulierung-i",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Itemformulierung I",
-    "text": "Itemformulierung I\n\nItems positiv formulieren, Negationen vermeiden (v. a. doppelte Verneinungen!)\nEinfache Satzkonstruktionen\nFachbegriffe und Abkürzungen vermeiden\nVorwissen und Sprache an die Zielgruppe anpassen; schwierige Begriffe ggf. definieren\nMehrdeutigkeit vermeiden\nNur ein Sachverhalt/Gedanke\nVerallgemeinerungen vermeiden"
-  },
-  {
-    "objectID": "slides/construction-inp.html#itemformulierung-ii",
-    "href": "slides/construction-inp.html#itemformulierung-ii",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Itemformulierung II",
-    "text": "Itemformulierung II\n\nHäufigkeits- und Intensitätsangaben vermeiden oder geeignet spezifizieren\nReferenzzeitspanne eindeutig definieren\nDecken- oder Bodeneffekte vermeiden\nAktualität: kurzlebige Inhalte vermeiden\nImplizite Wertungen vermeiden\nSuggestion vermeiden\nMerkmalskonfundierung vermeiden\nAntwortrichtung festlegen"
-  },
-  {
-    "objectID": "slides/construction-inp.html#schlechte-items",
-    "href": "slides/construction-inp.html#schlechte-items",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Schlechte Items",
-    "text": "Schlechte Items\n\nItems können von Testautor:in und Teilnehmer:in unterschiedlich verstanden werden.\nItems können von unterschiedlichen Teilnehmer:innen unterschiedlich verstanden werden.\nItems können Teilnehmer:innen irritieren oder verärgern.\nItems können zu sinnlosem Antworten führen.\n…\n\n→ Folge: Man misst nicht das, was man messen möchte!"
-  },
-  {
-    "objectID": "slides/construction-inp.html#reihenfolge-der-items",
-    "href": "slides/construction-inp.html#reihenfolge-der-items",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Reihenfolge der Items",
-    "text": "Reihenfolge der Items\nWas ist zu beachten?\nMotivation\n\nZ. B. aufsteigende Schwierigkeit in Leistungstests („Eisbrecher“)\n\nAktualisierungseffekte\n\nUnabhängigkeit der Items sollte sichergestellt werden\n\nKonsistenzeffekte\n\nKonsistentes Antworten\nGegenmaßnahmen: Pufferaufgaben, Randomisierung oder ausbalancierte Reihenfolge"
-  },
-  {
-    "objectID": "slides/construction-inp.html#instruktion",
-    "href": "slides/construction-inp.html#instruktion",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Instruktion",
-    "text": "Instruktion\nWas ist zu beachten?\nMotivation und Verständnis\n\nZur Mitarbeit animieren\nKlare Handlungsanweisungen (z. B. Antwortmodus erläutern)\nVerständlichkeit ggf. in einer Pilotstudie mit unterschiedlichen Instruktionen absichern\n\nAnonymität\n\nDatenschutz\nErhöht die Bereitschaft zu ehrlichen Antworten"
-  },
-  {
-    "objectID": "slides/construction-inp.html#weitere-bestandteile-des-testentwurfs",
-    "href": "slides/construction-inp.html#weitere-bestandteile-des-testentwurfs",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Weitere Bestandteile des Testentwurfs",
-    "text": "Weitere Bestandteile des Testentwurfs\nInstruktion\n\nJe nach Test ein Beispielitem mit Beispielantwort\nAnweisung, spontan und wahrheitsgetreu zu antworten und keine Items auszulassen\n\nDemografische Angaben\n\nAm Anfang oder am Ende des Tests erheben\nAuf notwendige Auskünfte beschränken\n\nLayout\n\nSprachlich und optisch ansprechend, an die Zielgruppe angepasst\nÜbersichtlich, erleichtert die Bearbeitung"
-  },
-  {
-    "objectID": "slides/construction-inp.html#pilotstudie",
-    "href": "slides/construction-inp.html#pilotstudie",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Pilotstudie",
-    "text": "Pilotstudie\nZiel: Verständnisprobleme und technische Probleme aufdecken und lösen\nMethoden\n\nRetrospektive Befragung\nInterview der Testleitung (Debriefing)\nVerhaltenskodierung\nKognitives Vortesten/Technik des lauten Denkens"
-  },
-  {
-    "objectID": "slides/construction-inp.html#übungen",
-    "href": "slides/construction-inp.html#übungen",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Übungen",
-    "text": "Übungen\nÜbungen zu diesem Thema: Übungsheft, Kapitel 4"
-  },
-  {
-    "objectID": "slides/construction-inp.html#literatur",
-    "href": "slides/construction-inp.html#literatur",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Literatur",
-    "text": "Literatur\n\n\nBandalos, D. L. (2018). Measurement theory and applications for the social sciences. Guilford Press.\n\n\nMoosbrugger, H., & Kelava, A. (Hrsg.). (2020). Testtheorie und Fragebogenkonstruktion (3. Aufl.). Springer Berlin Heidelberg. https://doi.org/10.1007/978-3-662-61532-4"
-  },
-  {
-    "objectID": "slides/basics-inp.html#einordnung",
-    "href": "slides/basics-inp.html#einordnung",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Einordnung",
-    "text": "Einordnung\nB.F.3 Übung zu Diagnostik/Testtheorie\nBasis dieser Übung bilden die zwei Vorlesungen\n\nB.F.1 Grundlagen der Diagnostik\nB.F.2 Grundlagen der Testtheorie\n\nWeitere Informationen finden Sie im Modulhandbuch."
-  },
-  {
-    "objectID": "slides/basics-inp.html#rahmenbedingungen",
-    "href": "slides/basics-inp.html#rahmenbedingungen",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Rahmenbedingungen",
-    "text": "Rahmenbedingungen\n\n\n\n\n\n\nVoraussetzungen für die Vergabe von Leistungspunkten\n\n\n\nInsgesamt vier unangekündigte Übungsaufgaben\nBearbeitung der Übungsaufgaben in Präsenzsitzungen\nAktive Teilnahme an mindestens zwei Übungsaufgaben\nUnterschrift auf der Anwesenheitsliste gilt als Nachweis"
-  },
-  {
-    "objectID": "slides/basics-inp.html#auswahl-an-lernzielen",
-    "href": "slides/basics-inp.html#auswahl-an-lernzielen",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Auswahl an Lernzielen",
-    "text": "Auswahl an Lernzielen\n\nFormulierung einer diagnostischen Fragestellung\nVerständnis der Gütekriterien für Erfassungsmethoden\nVerständnis der Stärken und Schwächen gängiger Testtheorien\nBestimmung von Itemkennwerten und Gütekriterien\nVerdichtung von Informationen zu einem diagnostischen Urteil"
-  },
-  {
-    "objectID": "slides/basics-inp.html#semesterübersicht",
-    "href": "slides/basics-inp.html#semesterübersicht",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Semesterübersicht",
-    "text": "Semesterübersicht\n\n\n\n\n\n\n\n\nNr.\nDatum\nThema\n\n\n\n\n1\nab 20.10.\nEinführung & Rechenkompetenzen\n\n\n2\nab 27.10.\nRechenkompetenzen\n\n\n3\nab 03.11.\nGütekriterien\n\n\n4\nab 10.11.\nSchritte der Testkonstruktion & Erstellung eines Testentwurfs\n\n\n\n\nLektürewoche\n\n\n5\nab 24.11.\nKlassische Testtheorie\n\n\n6\nab 01.12.\nDiagnostische Rechenkompetenzen I\n\n\n7\nab 08.12.\nItem-Response-Theorie\n\n\n8\nab 15.12.\nExploratorische Faktorenanalyse I\n\n\n\n\nWeihnachtsferien\n\n\n9\nab 05.01.\nExploratorische Faktorenanalyse II\n\n\n10\nab 12.01.\nItemanalyse I\n\n\n11\nab 19.01.\nItemanalyse II, Itemselektion und Testrevision\n\n\n12\nab 26.01.\nDiagnostische Rechenkompetenzen II\n\n\n13\nab 02.02.\nGütekriterien II"
-  },
-  {
-    "objectID": "slides/basics-inp.html#übungsmöglichkeiten-kommunikation",
-    "href": "slides/basics-inp.html#übungsmöglichkeiten-kommunikation",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Übungsmöglichkeiten & Kommunikation",
-    "text": "Übungsmöglichkeiten & Kommunikation\n\nSynchron: zu den offiziellen Gruppenzeiten\nAsynchron: z. B. in selbstorganisierten Lerngruppen"
-  },
-  {
-    "objectID": "slides/basics-inp.html#synchrone-übungsmöglichkeiten",
-    "href": "slides/basics-inp.html#synchrone-übungsmöglichkeiten",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Synchrone Übungsmöglichkeiten",
-    "text": "Synchrone Übungsmöglichkeiten\nDie Übung bietet die Möglichkeit\n\nFragen zu stellen\nAufgaben zu bearbeiten\nErgebnisse zu diskutieren"
-  },
-  {
-    "objectID": "slides/basics-inp.html#übungsaufgaben",
-    "href": "slides/basics-inp.html#übungsaufgaben",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Übungsaufgaben",
-    "text": "Übungsaufgaben\nEs gibt zahlreiche Übungsaufgaben\n\nNicht alle stehen im Fokus der Präsenzsitzungen\nErgebnisse zu allen Aufgaben stehen im Übungsheft (ohne Lösungswege)\nSelbststudium ist ein elementarer Bestandteil\nSelbstorganisierte Lerngruppen sind ein bewährtes Mittel"
-  },
-  {
-    "objectID": "slides/basics-inp.html#lernressourcen",
-    "href": "slides/basics-inp.html#lernressourcen",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Lernressourcen",
-    "text": "Lernressourcen\n\nVorlesungsfolien und -inhalte\nÜbungsinhalte und -aufgaben auf der Homepage\nWeiterführende Literatur (z. B. Moosbrugger & Kelava, 2020)\nGoogle & Künstliche Intelligenz als Hilfsmittel, nicht als Ersatz!\n\nMaßgeblich sind die Inhalte der Vorlesung, danach die der Übung. Die weiterführende Literatur erhalten Sie in der RPTU-Bibliothek."
-  },
-  {
-    "objectID": "slides/basics-inp.html#übungen",
-    "href": "slides/basics-inp.html#übungen",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Übungen",
-    "text": "Übungen\nÜbungen zu diesem Thema: Übungsheft, Kapitel 1 & 2"
-  },
-  {
-    "objectID": "slides/basics-inp.html#literatur",
-    "href": "slides/basics-inp.html#literatur",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "objectID": "workbook/diagnostic-i-ex.html#literatur",
+    "href": "workbook/diagnostic-i-ex.html#literatur",
+    "title": "6 Diagnostische Rechenkompetenzen I",
     "section": "Literatur",
     "text": "Literatur\n\n\nMoosbrugger, H., & Kelava, A. (Hrsg.). (2020). Testtheorie und Fragebogenkonstruktion (3. Aufl.). Springer Berlin Heidelberg. https://doi.org/10.1007/978-3-662-61532-4"
   },
   {
-    "objectID": "workbook/construction-ex.html",
-    "href": "workbook/construction-ex.html",
-    "title": "4 Schritte der Testkonstruktion",
+    "objectID": "workbook/extras.html",
+    "href": "workbook/extras.html",
+    "title": "14 Zusatzmaterial",
     "section": "",
-    "text": "In diesem Kapitel werden Sie anhand verschiedener Beispiele üben, welche Vorüberlegungen getroffen werden müssen, um ein Konstrukt mit einem Testverfahren zu erfassen. Insbesondere lernen Sie das Konstrukt Arbeitsengagement sowie ein Testverfahren zur Erfassung dieses Konstrukts kennen. In weiteren Aufgaben wird thematisiert, welche Antwortformate für welche Itemtypen geeignet sind und welche Vor- und Nachteile die verschiedenen Antwortformate haben.\n\nAufgabe 1 (Vorüberlegungen zur Abiturprüfung) Das Kultusministerium steht alljährlich vor der Aufgabe, neue und rechtssichere Abiturprüfungen im Fach Mathematik zu entwickeln. Welche Vorüberlegungen zur Konstruktdefinition müssen bei der Konzeption einer solchen Abschlussprüfung berücksichtigt werden? Gehen Sie dabei explizit auf die folgenden Aspekte ein:\n\nArt des gemessenen Merkmals\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nKontinuierlich (quantitativ), mehrdimensional, Trait\n\n\n\n\nTestart\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nLeistungstest\n\n\n\n\nZielgruppe\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nAbiturient:innen\n\n\n\n\nTestlänge\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nEine Länge, die in der Bearbeitungszeit (z. B. 240 min) gut zu bewältigen ist\n\n\n\n\nTestadministration\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nPaper-Pencil, Gruppentestung\n\n\n\n\nNützlichkeit (praktische Relevanz)\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nGegeben: Jedes Jahr wird eine neue Abiturprüfung benötigt, um die Mathematikleistung der Abiturient:innen korrekt einzuschätzen.\n\n\n\n\n\nAufgabe 2 (Methoden zur Eingrenzung des Konstrukts) Ein Forschungsteam plant einen Fragebogen zur Erfassung belastender Kindheitserfahrungen. Da es in der Fachliteratur keine einheitliche Definition dieses Konstrukts gibt, muss es zunächst eingegrenzt und operationalisiert werden. Welcher Ansatz zur Konstrukteingrenzung wird in den folgenden Beispielen jeweils beschrieben?\n\nDas Forschungsteam fasst die gängigen Ansätze, Modelle und Definitionen aus Fachzeitschriften und Lehrbüchern zusammen und entwickelt darauf aufbauend eine neue, integrierte Definition.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nLiteraturrecherche (Top-down)\n\n\n\n\nDie Forschenden führen standardisierte Interviews mit 38 Patient:innen einer klinischen Traumastation durch, um deren konkrete, subjektive Belastungserfahrungen in der Kindheit zu erfassen.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nStandardisiertes Befragungsinstrument, hier ein standardisiertes Interview (Bottom-up)\n\n\n\n\nSie befragen niedergelassene Kinderärzt:innen sowie Kinder- und Jugendlichenpsychotherapeut:innen, welche Kernmerkmale nach ihrer beruflichen Erfahrung eine belastende Kindheitserfahrung ausmachen.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nBefragung von Expert:innen (Top-down)\n\n\n\n\n\nAufgabe 3 (Konstrukt Arbeitsengagement) Bevor ein psychologisches Testverfahren entwickelt werden kann, muss die wichtigste Frage überhaupt beantwortet werden: Was genau soll eigentlich gemessen werden? Am Anfang steht immer die präzise Definition des sogenannten Konstrukts. Im Folgenden wird beispielhaft das Konstrukt Arbeitsengagement betrachtet. Eine mögliche Definition liefern Schaufeli et al. (2002) in ihrem Artikel:\n\n„Hence, engagement is defined as a positive, fulfilling, work-related state of mind that is characterized by vigor, dedication, and absorption. Rather than a momentary and specific state, engagement refers to a more persistent and pervasive affective-cognitive state that is not focused on any particular object, event, individual, or behavior. Vigor is characterized by high levels of energy and mental resilience while working, the willingness to invest effort in one’s work, and persistence even in the face of difficulties. Dedication is characterized by a sense of significance, enthusiasm, inspiration, pride, and challenge. Instead of involvement we prefer to use the term dedication. Although, involvement – like dedication (see above) – is usually defined in terms of psychological identification with one’s work or one’s job (Kanungo, 1982; Lawler and Hall, 1970), whereby the latter goes one step beyond, both quantitatively as well as qualitatively. In a qualitative [sic] sense, dedication refers to a particularly strong involvement that goes one step further than the usual level of identification. In a qualitative sense, dedication has a wider scope by not only referring to a particular cognitive or belief state but including the affective dimension as well. The final dimension of engagement, absorption, is characterized by being fully concentrated and deeply engrossed in one’s work, whereby time passes quickly and one has difficulties with detaching oneself from work. Being fully absorbed in one’s work comes close to what has been called ‚flow‘, a state of optimal experience that is characterized by focused attention, clear mind, mind and body unison, effortless concentration, complete control, loss of self-consciousness, distortion of time, and intrinsic enjoyment (Csikszentmihalyi, 1990). However, typically, flow is a more complex concept that includes many aspects and refers to rather particular, short-term ‚peak‘ experiences instead of a more pervasive and persistent state of mind, as is the case with engagement.“ (S. 74–75)\n\n\nGanz allgemein: Was ist ein Konstrukt?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nEin theoretisches, nicht direkt beobachtbares Konzept, das erst über beobachtbare Verhaltensweisen (Indikatoren) zugänglich wird.\n\n\n\nBestimmen Sie anhand der Definition die Art des Merkmals.\n\nKontinuierlich oder kategorial?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nKontinuierlich\n\n\n\n\nEindimensional oder mehrdimensional?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nMehrdimensional mit drei Dimensionen: Vigor (Energie und mentale Widerstandsfähigkeit), Dedication (Bedeutsamkeit, Begeisterung, Inspiration, Stolz und Herausforderung) und Absorption (Vertiefung in die Arbeit)\n\n\n\n\nStabile Eigenschaft (Trait) oder Zustand (State)?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nTrait: ein überdauernder Zustand, nicht ein einzelner Moment (ursprünglich mit „im Allgemeinen“-Instruktion). Eine State-Erfassung ist möglich, wenn die Fragestellung auf konkrete Zeiträume oder Situationen zielt.\n\n\n\n\n\nAufgabe 4 (Trait- und State-Instruktion für Arbeitsengagement) Arbeitsengagement lässt sich sowohl als stabiles Personenmerkmal (Trait) als auch als schwankender Zustand (State) konzipieren. Wie könnte eine Instruktion lauten, wenn mit den folgenden Items ein Trait erfasst werden soll, und wie, wenn ein State erfasst werden soll?\n\nIch bin begeistert von meiner Arbeit.\nIch fühle mich glücklich, wenn ich viel arbeite.\nBei der Arbeit strotze ich vor Energie.\nBei meiner Arbeit fühle ich mich stark und lebhaft.\nIch bin in meine Arbeit vertieft.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\nTrait: „In der folgenden Liste finden Sie Aussagen dazu, wie man die Arbeit erleben kann. Wählen Sie bitte die Antwort aus, die am besten auf Sie zutrifft.“ (1 = „nie“ bis 6 = „immer (jeden Tag)“)\nState: „Wie haben Sie heute Ihre Arbeit erlebt?“ (1 = „überhaupt nicht“ bis 5 = „sehr“); die Items stehen dann in der Vergangenheitsform („Ich war begeistert von meiner Arbeit.“).\n\n\n\n\n\n\nAufgabe 5 (UWES-3 zur Erfassung des Arbeitsengagements) Die Utrecht Work Engagement Scale (UWES) ist ein international verbreiteter Fragebogen zur Erfassung von Arbeitsengagement. Eine Kurzversion ist die UWES-3, die Schaufeli et al. (2019) in einer Validierungsstudie untersucht haben. Lesen Sie für die Beantwortung der Fragen die folgenden Auszüge aus ihrem Artikel:\n\nAbstract und Einführung (bis zum Satz „The aim of the current paper …“)\nAbschnitt Method, davon nur die Unterabschnitte\n\nSample and Procedure (nur die ersten zwei Sätze)\nMeasures (nur den Teil mit der Überschrift UWES-3)\n\nAbschnitt Discussion (nur bis zum Ende der Aufzählungen)\nAbschnitt Final Note\n\nBitte ziehen Sie daraus die fehlenden Informationen zu den „Vorüberlegungen“: Testart, Zielgruppe, Testlänge/Testzeit, Testadministration und Nützlichkeit.\n\nUm welche Testart handelt es sich bei der UWES-3?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nPsychometrischer Persönlichkeitstest/-fragebogen\n\n\n\n\nFür welche Zielgruppe wurde die UWES-3 konzipiert?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nBeschäftigte aus verschiedenen Berufskontexten; die Validierungsstudie nutzte Stichproben aus Finnland, Japan, den Niederlanden, Belgien (Flandern) und Spanien; die Ergebnisse sind nicht automatisch repräsentativ für alle Beschäftigten der jeweiligen Länder.\n\n\n\n\nWie viele Items enthält der Test und welche Dimension(en) wird/werden damit erfasst?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nInsgesamt 3 Items, je eines für Vigor, Dedication und Absorption\n\n\n\n\nWie ist die UWES-3 anzuwenden? Geben Sie bei jeder der beiden folgenden Aussagen an, ob sie zutrifft oder nicht.\n\nFür die UWES-3 wird in den zu lesenden Abschnitten nur die computerbasierte Anwendung empfohlen.\nIn den zu lesenden Abschnitten fehlt eine Empfehlung zur Einzel- oder Gruppentestung. Es ist aber davon auszugehen, dass die UWES-3 in beiden Formen angewendet werden kann.\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\nTrifft nicht zu.\nTrifft zu.\n\n\n\n\n\nWelche Argumente sprechen für die Nützlichkeit der UWES-3?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nHohe Ökonomie; Anwendung in großen Surveys und internationalen Studien möglich\n\n\n\n\n\nAufgabe 6 (Nomologisches Netzwerk des Arbeitsengagements) In der psychologischen Forschung reicht eine Definition nicht aus: Für eine hohe Konstruktvalidität muss ein Konstrukt auch präzise von anderen Konstrukten abgegrenzt werden. Nur so lässt sich prüfen, ob ein Test wirklich das misst, was er messen soll. Einen theoretischen Rahmen dafür bietet das nomologische Netzwerk (Cronbach & Meehl, 1955).\n\nErklären Sie in eigenen Worten, was ein nomologisches Netzwerk ist und warum es für den Nachweis der Konstruktvalidität eines Fragebogens wie der UWES-3 zur Erfassung des Arbeitsengagements unverzichtbar ist.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nEin theoretisch begründetes Muster erwarteter Beziehungen zwischen einem Konstrukt, verwandten Konstrukten, Einflussgrößen und Kriterien. Es liefert Validitätsevidenz, wenn das beobachtete Muster den Erwartungen entspricht: Es zeigt, wo sich Arbeitsengagement mit ähnlichen Konstrukten überschneidet und wo es sich von ihnen abgrenzt.\n\n\n\n\nLesen Sie nun die beiden Unterabschnitte Engagement and Employee Well-Being und Engagement and the Job Demands-Resources Model aus der Einführung des Artikels von Schaufeli et al. (2019). Geben Sie für jede der folgenden Variablen an, ob im Text ein Zusammenhang mit Arbeitsengagement angenommen wird. Falls ja: Ist er positiv oder negativ, und wie wird er theoretisch begründet?\n\nBurnout\nLangeweile (Job Boredom)\nArbeitszufriedenheit\nHinderliche Arbeitsanforderungen\nJob-Ressourcen\nPersönliche Ressourcen\nWorkaholism\nNarzissmus\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nBurnout und Langeweile sollten im Allgemeinen negativ mit Arbeitsengagement zusammenhängen. Workaholism ist theoretisch unterscheidbar; Richtung und Stärke können von der Operationalisierung abhängen. Arbeitszufriedenheit sollte positiv zusammenhängen, aber nicht identisch sein. Job- und persönliche Ressourcen werden gemäß JD-R-Modell eher positiv erwartet; hinderliche Arbeitsanforderungen eher negativ. Narzissmus wird im Text nicht erwähnt.\n\n\n\n\nAngenommen, Sie haben selbst einen Test zur Erfassung des Arbeitsengagements entwickelt und möchten ihn validieren. In Ihren Daten zeigt sich eine sehr hohe Korrelation (\\(r = 0.85\\)) zwischen Ihrem Test und einer bestehenden Skala für Arbeitszufriedenheit. Was sagt dieses Ergebnis über die Konstruktvalidität Ihres Messinstruments aus?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nHinweis auf eine mögliche Gefährdung der diskriminanten Validität: Die Abgrenzung von Arbeitszufriedenheit ist möglicherweise unzureichend. Die Korrelation allein beweist aber nicht, dass beide Konstrukte identisch sind; Definitionen, Iteminhalte, Messfehler und weitere Validitätsevidenz sind zu prüfen.\n\n\n\n\n\nAufgabe 7 (Fallbeispiel Prüfungsangst) Ein Forschungsteam entwickelt einen Fragebogen zur Erfassung von Prüfungsangst bei Schüler:innen kurz vor dem Mathematik-Abitur. Die Schule möchte sowohl besonders belastete Schüler:innen identifizieren als auch die durchschnittliche Prüfungsangst zwischen Klassen vergleichen. Der Fragebogen soll während einer Unterrichtsstunde eingesetzt werden.\n\nWelche Zielgruppe, Testart und Testadministration liegen nahe? Welche Informationen fehlen noch, bevor Sie die Testlänge festlegen?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\nZielgruppe: Schüler:innen der gymnasialen Oberstufe kurz vor dem Mathematik-Abitur\nTestart: psychometrischer Fragebogen zur Erfassung typischen Verhaltens (kein Leistungstest)\nAdministration: digitale oder papierbasierte Gruppentestung im Klassenverband\nFehlende Informationen: reine Bearbeitungszeit innerhalb der Unterrichtsstunde, geplante Struktur (eindimensional oder mit Subskalen), angestrebte Messgenauigkeit (Individualdiagnostik erfordert höhere Reliabilität und meist mehr Items als ein Klassenvergleich)\n\n\n\n\n\nSollte Prüfungsangst hier als Trait, als State oder je nach Fragestellung als beides operationalisiert werden?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\nState: für den Klassenvergleich und die akute Belastung direkt vor der Prüfung\nTrait: für die Identifikation besonders belasteter Schüler:innen, um zeitstabile Ängstlichkeit von der Tagesform zu trennen\nFazit: Kombination (zweigeteilter Test) oder Operationalisierung als situationsspezifischer Trait (generelle Angst bezogen auf das Setting „Mathe-Prüfung“) sinnvoll\n\n\n\n\n\nFormulieren Sie ein Item für eine State-Erfassung und eines für eine Trait-Erfassung.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\nState: „Wenn ich jetzt an das bevorstehende Mathematik-Abitur denke, schlägt mein Herz schneller.“\nTrait: „Vor Mathematikprüfungen bin ich meistens schon Tage vorher nervös.“\n\n\n\n\n\nWelche ethischen und praktischen Aspekte sind zu beachten, wenn die Ergebnisse zur Identifikation besonders belasteter Schüler:innen verwendet werden?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\nEthisch: Vertraulichkeit und Datenschutz, keine Stigmatisierung; Screening nur, wenn konkrete Hilfsangebote (z. B. Schulpsychologie) bereitstehen; informierte Einwilligung der Schüler:innen bzw. Erziehungsberechtigten\nPraktisch: Fehlklassifikationen durch Messfehler oder Verfälschung, daher keine Entscheidung allein auf Basis des Tests; das Ausfüllen direkt vor der Prüfung kann die Angst verstärken (Reaktivität)\n\n\n\n\n\nEine neue Skala für Prüfungsangst korreliert sehr hoch mit einer etablierten Skala für allgemeine Ängstlichkeit. Was bedeutet das für die Konstruktvalidität?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nDie diskriminante Validität ist gefährdet: Die Skala misst möglicherweise keine spezifische Prüfungsangst, sondern allgemeine Ängstlichkeit (Konstruktredundanz).\n\n\n\n\n\nAufgabe 8 (Antwortformate) Ordnen Sie jeder Situation eines der folgenden Formate zu:\n\nErgänzungsaufgabe\nKurzaufsatzaufgabe\nZuordnungsaufgabe\nUmordnungsaufgabe\nDichotome Auswahlaufgabe\nAuswahlaufgabe\nAnalogskala\nRatingskala\nAtypisches Antwortformat\n\n\nEine Person ergänzt einen fehlenden Fachbegriff.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nErgänzungsaufgabe\n\n\n\n\nEine Person verfasst einen kurzen freien Text zu einer Fragestellung.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nKurzaufsatzaufgabe\n\n\n\n\nBegriffe werden passenden Definitionen zugeordnet.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nZuordnungsaufgabe\n\n\n\n\nBegriffe werden nach einer Regel sortiert.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nUmordnungsaufgabe\n\n\n\n\nEine Person beantwortet eine Ja/Nein-Frage zu einer Einstellung.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nDichotome Auswahlaufgabe\n\n\n\n\nEine Person wählt in einem Wissenstest eine Antwort aus mehreren Alternativen.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nAuswahlaufgabe\n\n\n\n\nEine Person markiert ihre aktuelle Zufriedenheit auf einer visuellen Linie.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nAnalogskala\n\n\n\n\nEine Person gibt auf einer Skala mit graduell abgestuften Antwortkategorien an, wie sehr sie einer Aussage zustimmt.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nRatingskala\n\n\n\n\nEine Person bearbeitet eine Aufgabe in einem Konzentrationstest mit besonderer Aufgabenstruktur.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nAtypisches Antwortformat\n\n\n\n\n\nAufgabe 9 (Vor- und Nachteile der Aufgabenformate)  \n\nFür welche Aufgabenformate benötigt man ein Kodierschema?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nErgänzungsaufgaben, Kurzaufsatzaufgaben\n\n\n\n\nSortieren Sie die Aufgabentypen nach der Wahrscheinlichkeit, mit der man die richtige Lösung erraten bzw. zufällig angeben kann: dichotome Aufgabe, Kurzaufsatzaufgabe, Zuordnungsaufgabe, Ergänzungsaufgabe.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nVon der geringsten zur höchsten Ratewahrscheinlichkeit: Kurzaufsatzaufgabe, Ergänzungsaufgabe, Zuordnungsaufgabe, dichotome Aufgabe\n\n\n\n\nWelches Antwortformat eignet sich besonders gut, um Kreativität zu erfassen?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nKurzaufsatzaufgaben\n\n\n\n\n\nAufgabe 10 (Antwortalternativen bei Auswahl- und Zuordnungsaufgaben)  \n\nWorauf muss bei der Generierung von Antwortalternativen für Auswahlaufgaben in Leistungstests besonders geachtet werden, worauf in Persönlichkeitstests?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\nAllgemein: Anzahl der Antwortkategorien\nLeistungstests: mehrere disjunkte Antwortkategorien, Qualität der Distraktoren, Anzahl der richtigen Antworten (meist nur eine)\nPersönlichkeitstests: disjunkte Antwortkategorien, Exhaustivität\n\n\n\n\n\nWie lässt sich bei Zuordnungsaufgaben die Ratewahrscheinlichkeit senken?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nViele Antwortalternativen; attraktive Distraktoren\n\n\n\n\n\nAufgabe 11 (Unglücklich gewählte Antwortformate) Warum sind die Antwortformate der folgenden Items unglücklich gewählt?\n\nIch reise gerne allein.\n\nNiemals\nSelten\nKaum\nImmer\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nDie Abstufungen sind sehr unterschiedlich; „selten“ und „kaum“ sind schwer zu unterscheiden.\n\n\n\n\nWas war die wichtigste Bezugsperson in Ihrer Kindheit?\n\nMeine Mutter\nMein Vater\nMein Bruder\nMeine Schwester\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nNicht exhaustiv: Andere Personen können nicht angegeben werden.\n\n\n\n\nWie lautet die Hauptstadt von Nicaragua?\n\nManagua\nTegucigalpa\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nDichotomes Antwortformat mit einer Ratewahrscheinlichkeit von 50 %\n\n\n\n\nBitte geben Sie Ihren derzeitigen Beziehungsstand an.\n\nSingle\nIn einer Beziehung\nGeschieden\nVerheiratet\nVerwitwet\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nNicht disjunkt: Man kann z. B. geschieden oder verwitwet und trotzdem in einer Beziehung sein.\n\n\n\n\nWie ist Ihre Stimmung in diesem Augenblick?\nsehr schlecht |————————————×————————————————————————| sehr gut\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nDie Differenziertheit der Messung entspricht in der Regel nicht der Differenziertheit des Urteils.\n\n\n\n\nWie sehr stimmen Sie dieser Aussage zu: „Atomkraft sollte abgeschafft werden.“\n\nStimme gar nicht zu\nStimme eher nicht zu\nTeils/teils\nStimme eher zu\nStimme völlig zu\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nDie Mittelkategorie kann aus anderen Gründen als einer mittleren Ausprägung gewählt werden (fehlende Motivation, Verständnisprobleme, Antwortverweigerung). Eine zusätzliche Kategorie „keine Angabe“ vermeidet Reaktanz.\n\n\n\n\nWie oft machen Sie Sport?\n\n0 – nie\n1 – sehr selten\n2 – selten\n3 – ab und zu\n4 – oft\n5 – sehr oft\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nDie Zahlen suggerieren Intervallskalenniveau, obwohl die Abstände zwischen den sehr unterschiedlichen Abstufungen nicht gleich groß sein müssen. Die vielen Stufen können die Befragten überfordern; durchschnittliche Zeitangaben pro Woche wären eventuell sinnvoller.\n\n\n\n\nWie oft trinken Sie Alkohol?\n\nNie\nManchmal\nImmer\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nZu wenige Stufen: Die meisten Befragten würden „manchmal“ wählen, das Item differenziert kaum zwischen Personen. Besser wären zusätzlich „selten“ und „oft“ oder durchschnittliche Mengenangaben pro Woche.\n\n\n\n\n\n\n\n\nLiteratur\n\nCronbach, L. J., & Meehl, P. E. (1955). Construct validity in psychological tests. Psychological Bulletin, 52(4), 281–302. https://doi.org/10.1037/h0040957\n\n\nSchaufeli, W. B., Salanova, M., González-Romá, V., & Bakker, A. B. (2002). The measurement of engagement and burnout: A two sample confirmatory factor analytic approach. Journal of Happiness Studies, 3(1), 71–92. https://doi.org/10.1023/A:1015630930326\n\n\nSchaufeli, W. B., Shimazu, A., Hakanen, J., Salanova, M., & De Witte, H. (2019). An ultra-short measure for work engagement: The UWES-3 validation across five countries. European Journal of Psychological Assessment, 35(4), 577–591. https://doi.org/10.1027/1015-5759/a000430"
+    "text": "WichtigWork in Progress\n\n\n\nDieses Kapitel wird derzeit intern überarbeitet. Aufgaben, Daten und Lösungen können sich noch ändern. Bitte bearbeiten Sie die Aufgaben erst, wenn die Überarbeitung abgeschlossen ist und dieser Hinweis entfernt wurde.\nDieses Kapitel enthält keine Aufgaben. Es zeigt die fünf Messmodelle der Klassischen Testtheorie, die Sie in Kapitel 13 an Mittelwerten und Kovarianzmatrizen erkannt haben, als Bilder: jedes Modell als Pfaddiagramm mit seinen Parametern und als Liniendiagramm mit simulierten Personen. Alle Grafiken stammen aus dem R-Paket irtea. Wie Sie es installieren, steht auf der Seite R-Paket; danach laden Sie es mit:\nlibrary(irtea)"
+  },
+  {
+    "objectID": "workbook/extras.html#von-der-vorlesung-zu-den-bildern",
+    "href": "workbook/extras.html#von-der-vorlesung-zu-den-bildern",
+    "title": "14 Zusatzmaterial",
+    "section": "Von der Vorlesung zu den Bildern",
+    "text": "Von der Vorlesung zu den Bildern\nDie Vorlesung bezeichnet die Person mit \\(i\\) und den Test oder das Item mit \\(j\\). Mit diesen Buchstaben lautet die Messmodellgleichung aus den Folien der Übung:\n\\[\nx_{ij} = \\alpha_j + \\lambda_j \\cdot \\eta_i + \\varepsilon_{ij}\n\\]\nDabei ist \\(\\alpha_j\\) der Achsenabschnitt (Interzept) des Items, \\(\\lambda_j\\) seine Ladung, \\(\\eta_i\\) der Wert der Person auf der latenten Variable und \\(\\varepsilon_{ij}\\) der Messfehler; die Fehler eines Items haben die Fehlervarianz \\(Var(\\varepsilon_j)\\). Die Grafiken und die Folien der Übung lassen den Personenindex weg und nummerieren die Items mit \\(x_1, x_2, \\dots\\); im Lollipop-Plot ist jeder Punkt eine Person."
+  },
+  {
+    "objectID": "workbook/extras.html#die-fünf-modelle",
+    "href": "workbook/extras.html#die-fünf-modelle",
+    "title": "14 Zusatzmaterial",
+    "section": "Die fünf Modelle",
+    "text": "Die fünf Modelle\nZu jedem Modell erzeugt der Code ein Objekt x und zeigt es auf vier Arten: x gibt Mittelwerte und Kovarianzmatrix aus wie in Kapitel 13, summary(x) die Parameter der Items; darauf folgen das Pfaddiagramm und das Liniendiagramm. Das Pfaddiagramm zeigt die Parameter: Parameter, die bei allen Items gleich sind, stehen ohne Index. Das Liniendiagramm zeigt links für jedes Item die Gerade \\(\\alpha_j + \\lambda_j \\cdot \\eta\\) mit den Antworten von 200 simulierten Personen, rechts deren Fehler. Mit idealized = TRUE sind die Parameter fest gewählt, sodass sich das Muster leicht erkennen lässt. Die Personen werden zufällig gezogen; wenn Sie den Code selbst ausführen, liegen die Punkte daher etwas anders.\nDie Tabelle, die x ausgibt, folgt aus den Parametern, die summary(x) zeigt. Die latente Variable \\(\\eta\\) hat den Mittelwert 0 und die Varianz 1, die Fehler haben den Mittelwert 0 und hängen weder mit \\(\\eta\\) noch untereinander zusammen. Daraus folgt:\n\nDer Mittelwert eines Items ist sein Achsenabschnitt \\(\\alpha_j\\).\nDie Varianz eines Items ist \\(Var(x_j) = \\lambda_j^2 + Var(\\varepsilon_j)\\).\nDie Kovarianz zweier Items \\(j\\) und \\(k\\) ist \\(Cov(x_j, x_k) = \\lambda_j \\cdot \\lambda_k\\).\n\nEin Beispiel mit den Werten des essenziell tau-äquivalenten Modells unten: Alle Ladungen sind 0.7, also sind alle Kovarianzen \\(0.7 \\cdot 0.7 = 0.49\\). Mit den Fehlervarianzen 0.1, 0.3 und 0.6 sind die Varianzen \\(0.49 + 0.1 = 0.59\\), \\(0.49 + 0.3 = 0.79\\) und \\(0.49 + 0.6 = 1.09\\).\nSo hängt die Tabelle mit Kapitel 13 zusammen: Gleiche Kovarianzen dort entsprechen gleichen Ladungen hier. Sind die Ladungen gleich und die Varianzen trotzdem verschieden, liegt das an den Fehlervarianzen.\n\nParallel\n\nx &lt;- simulate_model(\"parallel\", idealized = TRUE)\nx\n\n             x1   x2   x3\nMittelwert 3.00 3.00 3.00\nx1         0.79          \nx2         0.49 0.79     \nx3         0.49 0.49 0.79\n\nsummary(x)\n\nModell: parallel\n\n   Achsenabschnitt Ladung Fehlervarianz\nx1            3.00   0.70          0.30\nx2            3.00   0.70          0.30\nx3            3.00   0.70          0.30\n\n\n\nx |&gt; plot(type = \"path\")\n\n\n\n\n\n\n\n\n\nx |&gt; plot()\n\n\n\n\n\n\n\n\nAlle drei Items haben dieselbe Ladung, denselben Achsenabschnitt und dieselbe Fehlervarianz. In der Tabelle sind deshalb Mittelwerte, Varianzen und Kovarianzen jeweils gleich. Im Liniendiagramm liegen die Geraden aufeinander, und die Fehler streuen bei allen Items gleich stark.\n\n\nEssenziell parallel\n\nx &lt;- simulate_model(\"essentially_parallel\", idealized = TRUE)\nx\n\n             x1   x2   x3\nMittelwert 4.20 3.00 1.80\nx1         0.79          \nx2         0.49 0.79     \nx3         0.49 0.49 0.79\n\nsummary(x)\n\nModell: essenziell parallel\n\n   Achsenabschnitt Ladung Fehlervarianz\nx1            4.20   0.70          0.30\nx2            3.00   0.70          0.30\nx3            1.80   0.70          0.30\n\n\n\nx |&gt; plot(type = \"path\")\n\n\n\n\n\n\n\n\n\nx |&gt; plot()\n\n\n\n\n\n\n\n\nDie Achsenabschnitte unterscheiden sich, Ladungen und Fehlervarianzen sind gleich. In der Tabelle unterscheiden sich daher nur die Mittelwerte. Die Geraden sind parallel gegeneinander verschoben, und die Fehler streuen gleich stark.\n\n\nTau-äquivalent\n\nx &lt;- simulate_model(\"tau_equivalent\", idealized = TRUE)\nx\n\n             x1   x2   x3\nMittelwert 3.00 3.00 3.00\nx1         0.59          \nx2         0.49 0.79     \nx3         0.49 0.49 1.09\n\nsummary(x)\n\nModell: tau-äquivalent\n\n   Achsenabschnitt Ladung Fehlervarianz\nx1            3.00   0.70          0.10\nx2            3.00   0.70          0.30\nx3            3.00   0.70          0.60\n\n\n\nx |&gt; plot(type = \"path\")\n\n\n\n\n\n\n\n\n\nx |&gt; plot()\n\n\n\n\n\n\n\n\nLadungen und Achsenabschnitte sind gleich, die Fehlervarianzen unterscheiden sich. In der Tabelle sind daher Mittelwerte und Kovarianzen gleich, die Varianzen nicht. Die Geraden liegen aufeinander, aber die Fehler streuen unterschiedlich stark: bei \\(x_1\\) am wenigsten, bei \\(x_3\\) am meisten.\n\n\nEssenziell tau-äquivalent\n\nx &lt;- simulate_model(\"essentially_tau_equivalent\", idealized = TRUE)\nx\n\n             x1   x2   x3\nMittelwert 4.20 3.00 1.80\nx1         0.59          \nx2         0.49 0.79     \nx3         0.49 0.49 1.09\n\nsummary(x)\n\nModell: essenziell tau-äquivalent\n\n   Achsenabschnitt Ladung Fehlervarianz\nx1            4.20   0.70          0.10\nx2            3.00   0.70          0.30\nx3            1.80   0.70          0.60\n\n\n\nx |&gt; plot(type = \"path\")\n\n\n\n\n\n\n\n\n\nx |&gt; plot()\n\n\n\n\n\n\n\n\nNur die Ladungen sind gleich, deshalb sind in der Tabelle nur die Kovarianzen gleich. Die Geraden sind parallel verschoben, und die Fehler streuen unterschiedlich stark. Das Beispiel oben zu den Varianzen und Kovarianzen rechnet mit diesen Werten.\n\n\nTau-kongenerisch\n\nx &lt;- simulate_model(\"tau_congeneric\", idealized = TRUE)\nx\n\n             x1   x2   x3\nMittelwert 3.60 3.00 2.40\nx1         0.26          \nx2         0.28 0.79     \nx3         0.40 0.70 1.60\n\nsummary(x)\n\nModell: tau-kongenerisch\n\n   Achsenabschnitt Ladung Fehlervarianz\nx1            3.60   0.40          0.10\nx2            3.00   0.70          0.30\nx3            2.40   1.00          0.60\n\n\n\nx |&gt; plot(type = \"path\")\n\n\n\n\n\n\n\n\n\nx |&gt; plot()\n\n\n\n\n\n\n\n\nLadungen, Achsenabschnitte und Fehlervarianzen unterscheiden sich. In der Tabelle unterscheiden sich daher auch die Kovarianzen, etwa \\(0.4 \\cdot 0.7 = 0.28\\) für \\(x_1\\) und \\(x_2\\). Die Geraden sind verschieden steil und schneiden sich, hier bei \\(\\eta = 2\\)."
+  },
+  {
+    "objectID": "workbook/extras.html#ent-r-tainment",
+    "href": "workbook/extras.html#ent-r-tainment",
+    "title": "14 Zusatzmaterial",
+    "section": "Ent-R-tainment",
+    "text": "Ent-R-tainment\nOhne idealized = TRUE zieht simulate_model() die Parameter zufällig, wie im Quiz. Mit set.seed() erhalten Sie bei jedem Aufruf dieselben Werte, mit n_items wählen Sie 3 bis 6 Items. x zeigt Mittelwerte und Kovarianzmatrix wie in Kapitel 13, summary(x) die gezogenen Parameter. summary() rundet auf zwei Dezimalstellen. Die Ladungen in diesem Beispiel haben mehr Stellen, daher ergeben die Formeln oben mit den gerundeten Werten die Tabelle nur ungefähr.\n\nset.seed(2026)\nx &lt;- simulate_model(\"essentially_tau_equivalent\", n_items = 4)\nx\n\n             x1   x2   x3   x4\nMittelwert 4.30 3.90 1.50 2.00\nx1         0.55               \nx2         0.40 0.70          \nx3         0.40 0.40 0.85     \nx4         0.40 0.40 0.40 0.95\n\nsummary(x)\n\nModell: essenziell tau-äquivalent\n\n   Achsenabschnitt Ladung Fehlervarianz\nx1            4.30   0.63          0.15\nx2            3.90   0.63          0.30\nx3            1.50   0.63          0.45\nx4            2.00   0.63          0.55\n\nx |&gt; plot(type = \"path\")\n\n\n\n\n\n\n\n\nEin zweites Beispiel zieht die Parameter eines tau-kongenerischen Modells mit vier Items:\n\nset.seed(30)\nx &lt;- simulate_model(\"tau_congeneric\", n_items = 4)\nx\n\n             x1   x2   x3   x4\nMittelwert 2.40 4.30 3.20 2.80\nx1         0.26               \nx2         0.40 1.20          \nx3         0.28 0.70 1.09     \nx4         0.32 0.80 0.56 0.99\n\nsummary(x)\n\nModell: tau-kongenerisch\n\n   Achsenabschnitt Ladung Fehlervarianz\nx1            2.40   0.40          0.10\nx2            4.30   1.00          0.20\nx3            3.20   0.70          0.60\nx4            2.80   0.80          0.35\n\n\n\nx |&gt; plot(type = \"path\")\n\n\n\n\n\n\n\n\n\nx |&gt; plot()\n\n\n\n\n\n\n\n\nDie Ladungen unterscheiden sich, deshalb sind die Geraden verschieden steil, am steilsten bei \\(x_2\\) mit \\(\\lambda_2 = 1.0\\), am flachsten bei \\(x_1\\) mit \\(\\lambda_1 = 0.4\\). In der Tabelle sind daher alle sechs Kovarianzen verschieden, etwa \\(0.7 \\cdot 0.8 = 0.56\\) für \\(x_3\\) und \\(x_4\\).\nMit n simuliert simulate_model() eine Stichprobe dieser Größe. Die Punkte im Liniendiagramm sind dann die Personen der Stichprobe, und die Muster des Modells gelten nur noch ungefähr.\n\nset.seed(2026)\nsimulate_model(\"essentially_tau_equivalent\", n_items = 4, n = 300) |&gt; plot()"
+  },
+  {
+    "objectID": "workbook/extras.html#zum-üben",
+    "href": "workbook/extras.html#zum-üben",
+    "title": "14 Zusatzmaterial",
+    "section": "Zum Üben",
+    "text": "Zum Üben\nDas Quiz zeigt Mittelwerte und Kovarianzmatrix eines zufällig gezogenen Messmodells, und Sie bestimmen, welches Modell es ist. Sie starten es in R mit:\nirtea::play_roulette()\nBis zu Ihrer Antwort sieht eine Runde etwa so aus:\n\n\n             x1   x2   x3   x4   x5\nMittelwert 2.00 4.50 2.20 3.10 4.20\nx1         0.50                    \nx2         0.45 1.41               \nx3         0.30 0.54 0.86          \nx4         0.40 0.72 0.48 0.79     \nx5         0.20 0.36 0.24 0.32 0.56\n\nUm welches Messmodell handelt es sich?\n(a) parallel\n(b) essenziell parallel\n(c) tau-äquivalent\n(d) essenziell tau-äquivalent\n(e) tau-kongenerisch\nIhre Antwort (a bis e, q beendet): \n\n\nSie tippen den Buchstaben des Modells ein und drücken die Eingabetaste; das Quiz sagt Ihnen dann, ob Ihre Antwort richtig war, und begründet es. Voreingestellt ist eine Runde; mit irtea::play_roulette(rounds = 5) spielen Sie fünf Runden hintereinander. Weitere Optionen finden Sie auf der Seite R-Paket."
   },
   {
     "objectID": "workbook/irt-ex.html",
@@ -858,6 +893,6 @@
     "href": "workbook/guete-ii-ex.html",
     "title": "13 Gütekriterien II",
     "section": "",
-    "text": "WichtigWork in Progress\n\n\n\nDieses Kapitel wird derzeit intern überarbeitet. Aufgaben, Daten und Lösungen können sich noch ändern. Bitte bearbeiten Sie die Aufgaben erst, wenn die Überarbeitung abgeschlossen ist und dieser Hinweis entfernt wurde.\n\n\nIn diesem Kapitel berechnen und beurteilen Sie Kennwerte der drei Hauptgütekriterien: Objektivität (Cohens Kappa, Intraklassenkorrelation), Reliabilität (Testhalbierung, Testverlängerung, Cronbachs Alpha) und Validität (Konstruktvalidität). Die Formeln in den Hinweisen entsprechen der Formelsammlung zur Vorlesung. Alle Daten sind fiktiv.\n\nAufgabe 1 (Cohens Kappa) Die Polizei eines Bundeslandes wählt ihre Kommissaranwärter:innen in einem Assessment Center aus. In einem Rollenspiel muss jede Bewerber:in einen aufgebrachten Bürger beruhigen, dem gerade sein Fahrrad gestohlen wurde und der die Polizei für unfähig hält. Zwei Beobachter:innen, X und Y, verfolgen das Rollenspiel und entscheiden unabhängig voneinander, ob die Bewerber:in die Situation deeskaliert hat (bestanden) oder nicht (nicht bestanden). Tabelle 1 zeigt ihre Urteile für 25 Bewerber:innen.\n\n\n\nTabelle 1: Urteile von Beobachter:in X (Zeilen) und Beobachter:in Y (Spalten)\n\n\n\n\n\n\nbestanden (Y)\nnicht bestanden (Y)\n\n\n\n\nbestanden (X)\n11\n3\n\n\nnicht bestanden (X)\n2\n9\n\n\n\n\n\n\n\n\n\n\n\n\nHinweisHinweis\n\n\n\n\n\n\\[\n\\kappa = \\frac{p_0 - p_e}{1 - p_e}, \\qquad \\kappa_{max} = \\frac{p_{0,r} - p_e}{1 - p_e}\n\\]\n\\(p_{0,r}\\) ist die Summe der jeweils kleineren Randanteile. Beurteilung von Kappa nach der Vorlesung: bis 0.40 ungenügend, 0.41 bis 0.60 befriedigend, 0.61 bis 0.80 gut, über 0.80 sehr gut.\n\n\n\n\nWelche Art der Objektivität prüfen Sie mit Cohens Kappa (Cohen, 1960)?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nDie Auswertungsobjektivität (Interrater-Reliabilität) bei nominalskalierten Urteilen.\n\n\n\n\nBerechnen Sie Cohens Kappa und beurteilen Sie die Übereinstimmung der Beobachter:innen.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\\(p_0 = 0.80\\), \\(p_e \\approx 0.50\\), \\(\\kappa = 0.60\\): befriedigend.\n\n\n\n\nWie hoch könnte Kappa bei diesen Randverteilungen höchstens sein?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\\(p_{0,r} = 0.96\\), \\(\\kappa_{max} = 0.92\\)\n\n\n\n\n\nAufgabe 2 (Intraklassenkorrelation) Am zweiten Tag des Assessment Centers aus Aufgabe 1 bearbeiten sechs Bewerber:innen eine simulierte Einsatzlage: Ein Notruf meldet einen Verkehrsunfall mit Verletzten, und die Bewerber:in muss am Funk Kräfte anfordern, Prioritäten setzen und den Überblick behalten. Acht Beobachter:innen rotieren zwischen den Stationen; jede Bewerber:in wird deshalb von vier zufällig zugeteilten Beobachter:innen auf einer Skala von 1 (gar nicht) bis 10 (vollständig) danach bewertet, wie gut sie die Lage strukturiert. Ob sie weiterkommt, entscheidet der Mittelwert der vier Bewertungen.\n\n\n\nTabelle 2: Bewertungen der Beobachter:innen A bis H; leere Zellen: keine Bewertung\n\n\n\n\n\nBewerber:in\nA\nB\nC\nD\nE\nF\nG\nH\n\n\n\n\n1\n8\n6\n8\n7\n\n\n\n\n\n\n2\n\n\n4\n2\n\n\n7\n2\n\n\n3\n10\n\n\n4\n7\n\n7\n\n\n\n4\n\n7\n\n\n\n6\n4\n5\n\n\n5\n3\n1\n\n\n1\n3\n\n\n\n\n6\n\n\n\n\n4\n4\n4\n6\n\n\n\n\n\n\n\n\n\n\n\n\nHinweisHinweis\n\n\n\n\n\n\\[\nQS_{zw} = \\sum_{j=1}^{J} n_j \\cdot (\\bar{x}_j - \\bar{x})^2, \\qquad QS_{inn} = \\sum_{j=1}^{J} \\sum_{m=1}^{n_j} (x_{mj} - \\bar{x}_j)^2\n\\]\n\\[\n\\hat{\\sigma}^2_{zw} = \\frac{QS_{zw}}{J - 1}, \\qquad \\hat{\\sigma}^2_{inn} = \\frac{QS_{inn}}{n - J}, \\qquad n = n_j \\cdot J\n\\]\n\\[\nICC(1,1) = \\frac{\\hat{\\sigma}^2_{zw} - \\hat{\\sigma}^2_{inn}}{\\hat{\\sigma}^2_{zw} + (k - 1) \\cdot \\hat{\\sigma}^2_{inn}}, \\qquad ICC(1,k) = \\frac{\\hat{\\sigma}^2_{zw} - \\hat{\\sigma}^2_{inn}}{\\hat{\\sigma}^2_{zw}}\n\\]\nBeurteilung des ICC nach der Vorlesung: unter 0.50 ungenügend, 0.50 bis 0.75 befriedigend, 0.76 bis 0.90 gut, über 0.90 sehr gut.\n\n\n\n\nWelcher Fall nach Shrout & Fleiss (1979) liegt vor, und welchen ICC-Koeffizienten verwenden Sie? Begründen Sie Ihre Antwort.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nFall 1, weil jede Bewerber:in von einem anderen, zufällig zugeteilten Set von Beobachter:innen bewertet wird. ICC(1,k), weil über das Weiterkommen der Mittelwert der vier Bewertungen entscheidet.\n\n\n\n\nBerechnen Sie die Quadratsumme \\(QS_{inn}\\) für die erste Bewerber:in und bestimmen Sie \\(n\\).\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\\(QS_{inn} = 2.75\\) (Mittelwert 7.25), \\(n = 24\\)\n\n\n\n\nFür alle sechs Bewerber:innen gilt \\(QS_{inn} = 49.5\\) und \\(QS_{zw} = 80.5\\). Berechnen Sie den ICC aus Teil a und beurteilen Sie ihn.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\\(\\hat{\\sigma}^2_{zw} = 16.10\\), \\(\\hat{\\sigma}^2_{inn} = 2.75\\), \\(ICC(1,k) = 0.83\\): gut.\n\n\n\n\nWie reliabel ist das Urteil einer einzelnen Beobachter:in? Berechnen Sie ICC(1,1) und vergleichen Sie mit Teil c.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\\(ICC(1,1) = 0.55\\): befriedigend. Ein einzelnes Urteil ist deutlich weniger reliabel als der Mittelwert aus vier Urteilen.\n\n\n\n\n\nAufgabe 3 (Testhalbierung) Die Forscher:innen aus Kapitel 10 kürzen ihr Screening für Extraversion nach der Itemanalyse auf vier Items. In einer neuen Stichprobe teilen sie die Items in zwei Testhälften auf (Items 1 und 3, Items 2 und 4). Die Summenwerte der beiden Hälften korrelieren zu 0.81.\n\n\n\n\n\n\nHinweisHinweis\n\n\n\n\n\n\\[\nRel(x_{\\text{vollständig}}) = \\frac{2 \\cdot Corr(x_p, x_q)}{1 + Corr(x_p, x_q)} = \\frac{2 \\cdot Rel(x_{\\text{halb}})}{1 + Rel(x_{\\text{halb}})}\n\\]\n\n\n\n\nWarum reicht die Korrelation der beiden Testhälften nicht als Schätzung der Reliabilität des Screenings?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nSie schätzt die Reliabilität eines Tests mit nur halb so vielen Items. Weil die Reliabilität mit der Testlänge steigt, muss sie auf die volle Länge aufgewertet werden.\n\n\n\n\nSchätzen Sie die Reliabilität des vollständigen Screenings mit der Spearman-Brown-Formel.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\\(Rel(x_{\\text{vollständig}}) = 0.90\\)\n\n\n\n\n\nAufgabe 4 (Testverlängerung) Für Einzelfallentscheidungen möchten die Forscher:innen aus Aufgabe 3 eine Reliabilität von 0.95 erreichen. Gehen Sie von der Reliabilität 0.90 des Screenings mit vier Items aus.\n\n\n\n\n\n\nHinweisHinweis\n\n\n\n\n\n\\[\nRel^*_k = \\frac{k \\cdot Rel}{1 + (k - 1) \\cdot Rel}, \\qquad k = \\frac{Rel^* \\cdot (1 - Rel)}{Rel \\cdot (1 - Rel^*)}\n\\]\n\n\n\n\nUm welchen Faktor müssen die Forscher:innen das Screening verlängern?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\\(k = 2.11\\)\n\n\n\n\nWie viele Items braucht das Screening dann insgesamt, und wie viele kommen hinzu?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\\(4 \\cdot 2.11 = 8.44\\), aufgerundet 9 Items: 5 Items kommen hinzu. Mit 8 Items bliebe die Reliabilität knapp unter 0.95.\n\n\n\n\nWelche Annahme trifft die Spearman-Brown-Formel über die neuen Items?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nDie neuen Items sind zu den vorhandenen parallel, messen also dasselbe Merkmal gleich gut.\n\n\n\n\n\nAufgabe 5 (Cronbachs Alpha) In derselben Stichprobe wie in Aufgabe 3 haben die vier Items die Varianzen \\(Var(x_1) = 1.64\\), \\(Var(x_2) = 2.70\\), \\(Var(x_3) = 1.14\\) und \\(Var(x_4) = 1.07\\). Die Varianz des Summenwerts beträgt \\(Var(x) = 18.41\\).\n\n\n\n\n\n\nHinweisHinweis\n\n\n\n\n\n\\[\nRel(x) = \\alpha = \\frac{m}{m - 1} \\cdot \\left(1 - \\frac{\\sum_{j=1}^{m} Var(x_j)}{Var(x)}\\right)\n\\]\nFaustregeln nach der Vorlesung: Bei Leistungstests in der Einzelfalldiagnostik sollte die Reliabilität über 0.90 liegen, bei Persönlichkeitsfragebögen gelten Werte über 0.80 als gut, bei Screenings reichen oft schon Werte über 0.70.\n\n\n\n\nBerechnen Sie Cronbachs Alpha (Cronbach, 1951) für die vier Items.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\\(\\alpha = 0.86\\)\n\n\n\n\nBeurteilen Sie den Wert.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nGut: Für einen Persönlichkeitsfragebogen liegt der Wert über 0.80, für ein Screening deutlich über 0.70.\n\n\n\n\nUnter welchen Voraussetzungen schätzt Cronbachs Alpha die Reliabilität korrekt?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nDie Items müssen essenziell tau-äquivalent sein und dasselbe Merkmal messen (Eindimensionalität).\n\n\n\n\nWarum weicht Cronbachs Alpha von der Schätzung aus Aufgabe 3 ab?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nDie Testhalbierungsreliabilität hängt davon ab, wie die Items auf die beiden Hälften verteilt werden. Cronbachs Alpha behandelt dagegen jedes Item als eigenen Testteil.\n\n\n\n\n\nAufgabe 6 (Messmodelle) Ein Test mit drei Items liegt in fünf Versionen vor. Die Tabellen zeigen für jede Version die Mittelwerte der Items und darunter ihre Kovarianzmatrix: Varianzen auf der Diagonalen, Kovarianzen darunter. Jede Version entspricht genau einem der fünf Messmodelle aus der Vorlesung.\n\n\n\n\n\n\nHinweisHinweis\n\n\n\n\n\nPrüfen Sie für jede Version nacheinander: Sind die Kovarianzen gleich? Sind die Varianzen gleich? Sind die Mittelwerte gleich?\n\n\n\n\nWelches Messmodell liegt in Version A vor? Begründen Sie Ihre Antwort.\n\n\n\n\nVersion A\n\n\n\n\\(x_1\\)\n\\(x_2\\)\n\\(x_3\\)\n\n\n\n\nMittelwert\n4.30\n4.30\n4.30\n\n\n\\(x_1\\)\n0.95\n\n\n\n\n\\(x_2\\)\n0.45\n0.55\n\n\n\n\\(x_3\\)\n0.45\n0.45\n0.80\n\n\n\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nTau-äquivalent: gleiche Mittelwerte und Kovarianzen, unterschiedliche Varianzen.\n\n\n\n\nWelches Messmodell liegt in Version B vor? Begründen Sie Ihre Antwort.\n\n\n\n\nVersion B\n\n\n\n\\(x_1\\)\n\\(x_2\\)\n\\(x_3\\)\n\n\n\n\nMittelwert\n3.00\n1.90\n2.60\n\n\n\\(x_1\\)\n0.91\n\n\n\n\n\\(x_2\\)\n0.48\n0.79\n\n\n\n\\(x_3\\)\n0.24\n0.32\n0.61\n\n\n\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nTau-kongenerisch: unterschiedliche Kovarianzen.\n\n\n\n\nWelches Messmodell liegt in Version C vor? Begründen Sie Ihre Antwort.\n\n\n\n\nVersion C\n\n\n\n\\(x_1\\)\n\\(x_2\\)\n\\(x_3\\)\n\n\n\n\nMittelwert\n2.60\n2.60\n2.60\n\n\n\\(x_1\\)\n0.80\n\n\n\n\n\\(x_2\\)\n0.55\n0.80\n\n\n\n\\(x_3\\)\n0.55\n0.55\n0.80\n\n\n\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nParallel: gleiche Mittelwerte, Varianzen und Kovarianzen.\n\n\n\n\nWelches Messmodell liegt in Version D vor? Begründen Sie Ihre Antwort.\n\n\n\n\nVersion D\n\n\n\n\\(x_1\\)\n\\(x_2\\)\n\\(x_3\\)\n\n\n\n\nMittelwert\n3.20\n4.40\n1.60\n\n\n\\(x_1\\)\n0.70\n\n\n\n\n\\(x_2\\)\n0.40\n0.85\n\n\n\n\\(x_3\\)\n0.40\n0.40\n1.00\n\n\n\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nEssenziell tau-äquivalent: gleiche Kovarianzen, unterschiedliche Mittelwerte und Varianzen.\n\n\n\n\nWelches Messmodell liegt in Version E vor? Begründen Sie Ihre Antwort.\n\n\n\n\nVersion E\n\n\n\n\\(x_1\\)\n\\(x_2\\)\n\\(x_3\\)\n\n\n\n\nMittelwert\n2.60\n1.70\n4.40\n\n\n\\(x_1\\)\n0.70\n\n\n\n\n\\(x_2\\)\n0.45\n0.70\n\n\n\n\\(x_3\\)\n0.45\n0.45\n0.70\n\n\n\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nEssenziell parallel: gleiche Varianzen und Kovarianzen, unterschiedliche Mittelwerte.\n\n\n\n\nBerechnen Sie Cronbachs Alpha für die Version, in der das essenziell tau-äquivalente Messmodell gilt.\n\n\n\n\n\n\n\nHinweisHinweis\n\n\n\n\n\nDie Varianz des Summenwerts ist die Summe aller Einträge der vollständigen Kovarianzmatrix, also aller Varianzen und jeder Kovarianz zweimal:\n\\[\nVar(x) = \\sum_{j=1}^{m} Var(x_j) + 2 \\cdot \\sum_{j &lt; k} Cov(x_j, x_k)\n\\]\nDie Formel für Cronbachs Alpha steht im Hinweis zu Aufgabe 5.\n\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nVersion D: \\(Var(x) = 4.95\\), \\(\\alpha = 0.73\\)\n\n\n\n\nFür welche Versionen schätzt Cronbachs Alpha die Reliabilität korrekt? Was gilt für die übrigen?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nFür A, C, D und E, weil sie mindestens essenziell tau-äquivalent sind. In Version B (tau-kongenerisch) unterschätzt Cronbachs Alpha die Reliabilität; dort eignen sich andere Koeffizienten, z. B. McDonalds Omega.\n\n\n\n\n\n\n\n\n\n\nHinweisHinweis\n\n\n\nWenn Sie das Erkennen von Messmodellen weiter üben möchten, starten Sie in R das Quiz irtea::play_roulette(). Es zeigt in jeder Runde neue Mittelwerte und Kovarianzmatrizen und gibt Ihnen nach jeder Antwort eine Rückmeldung. Installation und weitere Optionen finden Sie auf der Seite R-Paket.\n\n\n\nAufgabe 7 (Konstruktvalidität) Forscher:innen der RPTU haben einen sprachfreien Intelligenztest entwickelt, den RPTU-IQ, und wollen ihn validieren. In einer Pilotstudie mit Studierenden in Landau erheben sie zusätzlich den Intelligenz-Struktur-Test 2000 R (I-S-T 2000 R, Liepmann et al., 2007), der auch sprachliche Aufgaben enthält, und den sprachfreien Hagen Matrices Test (HMT, Heydasch, 2014). Außerdem erfragen sie die Abiturnote, die Deutschnote im Abitur und ob eine Lese-Rechtschreib-Störung (LRS) diagnostiziert wurde (0 = nein, 1 = ja).\n\n\n\n\n\n\nHinweisHinweis\n\n\n\n\n\nBei Schulnoten stehen kleine Zahlen für gute Leistungen.\n\n\n\n\nMit welchen Variablen erwarten Sie einen positiven, mit welchen einen negativen und mit welchen keinen Zusammenhang mit dem RPTU-IQ? Begründen Sie Ihre Antwort.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\nPositiv: I-S-T 2000 R und HMT, weil beide Intelligenz messen.\nNegativ: Abiturnote, weil Intelligenz mit guten, also kleinen Noten einhergeht.\nKein Zusammenhang: LRS, weil sie eine umschriebene Störung ist, die nicht durch geringe Intelligenz erklärt wird.\nDeutschnote: höchstens ein schwach negativer Zusammenhang, weil ein sprachfreier Test sprachliche Fähigkeiten kaum erfassen sollte.\n\n\n\n\n\nWelche Variablen prüfen die konvergente, welche die diskriminante Validität? Welche Variable ist ein Kriterium?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nKonvergent: I-S-T 2000 R und HMT. Diskriminant: LRS und Deutschnote. Kriterium: Abiturnote; weil das Abitur vor dem Test lag, geht es um retrospektive Validität.\n\n\n\n\nTabelle 3 zeigt die Korrelationen in der Pilotstudie. Entsprechen sie Ihren Erwartungen? Wie interpretieren Sie Abweichungen?\n\n\n\n\nTabelle 3: Korrelationen in der Pilotstudie\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRPTU-IQ\nI-S-T 2000 R\nAbiturnote\nHMT\nLRS\nDeutschnote\n\n\n\n\nRPTU-IQ\n1\n\n\n\n\n\n\n\nI-S-T 2000 R\n0.67\n1\n\n\n\n\n\n\nAbiturnote\n−0.45\n−0.56\n1\n\n\n\n\n\nHMT\n0.74\n0.71\n−0.68\n1\n\n\n\n\nLRS\n−0.09\n−0.12\n0.14\n0.05\n1\n\n\n\nDeutschnote\n−0.41\n−0.44\n0.43\n−0.18\n0.31\n1\n\n\n\n\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nWeitgehend: HMT (0.74) und I-S-T 2000 R (0.67) korrelieren hoch mit dem RPTU-IQ, die Abiturnote negativ (−0.45) und die LRS kaum (−0.09). Die Deutschnote weicht ab: Sie korreliert mit dem RPTU-IQ (−0.41) etwa so stark wie mit dem I-S-T 2000 R (−0.44), der sprachliche Aufgaben enthält, aber deutlich stärker als mit dem sprachfreien HMT (−0.18). Der RPTU-IQ ist womöglich weniger sprachfrei als beabsichtigt, etwa durch schriftliche Instruktionen; das schwächt seine diskriminante Validität.\n\n\n\n\nDie Pilotstichprobe bestand aus Studierenden. Was bedeutet das für die Korrelationen?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nStudierende haben alle ein Abitur und streuen in der Intelligenz weniger als die Allgemeinbevölkerung. Die eingeschränkte Streuung schwächt die Korrelationen, und die Ergebnisse lassen sich nicht ohne Weiteres auf andere Gruppen übertragen.\n\n\n\n\n\n\n\n\nLiteratur\n\nCohen, J. (1960). A coefficient of agreement for nominal scales. Educational and Psychological Measurement, 20(1), 37–46. https://doi.org/10.1177/001316446002000104\n\n\nCronbach, L. J. (1951). Coefficient alpha and the internal structure of tests. Psychometrika, 16(3), 297–334. https://doi.org/10.1007/BF02310555\n\n\nHeydasch, T. (2014). The Hagen Matrices Test (HMT). FernUniversität in Hagen. https://doi.org/10.13140/RG.2.2.31433.75361\n\n\nLiepmann, D., Beauducel, A., Brocke, B., & Amthauer, R. (2007). Intelligenz-Struktur-Test 2000 R (I-S-T 2000 R) (2. Aufl.). Hogrefe.\n\n\nShrout, P. E., & Fleiss, J. L. (1979). Intraclass correlations: Uses in assessing rater reliability. Psychological Bulletin, 86(2), 420–428. https://doi.org/10.1037/0033-2909.86.2.420"
+    "text": "WichtigWork in Progress\n\n\n\nDieses Kapitel wird derzeit intern überarbeitet. Aufgaben, Daten und Lösungen können sich noch ändern. Bitte bearbeiten Sie die Aufgaben erst, wenn die Überarbeitung abgeschlossen ist und dieser Hinweis entfernt wurde.\n\n\nIn diesem Kapitel berechnen und beurteilen Sie Kennwerte der drei Hauptgütekriterien: Objektivität (Cohens Kappa, Intraklassenkorrelation), Reliabilität (Testhalbierung, Testverlängerung, Cronbachs Alpha) und Validität (Konstruktvalidität). Die Formeln in den Hinweisen entsprechen der Formelsammlung zur Vorlesung. Alle Daten sind fiktiv.\n\nAufgabe 1 (Cohens Kappa) Die Polizei eines Bundeslandes wählt ihre Kommissaranwärter:innen in einem Assessment Center aus. In einem Rollenspiel muss jede Bewerber:in einen aufgebrachten Bürger beruhigen, dem gerade sein Fahrrad gestohlen wurde und der die Polizei für unfähig hält. Zwei Beobachter:innen, X und Y, verfolgen das Rollenspiel und entscheiden unabhängig voneinander, ob die Bewerber:in die Situation deeskaliert hat (bestanden) oder nicht (nicht bestanden). Tabelle 1 zeigt ihre Urteile für 25 Bewerber:innen.\n\n\n\nTabelle 1: Urteile von Beobachter:in X (Zeilen) und Beobachter:in Y (Spalten)\n\n\n\n\n\n\nbestanden (Y)\nnicht bestanden (Y)\n\n\n\n\nbestanden (X)\n11\n3\n\n\nnicht bestanden (X)\n2\n9\n\n\n\n\n\n\n\n\n\n\n\n\nHinweisHinweis\n\n\n\n\n\n\\[\n\\kappa = \\frac{p_0 - p_e}{1 - p_e}, \\qquad \\kappa_{max} = \\frac{p_{0,r} - p_e}{1 - p_e}\n\\]\n\\(p_{0,r}\\) ist die Summe der jeweils kleineren Randanteile. Beurteilung von Kappa nach der Vorlesung: bis 0.40 ungenügend, 0.41 bis 0.60 befriedigend, 0.61 bis 0.80 gut, über 0.80 sehr gut.\n\n\n\n\nWelche Art der Objektivität prüfen Sie mit Cohens Kappa (Cohen, 1960)?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nDie Auswertungsobjektivität (Interrater-Reliabilität) bei nominalskalierten Urteilen.\n\n\n\n\nBerechnen Sie Cohens Kappa und beurteilen Sie die Übereinstimmung der Beobachter:innen.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\\(p_0 = 0.80\\), \\(p_e \\approx 0.50\\), \\(\\kappa = 0.60\\): befriedigend.\n\n\n\n\nWie hoch könnte Kappa bei diesen Randverteilungen höchstens sein?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\\(p_{0,r} = 0.96\\), \\(\\kappa_{max} = 0.92\\)\n\n\n\n\n\nAufgabe 2 (Intraklassenkorrelation) Am zweiten Tag des Assessment Centers aus Aufgabe 1 bearbeiten sechs Bewerber:innen eine simulierte Einsatzlage: Ein Notruf meldet einen Verkehrsunfall mit Verletzten, und die Bewerber:in muss am Funk Kräfte anfordern, Prioritäten setzen und den Überblick behalten. Acht Beobachter:innen rotieren zwischen den Stationen; jede Bewerber:in wird deshalb von vier zufällig zugeteilten Beobachter:innen auf einer Skala von 1 (gar nicht) bis 10 (vollständig) danach bewertet, wie gut sie die Lage strukturiert. Ob sie weiterkommt, entscheidet der Mittelwert der vier Bewertungen.\n\n\n\nTabelle 2: Bewertungen der Beobachter:innen A bis H; leere Zellen: keine Bewertung\n\n\n\n\n\nBewerber:in\nA\nB\nC\nD\nE\nF\nG\nH\n\n\n\n\n1\n8\n6\n8\n7\n\n\n\n\n\n\n2\n\n\n4\n2\n\n\n7\n2\n\n\n3\n10\n\n\n4\n7\n\n7\n\n\n\n4\n\n7\n\n\n\n6\n4\n5\n\n\n5\n3\n1\n\n\n1\n3\n\n\n\n\n6\n\n\n\n\n4\n4\n4\n6\n\n\n\n\n\n\n\n\n\n\n\n\nHinweisHinweis\n\n\n\n\n\n\\[\nQS_{zw} = \\sum_{j=1}^{J} n_j \\cdot (\\bar{x}_j - \\bar{x})^2, \\qquad QS_{inn} = \\sum_{j=1}^{J} \\sum_{m=1}^{n_j} (x_{mj} - \\bar{x}_j)^2\n\\]\n\\[\n\\hat{\\sigma}^2_{zw} = \\frac{QS_{zw}}{J - 1}, \\qquad \\hat{\\sigma}^2_{inn} = \\frac{QS_{inn}}{n - J}, \\qquad n = n_j \\cdot J\n\\]\n\\[\nICC(1,1) = \\frac{\\hat{\\sigma}^2_{zw} - \\hat{\\sigma}^2_{inn}}{\\hat{\\sigma}^2_{zw} + (k - 1) \\cdot \\hat{\\sigma}^2_{inn}}, \\qquad ICC(1,k) = \\frac{\\hat{\\sigma}^2_{zw} - \\hat{\\sigma}^2_{inn}}{\\hat{\\sigma}^2_{zw}}\n\\]\nBeurteilung des ICC nach der Vorlesung: unter 0.50 ungenügend, 0.50 bis 0.75 befriedigend, 0.76 bis 0.90 gut, über 0.90 sehr gut.\n\n\n\n\nWelcher Fall nach Shrout & Fleiss (1979) liegt vor, und welchen ICC-Koeffizienten verwenden Sie? Begründen Sie Ihre Antwort.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nFall 1, weil jede Bewerber:in von einem anderen, zufällig zugeteilten Set von Beobachter:innen bewertet wird. ICC(1,k), weil über das Weiterkommen der Mittelwert der vier Bewertungen entscheidet.\n\n\n\n\nBerechnen Sie die Quadratsumme \\(QS_{inn}\\) für die erste Bewerber:in und bestimmen Sie \\(n\\).\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\\(QS_{inn} = 2.75\\) (Mittelwert 7.25), \\(n = 24\\)\n\n\n\n\nFür alle sechs Bewerber:innen gilt \\(QS_{inn} = 49.5\\) und \\(QS_{zw} = 80.5\\). Berechnen Sie den ICC aus Teil a und beurteilen Sie ihn.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\\(\\hat{\\sigma}^2_{zw} = 16.10\\), \\(\\hat{\\sigma}^2_{inn} = 2.75\\), \\(ICC(1,k) = 0.83\\): gut.\n\n\n\n\nWie reliabel ist das Urteil einer einzelnen Beobachter:in? Berechnen Sie ICC(1,1) und vergleichen Sie mit Teil c.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\\(ICC(1,1) = 0.55\\): befriedigend. Ein einzelnes Urteil ist deutlich weniger reliabel als der Mittelwert aus vier Urteilen.\n\n\n\n\n\nAufgabe 3 (Testhalbierung) Die Forscher:innen aus Kapitel 10 kürzen ihr Screening für Extraversion nach der Itemanalyse auf vier Items. In einer neuen Stichprobe teilen sie die Items in zwei Testhälften auf (Items 1 und 3, Items 2 und 4). Die Summenwerte der beiden Hälften korrelieren zu 0.81.\n\n\n\n\n\n\nHinweisHinweis\n\n\n\n\n\n\\[\nRel(x_{\\text{vollständig}}) = \\frac{2 \\cdot Corr(x_p, x_q)}{1 + Corr(x_p, x_q)} = \\frac{2 \\cdot Rel(x_{\\text{halb}})}{1 + Rel(x_{\\text{halb}})}\n\\]\n\n\n\n\nWarum reicht die Korrelation der beiden Testhälften nicht als Schätzung der Reliabilität des Screenings?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nSie schätzt die Reliabilität eines Tests mit nur halb so vielen Items. Weil die Reliabilität mit der Testlänge steigt, muss sie auf die volle Länge aufgewertet werden.\n\n\n\n\nSchätzen Sie die Reliabilität des vollständigen Screenings mit der Spearman-Brown-Formel.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\\(Rel(x_{\\text{vollständig}}) = 0.90\\)\n\n\n\n\n\nAufgabe 4 (Testverlängerung) Für Einzelfallentscheidungen möchten die Forscher:innen aus Aufgabe 3 eine Reliabilität von 0.95 erreichen. Gehen Sie von der Reliabilität 0.90 des Screenings mit vier Items aus.\n\n\n\n\n\n\nHinweisHinweis\n\n\n\n\n\n\\[\nRel^*_k = \\frac{k \\cdot Rel}{1 + (k - 1) \\cdot Rel}, \\qquad k = \\frac{Rel^* \\cdot (1 - Rel)}{Rel \\cdot (1 - Rel^*)}\n\\]\n\n\n\n\nUm welchen Faktor müssen die Forscher:innen das Screening verlängern?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\\(k = 2.11\\)\n\n\n\n\nWie viele Items braucht das Screening dann insgesamt, und wie viele kommen hinzu?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\\(4 \\cdot 2.11 = 8.44\\), aufgerundet 9 Items: 5 Items kommen hinzu. Mit 8 Items bliebe die Reliabilität knapp unter 0.95.\n\n\n\n\nWelche Annahme trifft die Spearman-Brown-Formel über die neuen Items?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nDie neuen Items sind zu den vorhandenen parallel, messen also dasselbe Merkmal gleich gut.\n\n\n\n\n\nAufgabe 5 (Cronbachs Alpha) In derselben Stichprobe wie in Aufgabe 3 haben die vier Items die Varianzen \\(Var(x_1) = 1.64\\), \\(Var(x_2) = 2.70\\), \\(Var(x_3) = 1.14\\) und \\(Var(x_4) = 1.07\\). Die Varianz des Summenwerts beträgt \\(Var(x) = 18.41\\).\n\n\n\n\n\n\nHinweisHinweis\n\n\n\n\n\n\\[\nRel(x) = \\alpha = \\frac{m}{m - 1} \\cdot \\left(1 - \\frac{\\sum_{j=1}^{m} Var(x_j)}{Var(x)}\\right)\n\\]\nFaustregeln nach der Vorlesung: Bei Leistungstests in der Einzelfalldiagnostik sollte die Reliabilität über 0.90 liegen, bei Persönlichkeitsfragebögen gelten Werte über 0.80 als gut, bei Screenings reichen oft schon Werte über 0.70.\n\n\n\n\nBerechnen Sie Cronbachs Alpha (Cronbach, 1951) für die vier Items.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\\(\\alpha = 0.86\\)\n\n\n\n\nBeurteilen Sie den Wert.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nGut: Für einen Persönlichkeitsfragebogen liegt der Wert über 0.80, für ein Screening deutlich über 0.70.\n\n\n\n\nUnter welchen Voraussetzungen schätzt Cronbachs Alpha die Reliabilität korrekt?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nDie Items müssen essenziell tau-äquivalent sein und dasselbe Merkmal messen (Eindimensionalität).\n\n\n\n\nWarum weicht Cronbachs Alpha von der Schätzung aus Aufgabe 3 ab?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nDie Testhalbierungsreliabilität hängt davon ab, wie die Items auf die beiden Hälften verteilt werden. Cronbachs Alpha behandelt dagegen jedes Item als eigenen Testteil.\n\n\n\n\n\nAufgabe 6 (Messmodelle) Ein Test mit drei Items liegt in fünf Versionen vor. Die Tabellen zeigen für jede Version die Mittelwerte der Items und darunter ihre Kovarianzmatrix: Varianzen auf der Diagonalen, Kovarianzen darunter. Jede Version entspricht genau einem der fünf Messmodelle aus der Vorlesung.\n\n\n\n\n\n\nHinweisHinweis\n\n\n\n\n\nPrüfen Sie für jede Version nacheinander: Sind die Kovarianzen gleich? Sind die Varianzen gleich? Sind die Mittelwerte gleich?\n\n\n\n\nWelches Messmodell liegt in Version A vor? Begründen Sie Ihre Antwort.\n\n\n\n\nVersion A\n\n\n\n\\(x_1\\)\n\\(x_2\\)\n\\(x_3\\)\n\n\n\n\nMittelwert\n4.30\n4.30\n4.30\n\n\n\\(x_1\\)\n0.95\n\n\n\n\n\\(x_2\\)\n0.45\n0.55\n\n\n\n\\(x_3\\)\n0.45\n0.45\n0.80\n\n\n\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nTau-äquivalent: gleiche Mittelwerte und Kovarianzen, unterschiedliche Varianzen.\n\n\n\n\nWelches Messmodell liegt in Version B vor? Begründen Sie Ihre Antwort.\n\n\n\n\nVersion B\n\n\n\n\\(x_1\\)\n\\(x_2\\)\n\\(x_3\\)\n\n\n\n\nMittelwert\n3.00\n1.90\n2.60\n\n\n\\(x_1\\)\n0.91\n\n\n\n\n\\(x_2\\)\n0.48\n0.79\n\n\n\n\\(x_3\\)\n0.24\n0.32\n0.61\n\n\n\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nTau-kongenerisch: unterschiedliche Kovarianzen.\n\n\n\n\nWelches Messmodell liegt in Version C vor? Begründen Sie Ihre Antwort.\n\n\n\n\nVersion C\n\n\n\n\\(x_1\\)\n\\(x_2\\)\n\\(x_3\\)\n\n\n\n\nMittelwert\n2.60\n2.60\n2.60\n\n\n\\(x_1\\)\n0.80\n\n\n\n\n\\(x_2\\)\n0.55\n0.80\n\n\n\n\\(x_3\\)\n0.55\n0.55\n0.80\n\n\n\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nParallel: gleiche Mittelwerte, Varianzen und Kovarianzen.\n\n\n\n\nWelches Messmodell liegt in Version D vor? Begründen Sie Ihre Antwort.\n\n\n\n\nVersion D\n\n\n\n\\(x_1\\)\n\\(x_2\\)\n\\(x_3\\)\n\n\n\n\nMittelwert\n3.20\n4.40\n1.60\n\n\n\\(x_1\\)\n0.70\n\n\n\n\n\\(x_2\\)\n0.40\n0.85\n\n\n\n\\(x_3\\)\n0.40\n0.40\n1.00\n\n\n\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nEssenziell tau-äquivalent: gleiche Kovarianzen, unterschiedliche Mittelwerte und Varianzen.\n\n\n\n\nWelches Messmodell liegt in Version E vor? Begründen Sie Ihre Antwort.\n\n\n\n\nVersion E\n\n\n\n\\(x_1\\)\n\\(x_2\\)\n\\(x_3\\)\n\n\n\n\nMittelwert\n2.60\n1.70\n4.40\n\n\n\\(x_1\\)\n0.70\n\n\n\n\n\\(x_2\\)\n0.45\n0.70\n\n\n\n\\(x_3\\)\n0.45\n0.45\n0.70\n\n\n\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nEssenziell parallel: gleiche Varianzen und Kovarianzen, unterschiedliche Mittelwerte.\n\n\n\n\nBerechnen Sie Cronbachs Alpha für die Version, in der das essenziell tau-äquivalente Messmodell gilt.\n\n\n\n\n\n\n\nHinweisHinweis\n\n\n\n\n\nDie Varianz des Summenwerts ist die Summe aller Einträge der vollständigen Kovarianzmatrix, also aller Varianzen und jeder Kovarianz zweimal:\n\\[\nVar(x) = \\sum_{j=1}^{m} Var(x_j) + 2 \\cdot \\sum_{j &lt; k} Cov(x_j, x_k)\n\\]\nDie Formel für Cronbachs Alpha steht im Hinweis zu Aufgabe 5.\n\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nVersion D: \\(Var(x) = 4.95\\), \\(\\alpha = 0.73\\)\n\n\n\n\nFür welche Versionen schätzt Cronbachs Alpha die Reliabilität korrekt? Was gilt für die übrigen?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nFür A, C, D und E, weil sie mindestens essenziell tau-äquivalent sind. In Version B (tau-kongenerisch) unterschätzt Cronbachs Alpha die Reliabilität; dort eignen sich andere Koeffizienten, z. B. McDonalds Omega.\n\n\n\n\n\n\n\n\n\n\nHinweisHinweis\n\n\n\nWenn Sie das Erkennen von Messmodellen weiter üben möchten, starten Sie in R das Quiz irtea::play_roulette(). Es zeigt Mittelwerte und Kovarianzmatrix eines zufällig gezogenen Messmodells und gibt Ihnen nach Ihrer Antwort eine Rückmeldung; mit irtea::play_roulette(rounds = 5) spielen Sie fünf Runden hintereinander. Installation und weitere Optionen finden Sie auf der Seite R-Paket. Wie die fünf Messmodelle als Pfad- und Liniendiagramm aussehen, zeigt Kapitel 14.\n\n\n\nAufgabe 7 (Konstruktvalidität) Forscher:innen der RPTU haben einen sprachfreien Intelligenztest entwickelt, den RPTU-IQ, und wollen ihn validieren. In einer Pilotstudie mit Studierenden in Landau erheben sie zusätzlich den Intelligenz-Struktur-Test 2000 R (I-S-T 2000 R, Liepmann et al., 2007), der auch sprachliche Aufgaben enthält, und den sprachfreien Hagen Matrices Test (HMT, Heydasch, 2014). Außerdem erfragen sie die Abiturnote, die Deutschnote im Abitur und ob eine Lese-Rechtschreib-Störung (LRS) diagnostiziert wurde (0 = nein, 1 = ja).\n\n\n\n\n\n\nHinweisHinweis\n\n\n\n\n\nBei Schulnoten stehen kleine Zahlen für gute Leistungen.\n\n\n\n\nMit welchen Variablen erwarten Sie einen positiven, mit welchen einen negativen und mit welchen keinen Zusammenhang mit dem RPTU-IQ? Begründen Sie Ihre Antwort.\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\n\nPositiv: I-S-T 2000 R und HMT, weil beide Intelligenz messen.\nNegativ: Abiturnote, weil Intelligenz mit guten, also kleinen Noten einhergeht.\nKein Zusammenhang: LRS, weil sie eine umschriebene Störung ist, die nicht durch geringe Intelligenz erklärt wird.\nDeutschnote: höchstens ein schwach negativer Zusammenhang, weil ein sprachfreier Test sprachliche Fähigkeiten kaum erfassen sollte.\n\n\n\n\n\nWelche Variablen prüfen die konvergente, welche die diskriminante Validität? Welche Variable ist ein Kriterium?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nKonvergent: I-S-T 2000 R und HMT. Diskriminant: LRS und Deutschnote. Kriterium: Abiturnote; weil das Abitur vor dem Test lag, geht es um retrospektive Validität.\n\n\n\n\nTabelle 3 zeigt die Korrelationen in der Pilotstudie. Entsprechen sie Ihren Erwartungen? Wie interpretieren Sie Abweichungen?\n\n\n\n\nTabelle 3: Korrelationen in der Pilotstudie\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRPTU-IQ\nI-S-T 2000 R\nAbiturnote\nHMT\nLRS\nDeutschnote\n\n\n\n\nRPTU-IQ\n1\n\n\n\n\n\n\n\nI-S-T 2000 R\n0.67\n1\n\n\n\n\n\n\nAbiturnote\n−0.45\n−0.56\n1\n\n\n\n\n\nHMT\n0.74\n0.71\n−0.68\n1\n\n\n\n\nLRS\n−0.09\n−0.12\n0.14\n0.05\n1\n\n\n\nDeutschnote\n−0.41\n−0.44\n0.43\n−0.18\n0.31\n1\n\n\n\n\n\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nWeitgehend: HMT (0.74) und I-S-T 2000 R (0.67) korrelieren hoch mit dem RPTU-IQ, die Abiturnote negativ (−0.45) und die LRS kaum (−0.09). Die Deutschnote weicht ab: Sie korreliert mit dem RPTU-IQ (−0.41) etwa so stark wie mit dem I-S-T 2000 R (−0.44), der sprachliche Aufgaben enthält, aber deutlich stärker als mit dem sprachfreien HMT (−0.18). Der RPTU-IQ ist womöglich weniger sprachfrei als beabsichtigt, etwa durch schriftliche Instruktionen; das schwächt seine diskriminante Validität.\n\n\n\n\nDie Pilotstichprobe bestand aus Studierenden. Was bedeutet das für die Korrelationen?\n\n\n\n\n\n\n\nTippLösung\n\n\n\n\n\nStudierende haben alle ein Abitur und streuen in der Intelligenz weniger als die Allgemeinbevölkerung. Die eingeschränkte Streuung schwächt die Korrelationen, und die Ergebnisse lassen sich nicht ohne Weiteres auf andere Gruppen übertragen.\n\n\n\n\n\n\n\n\nLiteratur\n\nCohen, J. (1960). A coefficient of agreement for nominal scales. Educational and Psychological Measurement, 20(1), 37–46. https://doi.org/10.1177/001316446002000104\n\n\nCronbach, L. J. (1951). Coefficient alpha and the internal structure of tests. Psychometrika, 16(3), 297–334. https://doi.org/10.1007/BF02310555\n\n\nHeydasch, T. (2014). The Hagen Matrices Test (HMT). FernUniversität in Hagen. https://doi.org/10.13140/RG.2.2.31433.75361\n\n\nLiepmann, D., Beauducel, A., Brocke, B., & Amthauer, R. (2007). Intelligenz-Struktur-Test 2000 R (I-S-T 2000 R) (2. Aufl.). Hogrefe.\n\n\nShrout, P. E., & Fleiss, J. L. (1979). Intraclass correlations: Uses in assessing rater reliability. Psychological Bulletin, 86(2), 420–428. https://doi.org/10.1037/0033-2909.86.2.420"
   }
 ]

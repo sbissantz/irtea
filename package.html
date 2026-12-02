@@ -218,6 +218,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <a class="dropdown-item" href="./workbook/guete-ii-ex.html">
  <span class="dropdown-text">13. Gütekriterien II</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="./workbook/extras.html">
+ <span class="dropdown-text">14. Zusatzmaterial</span></a>
+  </li>  
     </ul>
   </li>
   <li class="nav-item">
@@ -320,8 +324,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <tbody>
 <tr class="odd">
 <td><code>simulate_model()</code></td>
-<td>Erzeugt Mittelwerte und Kovarianzmatrix von Items, die einem der fünf Messmodelle der Klassischen Testtheorie folgen</td>
-<td><a href="./workbook/guete-ii-ex.html">Kapitel 13</a></td>
+<td>Erzeugt Mittelwerte und Kovarianzmatrix von Items, die einem der fünf Messmodelle der Klassischen Testtheorie folgen; <code>summary()</code> zeigt die Parameter des Modells, <code>plot()</code> zeichnet es als Linien- oder Pfaddiagramm</td>
+<td><a href="./workbook/guete-ii-ex.html">Kapitel 13</a>, <a href="./workbook/extras.html">Kapitel 14</a></td>
 </tr>
 <tr class="even">
 <td><code>play_roulette()</code></td>
@@ -332,7 +336,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </table>
 <p>Das Quiz starten Sie mit:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>irtea<span class="sc">::</span><span class="fu">play_roulette</span>()</span></code></pre></div><button title="In die Zwischenablage kopieren" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Mit <code>play_roulette(n_items = 4)</code> spielen Sie nur mit vier Items, mit <code>play_roulette(n = 300)</code> mit simulierten Stichproben, in denen die Muster nur noch ungefähr gelten.</p>
+<p>Voreingestellt ist eine Runde; mit <code>play_roulette(rounds = 5)</code> spielen Sie fünf Runden hintereinander und erfahren am Ende, wie viele Messmodelle Sie richtig erkannt haben. Mit <code>play_roulette(n_items = 4)</code> spielen Sie nur mit vier Items, mit <code>play_roulette(n = 300)</code> mit simulierten Stichproben, in denen die Muster nur noch ungefähr gelten.</p>
+<p>Mit <code>plot()</code> zeichnen Sie ein Messmodell als Liniendiagramm: links für jedes Item die Gerade mit den Antworten simulierter Personen, rechts deren Fehler. Mit <code>plot(type = "path")</code> zeichnen Sie es als Pfaddiagramm mit allen Parametern. Mit <code>idealized = TRUE</code> sind die Parameter fest gewählt, sodass sich das Muster des Modells leicht erkennen lässt:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>irtea<span class="sc">::</span><span class="fu">simulate_model</span>(<span class="st">"tau_equivalent"</span>, <span class="at">idealized =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span> <span class="fu">plot</span>()</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>irtea<span class="sc">::</span><span class="fu">simulate_model</span>(<span class="st">"tau_equivalent"</span>, <span class="at">idealized =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span> <span class="fu">plot</span>(<span class="at">type =</span> <span class="st">"path"</span>)</span></code></pre></div><button title="In die Zwischenablage kopieren" class="code-copy-button"><i class="bi"></i></button></div>
+<p><a href="./workbook/extras.html">Kapitel 14</a> zeigt alle fünf Messmodelle in beiden Darstellungen.</p>
 
 
 </section>
