@@ -4,7 +4,7 @@
 \alias{plot.measurement_model}
 \title{Messmodell zeichnen}
 \usage{
-\method{plot}{measurement_model}(x, type = c("lines", "path"), n_persons = 40, ...)
+\method{plot}{measurement_model}(x, type = c("lines", "path"), n_persons = 200, ...)
 }
 \arguments{
 \item{x}{Ein Messmodell aus \code{\link[=simulate_model]{simulate_model()}}.}
