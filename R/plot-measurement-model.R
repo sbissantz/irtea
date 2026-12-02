@@ -90,7 +90,7 @@
 plot.measurement_model <- function(
   x,
   type = c("lines", "path"),
-  n_persons = 40,
+  n_persons = 200,
   ...
 ) {
   check_model_object(x)
