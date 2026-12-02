@@ -24,8 +24,10 @@ ignoriert.}
 \description{
 Zeichnet ein Messmodell aus \code{\link[=simulate_model]{simulate_model()}}, als Liniendiagramm
 (\code{type = "lines"}, Voreinstellung) oder als Pfaddiagramm
-(\code{type = "path"}). Der Titel nennt das Modell; jedes Item hat in beiden
-Diagrammen dieselbe Farbe.
+(\code{type = "path"}). Der Titel nennt das Modell wie
+\code{\link[=summary.measurement_model]{summary.measurement_model()}}, schreibt „tau“ aber als griechischen
+Buchstaben \eqn{\tau}{tau}. Jedes Item hat in beiden Diagrammen dieselbe
+Farbe.
 }
 \section{Liniendiagramm}{
 

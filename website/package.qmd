@@ -40,7 +40,7 @@ Das Quiz starten Sie mit:
 irtea::play_roulette()
 ```
 
-Mit `play_roulette(n_items = 4)` spielen Sie nur mit vier Items, mit `play_roulette(n = 300)` mit simulierten Stichproben, in denen die Muster nur noch ungefähr gelten.
+Voreingestellt ist eine Runde; mit `play_roulette(rounds = 5)` spielen Sie fünf Runden hintereinander und erfahren am Ende, wie viele Messmodelle Sie richtig erkannt haben. Mit `play_roulette(n_items = 4)` spielen Sie nur mit vier Items, mit `play_roulette(n = 300)` mit simulierten Stichproben, in denen die Muster nur noch ungefähr gelten.
 
 Mit `plot()` zeichnen Sie ein Messmodell als Liniendiagramm: links für jedes Item die Gerade mit den Antworten simulierter Personen, rechts deren Fehler. Mit `plot(type = "path")` zeichnen Sie es als Pfaddiagramm mit allen Parametern. Mit `idealized = TRUE` sind die Parameter fest gewählt, sodass sich das Muster des Modells leicht erkennen lässt:
 

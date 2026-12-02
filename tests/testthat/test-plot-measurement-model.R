@@ -227,6 +227,19 @@ test_that("titles name the model in German", {
   }
 })
 
+test_that("both plot types take their title from the shared model name", {
+  grDevices::pdf(NULL)
+  on.exit(grDevices::dev.off())
+  set.seed(34)
+  for (model in models) {
+    x <- simulate_model(model, idealized = TRUE)
+    for (type in c("lines", "path")) {
+      calls <- record_drawing(plot(x, type = type), "title")
+      expect_identical(calls[[1]]$args$main, make_model_title(model))
+    }
+  }
+})
+
 test_that("titles fall back to ae where the umlaut cannot be shown", {
   old_locale <- Sys.getlocale("LC_CTYPE")
   on.exit(Sys.setlocale("LC_CTYPE", old_locale))

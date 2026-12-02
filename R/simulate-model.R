@@ -121,6 +121,29 @@ simulate_model <- function(
 
 models <- eval(formals(simulate_model)$model)
 
+# The models' names as the lecture writes them: the one list of names for the
+# summary, the plot titles and the quiz. Strings with umlauts use \u escapes;
+# `# fmt: skip` keeps the formatter from changing them.
+# fmt: skip
+model_names <- c(
+  parallel = "parallel",
+  essentially_parallel = "essenziell parallel",
+  tau_equivalent = "tau-\u00e4quivalent",
+  essentially_tau_equivalent = "essenziell tau-\u00e4quivalent",
+  tau_congeneric = "tau-kongenerisch"
+)
+
+# The model's name from `model_names`. A locale that cannot show the umlaut
+# (such as C) gets "ae" instead of a garbled character.
+make_model_name <- function(model) {
+  name <- model_names[[model]]
+  # fmt: skip
+  if (is.na(iconv("\u00e4", "UTF-8", ""))) {
+    name <- gsub("\u00e4", "ae", name, fixed = TRUE)
+  }
+  name
+}
+
 # TRUE for a single whole number from `min` to `max`, such as 4 or 4L; FALSE
 # for 4.5, NA, Inf, "4" and vectors.
 is_whole_number <- function(x, min, max = Inf) {

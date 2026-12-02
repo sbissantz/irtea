@@ -46,11 +46,12 @@ test_that("summary() prints the parameters with two decimals", {
   expect_match(printed[1], "^Modell: essenziell tau-")
 })
 
-test_that("models have plain German names", {
-  expect_identical(make_model_name("parallel"), "tau-parallel")
+test_that("models have the lecture's names, one per model", {
+  expect_identical(names(model_names), models)
+  expect_identical(make_model_name("parallel"), "parallel")
   expect_identical(
     make_model_name("essentially_parallel"),
-    "essenziell tau-parallel"
+    "essenziell parallel"
   )
   expect_identical(make_model_name("tau_congeneric"), "tau-kongenerisch")
   if (!is.na(iconv(umlaut, "UTF-8", ""))) {
@@ -65,13 +66,13 @@ test_that("models have plain German names", {
   }
 })
 
-test_that("plot titles keep their plotmath form", {
+test_that("plot titles write tau as a Greek letter, parallel models without", {
   shown <- if (is.na(iconv(umlaut, "UTF-8", ""))) "ae" else umlaut
   equivalent <- paste0("-", shown, "quivalent")
-  expect_identical(make_model_title("parallel"), quote(tau * "-parallel"))
+  expect_identical(make_model_title("parallel"), "parallel")
   expect_identical(
     make_model_title("essentially_parallel"),
-    quote("essenziell " * tau * "-parallel")
+    "essenziell parallel"
   )
   expect_identical(
     make_model_title("tau_equivalent"),

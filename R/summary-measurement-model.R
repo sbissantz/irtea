@@ -17,7 +17,8 @@
 #'
 #' @return `summary()` gibt eine Liste der Klasse `summary.measurement_model`
 #'   zurück, mit den Elementen `model` (das Modell wie in [simulate_model()]),
-#'   `name` (der deutsche Name des Modells), `parameters` (ein Data Frame mit
+#'   `name` (der Name des Modells wie in der Vorlesung, etwa
+#'   „tau-äquivalent“), `parameters` (ein Data Frame mit
 #'   einer Zeile pro Item und den Spalten `Achsenabschnitt`, `Ladung` und
 #'   `Fehlervarianz`, ungerundet) und `n` (die Stichprobengröße, `NULL` ohne
 #'   Stichprobe). `print()` gibt `x` unsichtbar zurück.

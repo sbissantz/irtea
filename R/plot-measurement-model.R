@@ -2,8 +2,10 @@
 #'
 #' Zeichnet ein Messmodell aus [simulate_model()], als Liniendiagramm
 #' (`type = "lines"`, Voreinstellung) oder als Pfaddiagramm
-#' (`type = "path"`). Der Titel nennt das Modell; jedes Item hat in beiden
-#' Diagrammen dieselbe Farbe.
+#' (`type = "path"`). Der Titel nennt das Modell wie
+#' [summary.measurement_model()], schreibt „tau“ aber als griechischen
+#' Buchstaben \eqn{\tau}{tau}. Jedes Item hat in beiden Diagrammen dieselbe
+#' Farbe.
 #'
 #' @section Liniendiagramm:
 #' Das linke Feld zeigt für jedes Item \eqn{i} die Gerade
@@ -229,27 +231,14 @@ compute_luminance <- function(color) {
   sum(c(0.2126, 0.7152, 0.0722) * linear)
 }
 
-# German model names in plain text, as the workbook writes them. A locale that
-# cannot show the umlaut (such as C) gets "ae" instead of a garbled character.
-# Strings with umlauts use \u escapes; `# fmt: skip` keeps the formatter from
-# changing them.
-make_model_name <- function(model) {
-  # fmt: skip
-  umlaut <- if (is.na(iconv("\u00e4", "UTF-8", ""))) "ae" else "\u00e4"
-  equivalent <- paste0("tau-", umlaut, "quivalent")
-  switch(
-    model,
-    parallel = "tau-parallel",
-    essentially_parallel = "essenziell tau-parallel",
-    tau_equivalent = equivalent,
-    essentially_tau_equivalent = paste("essenziell", equivalent),
-    tau_congeneric = "tau-kongenerisch"
-  )
-}
-
-# The model name as plotmath, tau as a Greek letter.
+# The plot title: the model's name from make_model_name(), with tau as a Greek
+# letter in plotmath. Names without tau, such as "parallel", stay plain text.
 make_model_title <- function(model) {
-  parts <- strsplit(make_model_name(model), "tau", fixed = TRUE)[[1]]
+  name <- make_model_name(model)
+  if (!grepl("tau", name, fixed = TRUE)) {
+    return(name)
+  }
+  parts <- strsplit(name, "tau", fixed = TRUE)[[1]]
   if (parts[1] == "") {
     bquote(tau * .(parts[2]))
   } else {

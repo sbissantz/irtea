@@ -19,7 +19,8 @@
 \value{
 \code{summary()} gibt eine Liste der Klasse \code{summary.measurement_model}
 zurück, mit den Elementen \code{model} (das Modell wie in \code{\link[=simulate_model]{simulate_model()}}),
-\code{name} (der deutsche Name des Modells), \code{parameters} (ein Data Frame mit
+\code{name} (der Name des Modells wie in der Vorlesung, etwa
+„tau-äquivalent“), \code{parameters} (ein Data Frame mit
 einer Zeile pro Item und den Spalten \code{Achsenabschnitt}, \code{Ladung} und
 \code{Fehlervarianz}, ungerundet) und \code{n} (die Stichprobengröße, \code{NULL} ohne
 Stichprobe). \code{print()} gibt \code{x} unsichtbar zurück.

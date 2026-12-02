@@ -1,12 +1,15 @@
 #' Messmodelle erkennen üben
 #'
-#' Ein Quiz für die Konsole: In jeder Runde zeigt die Funktion Mittelwerte und
+#' Ein Quiz für die Konsole: Die Funktion zeigt Mittelwerte und
 #' Kovarianzmatrix von Items, die einem zufällig gezogenen Messmodell folgen
 #' (siehe [simulate_model()]). Sie tippen den Buchstaben des Modells ein und
-#' erhalten eine Rückmeldung mit Begründung. Mit `q` beenden Sie das Quiz
-#' vorzeitig.
+#' erhalten eine Rückmeldung mit Begründung. Voreingestellt ist eine Runde;
+#' mit `play_roulette(rounds = 5)` spielen Sie fünf Runden hintereinander. Mit
+#' `q` beenden Sie das Quiz vorzeitig.
 #'
-#' @param rounds Anzahl der Runden.
+#' @param rounds Anzahl der Runden, voreingestellt eine. Bei mehr als einer
+#'   Runde nennt die Ausgabe die Nummer jeder Runde und am Ende, wie viele
+#'   Messmodelle Sie richtig erkannt haben.
 #' @param n_items Mögliche Anzahlen von Items, 3 bis 6; in jeder Runde wird
 #'   eine davon gezogen.
 #' @param n Stichprobengröße, an [simulate_model()] weitergegeben. `NULL`
@@ -18,9 +21,12 @@
 #' @examples
 #' if (interactive()) {
 #'   play_roulette()
+#'
+#'   # fünf Runden hintereinander
+#'   play_roulette(rounds = 5)
 #' }
 #' @export
-play_roulette <- function(rounds = 5, n_items = 3:6, n = NULL) {
+play_roulette <- function(rounds = 1, n_items = 3:6, n = NULL) {
   if (!interactive()) {
     stop("play_roulette() braucht eine interaktive R-Sitzung.", call. = FALSE)
   }
@@ -28,11 +34,13 @@ play_roulette <- function(rounds = 5, n_items = 3:6, n = NULL) {
 }
 
 # The game loop; `read` takes a prompt and returns the typed answer, so tests
-# can replace readline().
+# can replace readline(). A single round needs neither its number nor the
+# final score: the feedback already says whether the answer was right.
 run_roulette <- function(rounds, n_items, n, read) {
   if (!all(n_items %in% 3:6)) {
     stop("`n_items` darf nur Zahlen von 3 bis 6 enthalten.", call. = FALSE)
   }
+  single_round <- rounds == 1
   played <- data.frame(
     model = character(),
     answer = character(),
@@ -42,9 +50,13 @@ run_roulette <- function(rounds, n_items, n, read) {
   for (round in seq_len(rounds)) {
     model <- models[sample.int(length(models), 1)]
     size <- n_items[sample.int(length(n_items), 1)]
-    cat(sprintf("\nRunde %d von %d\n\n", round, rounds))
+    if (single_round) {
+      cat("\n")
+    } else {
+      cat(sprintf("\nRunde %d von %d\n\n", round, rounds))
+    }
     print(simulate_model(model, n_items = size, n = n))
-    cat("\n", choices_text, sep = "")
+    cat("\n", make_choices_text(), sep = "")
 
     answer <- ask_answer(read)
     if (answer == "q") {
@@ -57,15 +69,17 @@ run_roulette <- function(rounds, n_items, n, read) {
       # fmt: skip
       cat(sprintf("Leider falsch: (%s) w\u00e4re richtig gewesen. ", correct))
     }
-    cat(model_reasons[[model]], "\n", sep = "")
+    cat(explain_model(model), "\n", sep = "")
     played[nrow(played) + 1, ] <- list(model, answer, answer == correct)
   }
 
-  cat(sprintf(
-    "\nSie haben %d von %d Messmodellen richtig erkannt.\n",
-    sum(played$correct),
-    nrow(played)
-  ))
+  if (!single_round) {
+    cat(sprintf(
+      "\nSie haben %d von %d Messmodellen richtig erkannt.\n",
+      sum(played$correct),
+      nrow(played)
+    ))
+  }
   invisible(played)
 }
 
@@ -90,30 +104,34 @@ model_letters <- c(
   e = "tau_congeneric"
 )
 
-# fmt: skip
-choices_text <- paste0(
-  "Um welches Messmodell handelt es sich?\n",
-  "(a) parallel\n",
-  "(b) essenziell parallel\n",
-  "(c) tau-\u00e4quivalent\n",
-  "(d) essenziell tau-\u00e4quivalent\n",
-  "(e) tau-kongenerisch\n"
-)
+# The question and the choices, named from `model_names`. A function, because
+# `model_names` is defined in a file that R loads after this one.
+make_choices_text <- function() {
+  choices <- paste0("(", names(model_letters), ") ", model_names[model_letters])
+  paste0(
+    "Um welches Messmodell handelt es sich?\n",
+    paste0(choices, "\n", collapse = "")
+  )
+}
 
-# fmt: skip
+# Why the answer is right, ending with the model's name from `model_names`.
+explain_model <- function(model) {
+  paste0(model_reasons[[model]], ": ", model_names[[model]], ".")
+}
+
 model_reasons <- list(
-  parallel = "Mittelwerte, Varianzen und Kovarianzen sind jeweils gleich: parallel.",
+  parallel = "Mittelwerte, Varianzen und Kovarianzen sind jeweils gleich",
   essentially_parallel = paste(
     "Varianzen und Kovarianzen sind gleich, die Mittelwerte",
-    "unterscheiden sich: essenziell parallel."
+    "unterscheiden sich"
   ),
   tau_equivalent = paste(
     "Mittelwerte und Kovarianzen sind gleich, die Varianzen",
-    "unterscheiden sich: tau-\u00e4quivalent."
+    "unterscheiden sich"
   ),
   essentially_tau_equivalent = paste(
     "Die Kovarianzen sind gleich, Mittelwerte und Varianzen",
-    "unterscheiden sich: essenziell tau-\u00e4quivalent."
+    "unterscheiden sich"
   ),
-  tau_congeneric = "Die Kovarianzen unterscheiden sich: tau-kongenerisch."
+  tau_congeneric = "Die Kovarianzen unterscheiden sich"
 )

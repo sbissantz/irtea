@@ -30,18 +30,7 @@ $$
 x_{ij} = \alpha_j + \lambda_j \cdot \eta_i + \varepsilon_{ij}
 $$
 
-Dabei ist $\alpha_j$ der Achsenabschnitt (Interzept) des Items, $\lambda_j$ seine Ladung, $\eta_i$ der Wert der Person auf der latenten Variable und $\varepsilon_{ij}$ der Messfehler; die Fehler eines Items haben die Fehlervarianz $Var(\varepsilon_j)$. Die Grafiken und die Folien der Übung lassen den Personenindex weg und nummerieren die Items mit $x_1, x_2, \dots$; im Liniendiagramm ist jeder Punkt eine Person.
-
-Die Vorlesung unterscheidet die Modelle an den wahren Werten $\tau$ zweier Items; in diesen Bedingungen stehen $i$ und $j$ für zwei Items, nicht für Person und Item. @tbl-conditions ordnet den Bedingungen die Parameter der Items zu.
-
-| Parameter der Items | Bedingung in der Vorlesung | Modelle |
-|---------------------|----------------------------|---------|
-| gleiche Ladungen, gleiche Achsenabschnitte | $\tau_i = \tau_j$ | tau-parallel, tau-äquivalent |
-| gleiche Ladungen, verschiedene Achsenabschnitte | $\tau_i = \tau_j + \alpha$ | essenziell tau-parallel, essenziell tau-äquivalent |
-| verschiedene Ladungen | $\tau_i = \lambda \cdot \tau_j + \alpha$ | tau-kongenerisch |
-
-: Bedingungen der Vorlesung und Parameter der Items {#tbl-conditions}
-:::
+Dabei ist $\alpha_j$ der Achsenabschnitt (Interzept) des Items, $\lambda_j$ seine Ladung, $\eta_i$ der Wert der Person auf der latenten Variable und $\varepsilon_{ij}$ der Messfehler; die Fehler eines Items haben die Fehlervarianz $Var(\varepsilon_j)$. Die Grafiken und die Folien der Übung lassen den Personenindex weg und nummerieren die Items mit $x_1, x_2, \dots$; im Lollipop-Plot ist jeder Punkt eine Person.
 
 ## Die fünf Modelle
 
@@ -57,7 +46,7 @@ Ein Beispiel mit den Werten des essenziell tau-äquivalenten Modells unten: Alle
 
 So hängt die Tabelle mit [Kapitel 13](guete-ii-ex.qmd) zusammen: Gleiche Kovarianzen dort entsprechen gleichen Ladungen hier. Sind die Ladungen gleich und die Varianzen trotzdem verschieden, liegt das an den Fehlervarianzen.
 
-### Tau-parallel
+### Parallel
 
 ```{r}
 #| label: parallel-tables
@@ -70,7 +59,7 @@ summary(x)
 #| label: parallel-path
 #| fig-width: 7
 #| fig-height: 5.5
-#| fig-alt: "Pfaddiagramm des tau-parallelen Modells mit drei Items. Von der latenten Variable eta führen Pfeile mit der Ladung 0.7 zu allen Items, vom Dreieck mit der Konstante 1 Pfeile mit dem Achsenabschnitt 3.0. Alle Fehlervarianzen sind 0.3. Alle Werte stehen ohne Index."
+#| fig-alt: "Pfaddiagramm des parallelen Modells mit drei Items. Von der latenten Variable eta führen Pfeile mit der Ladung 0.7 zu allen Items, vom Dreieck mit der Konstante 1 Pfeile mit dem Achsenabschnitt 3.0. Alle Fehlervarianzen sind 0.3. Alle Werte stehen ohne Index."
 x |> plot(type = "path")
 ```
 
@@ -78,13 +67,13 @@ x |> plot(type = "path")
 #| label: parallel-lines
 #| fig-width: 7
 #| fig-height: 5
-#| fig-alt: "Liniendiagramm des tau-parallelen Modells. Links liegen die Geraden der drei Items aufeinander und erscheinen als eine dicke, mehrfarbige Linie, um die die Antworten der Personen streuen. Rechts streuen die Fehler bei allen drei Items gleich stark."
+#| fig-alt: "Liniendiagramm des parallelen Modells. Links liegen die Geraden der drei Items aufeinander und erscheinen als eine dicke, mehrfarbige Linie, um die die Antworten der Personen streuen. Rechts streuen die Fehler bei allen drei Items gleich stark."
 x |> plot()
 ```
 
 Alle drei Items haben dieselbe Ladung, denselben Achsenabschnitt und dieselbe Fehlervarianz. In der Tabelle sind deshalb Mittelwerte, Varianzen und Kovarianzen jeweils gleich. Im Liniendiagramm liegen die Geraden aufeinander, und die Fehler streuen bei allen Items gleich stark.
 
-### Essenziell tau-parallel
+### Essenziell parallel
 
 ```{r}
 #| label: essentially-parallel-tables
@@ -97,7 +86,7 @@ summary(x)
 #| label: essentially-parallel-path
 #| fig-width: 7
 #| fig-height: 5.5
-#| fig-alt: "Pfaddiagramm des essenziell tau-parallelen Modells mit drei Items. Alle Ladungen sind 0.7 und alle Fehlervarianzen 0.3; die Achsenabschnitte sind 4.2, 3.0 und 1.8 und stehen mit Index."
+#| fig-alt: "Pfaddiagramm des essenziell parallelen Modells mit drei Items. Alle Ladungen sind 0.7 und alle Fehlervarianzen 0.3; die Achsenabschnitte sind 4.2, 3.0 und 1.8 und stehen mit Index."
 x |> plot(type = "path")
 ```
 
@@ -105,7 +94,7 @@ x |> plot(type = "path")
 #| label: essentially-parallel-lines
 #| fig-width: 7
 #| fig-height: 5
-#| fig-alt: "Liniendiagramm des essenziell tau-parallelen Modells. Links verlaufen die drei Geraden parallel und gegeneinander verschoben, die von Item 1 am höchsten. Rechts streuen die Fehler bei allen drei Items gleich stark."
+#| fig-alt: "Liniendiagramm des essenziell parallelen Modells. Links verlaufen die drei Geraden parallel und gegeneinander verschoben, die von Item 1 am höchsten. Rechts streuen die Fehler bei allen drei Items gleich stark."
 x |> plot()
 ```
 
@@ -163,7 +152,7 @@ x |> plot(type = "path")
 x |> plot()
 ```
 
-Nur die Ladungen sind gleich, deshalb sind in der Tabelle nur die Kovarianzen gleich. Die Geraden sind parallel verschoben, und die Fehler streuen unterschiedlich stark. Die Beispiele oben zu $\tau_1 = \tau_2 + 1.2$ und zu den Varianzen rechnen mit diesen Werten.
+Nur die Ladungen sind gleich, deshalb sind in der Tabelle nur die Kovarianzen gleich. Die Geraden sind parallel verschoben, und die Fehler streuen unterschiedlich stark. Das Beispiel oben zu den Varianzen und Kovarianzen rechnet mit diesen Werten.
 
 ### Tau-kongenerisch
 
@@ -192,7 +181,7 @@ x |> plot()
 
 Ladungen, Achsenabschnitte und Fehlervarianzen unterscheiden sich. In der Tabelle unterscheiden sich daher auch die Kovarianzen, etwa $0.4 \cdot 0.7 = 0.28$ für $x_1$ und $x_2$. Die Geraden sind verschieden steil und schneiden sich, hier bei $\eta = 2$.
 
-## Eigene Varianten
+## Ent-R-tainment
 
 Ohne `idealized = TRUE` zieht `simulate_model()` die Parameter zufällig, wie im Quiz. Mit `set.seed()` erhalten Sie bei jedem Aufruf dieselben Werte, mit `n_items` wählen Sie 3 bis 6 Items. `x` zeigt Mittelwerte und Kovarianzmatrix wie in Kapitel 13, `summary(x)` die gezogenen Parameter. `summary()` rundet auf zwei Dezimalstellen. Die Ladungen in diesem Beispiel haben mehr Stellen, daher ergeben die Formeln oben mit den gerundeten Werten die Tabelle nur ungefähr.
 
@@ -208,6 +197,34 @@ summary(x)
 x |> plot(type = "path")
 ```
 
+Ein zweites Beispiel zieht die Parameter eines tau-kongenerischen Modells mit vier Items:
+
+```{r}
+#| label: own-congeneric-tables
+set.seed(30)
+x <- simulate_model("tau_congeneric", n_items = 4)
+x
+summary(x)
+```
+
+```{r}
+#| label: own-congeneric-path
+#| fig-width: 7
+#| fig-height: 5.5
+#| fig-alt: "Pfaddiagramm eines tau-kongenerischen Modells mit vier Items und zufällig gezogenen Parametern. Alle Werte stehen mit Index: Ladungen 0.4, 1.0, 0.7 und 0.8, Achsenabschnitte 2.4, 4.3, 3.2 und 2.8, Fehlervarianzen 0.10, 0.20, 0.60 und 0.35."
+x |> plot(type = "path")
+```
+
+```{r}
+#| label: own-congeneric-lines
+#| fig-width: 7
+#| fig-height: 5
+#| fig-alt: "Liniendiagramm desselben tau-kongenerischen Modells. Links sind die vier Geraden verschieden steil, am steilsten die von Item 2, am flachsten die von Item 1; die Gerade von Item 1 schneidet die von Item 4 bei eta gleich minus 1. Rechts streuen die Fehler unterschiedlich stark, bei Item 1 am wenigsten und bei Item 3 am meisten."
+x |> plot()
+```
+
+Die Ladungen unterscheiden sich, deshalb sind die Geraden verschieden steil, am steilsten bei $x_2$ mit $\lambda_2 = 1.0$, am flachsten bei $x_1$ mit $\lambda_1 = 0.4$. In der Tabelle sind daher alle sechs Kovarianzen verschieden, etwa $0.7 \cdot 0.8 = 0.56$ für $x_3$ und $x_4$.
+
 Mit `n` simuliert `simulate_model()` eine Stichprobe dieser Größe. Die Punkte im Liniendiagramm sind dann die Personen der Stichprobe, und die Muster des Modells gelten nur noch ungefähr.
 
 ```{r}
@@ -221,8 +238,27 @@ simulate_model("essentially_tau_equivalent", n_items = 4, n = 300) |> plot()
 
 ## Zum Üben
 
+Das Quiz zeigt Mittelwerte und Kovarianzmatrix eines zufällig gezogenen Messmodells, und Sie bestimmen, welches Modell es ist. Sie starten es in R mit:
+
 ```r
 irtea::play_roulette()
 ```
 
-Das Quiz zeigt in jeder Runde Mittelwerte und Kovarianzmatrix eines zufällig gezogenen Messmodells, und Sie bestimmen, welches Modell es ist; weitere Optionen finden Sie auf der Seite [R-Paket](../package.qmd).
+Bis zu Ihrer Antwort sieht eine Runde etwa so aus:
+
+```{r}
+#| label: roulette-round
+#| echo: false
+# one round up to the prompt: the answer q ends it before any feedback
+answer_quit <- function(prompt) {
+  cat(prompt)
+  "q"
+}
+set.seed(2)
+shown <- capture.output(
+  irtea:::run_roulette(1, n_items = 3:6, n = NULL, read = answer_quit)
+)
+cat(shown[-1], sep = "\n")
+```
+
+Sie tippen den Buchstaben des Modells ein und drücken die Eingabetaste; das Quiz sagt Ihnen dann, ob Ihre Antwort richtig war, und begründet es. Voreingestellt ist eine Runde; mit `irtea::play_roulette(rounds = 5)` spielen Sie fünf Runden hintereinander. Weitere Optionen finden Sie auf der Seite [R-Paket](../package.qmd).

@@ -311,7 +311,7 @@ Für A, C, D und E, weil sie mindestens essenziell tau-äquivalent sind. In Vers
 :::
 
 ::: {.callout-note title="Hinweis"}
-Wenn Sie das Erkennen von Messmodellen weiter üben möchten, starten Sie in R das Quiz `irtea::play_roulette()`. Es zeigt in jeder Runde neue Mittelwerte und Kovarianzmatrizen und gibt Ihnen nach jeder Antwort eine Rückmeldung. Installation und weitere Optionen finden Sie auf der Seite [R-Paket](../package.qmd). Wie die fünf Messmodelle als Pfad- und Liniendiagramm aussehen, zeigt [Kapitel 14](extras.qmd).
+Wenn Sie das Erkennen von Messmodellen weiter üben möchten, starten Sie in R das Quiz `irtea::play_roulette()`. Es zeigt Mittelwerte und Kovarianzmatrix eines zufällig gezogenen Messmodells und gibt Ihnen nach Ihrer Antwort eine Rückmeldung; mit `irtea::play_roulette(rounds = 5)` spielen Sie fünf Runden hintereinander. Installation und weitere Optionen finden Sie auf der Seite [R-Paket](../package.qmd). Wie die fünf Messmodelle als Pfad- und Liniendiagramm aussehen, zeigt [Kapitel 14](extras.qmd).
 :::
 
 ::: {#exr-construct-validity}

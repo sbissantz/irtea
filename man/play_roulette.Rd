@@ -4,10 +4,12 @@
 \alias{play_roulette}
 \title{Messmodelle erkennen üben}
 \usage{
-play_roulette(rounds = 5, n_items = 3:6, n = NULL)
+play_roulette(rounds = 1, n_items = 3:6, n = NULL)
 }
 \arguments{
-\item{rounds}{Anzahl der Runden.}
+\item{rounds}{Anzahl der Runden, voreingestellt eine. Bei mehr als einer
+Runde nennt die Ausgabe die Nummer jeder Runde und am Ende, wie viele
+Messmodelle Sie richtig erkannt haben.}
 
 \item{n_items}{Mögliche Anzahlen von Items, 3 bis 6; in jeder Runde wird
 eine davon gezogen.}
@@ -20,14 +22,18 @@ Unsichtbar ein Data Frame mit einer Zeile pro gespielter Runde
 (\code{model}, \code{answer}, \code{correct}).
 }
 \description{
-Ein Quiz für die Konsole: In jeder Runde zeigt die Funktion Mittelwerte und
+Ein Quiz für die Konsole: Die Funktion zeigt Mittelwerte und
 Kovarianzmatrix von Items, die einem zufällig gezogenen Messmodell folgen
 (siehe \code{\link[=simulate_model]{simulate_model()}}). Sie tippen den Buchstaben des Modells ein und
-erhalten eine Rückmeldung mit Begründung. Mit \code{q} beenden Sie das Quiz
-vorzeitig.
+erhalten eine Rückmeldung mit Begründung. Voreingestellt ist eine Runde;
+mit \code{play_roulette(rounds = 5)} spielen Sie fünf Runden hintereinander. Mit
+\code{q} beenden Sie das Quiz vorzeitig.
 }
 \examples{
 if (interactive()) {
   play_roulette()
+
+  # fünf Runden hintereinander
+  play_roulette(rounds = 5)
 }
 }
