@@ -123,7 +123,7 @@ test_that("summary() of a sample names its size and shows the true values", {
   printed <- capture.output(print(s))
   expect_identical(
     printed[2],
-    "Stichprobe mit n = 300; die Parameter sind die wahren Werte des Modells."
+    "Stichprobe mit n = 300; die Parameter stammen aus dem Modell, nicht aus der Stichprobe."
   )
   expect_length(printed, 4 + 4)
 

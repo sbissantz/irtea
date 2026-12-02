@@ -17,7 +17,7 @@ set.seed(14)
 
 {{< include _revision-note.qmd >}}
 
-Dieses Kapitel enthält keine Aufgaben. Es zeigt die fünf Messmodelle der Klassischen Testtheorie, die Sie in [Kapitel 13](guete-ii-ex.qmd) an Mittelwerten und Kovarianzmatrizen erkannt haben, als Bilder: jedes Modell als Pfaddiagramm mit seinen Parametern und als Liniendiagramm mit simulierten Personen. Alle Grafiken stammen aus dem R-Paket `irtea`. Wie Sie es installieren, steht auf der Seite [R-Paket](../package.qmd); danach laden Sie es mit:
+Dieses Kapitel enthält keine Aufgaben. Es zeigt die fünf Messmodelle der Klassischen Testtheorie, die Sie in [Kapitel 13](guete-ii-ex.qmd) an Mittelwerten und Kovarianzmatrizen erkannt haben, als Bilder: jedes Modell als Pfaddiagramm mit seinen Parametern und als Liniendiagramm mit simulierten Personen. Alle Grafiken stammen aus dem R-Paket `irtea`. Wie Sie es installieren, steht auf der Seite [R-Paket](../package.qmd). Haben Sie es schon früher installiert, etwa für Kapitel 13, installieren Sie es erneut, denn dieses Kapitel braucht die aktuelle Version. Danach laden Sie es mit:
 
 ```{r}
 #| label: load-package
@@ -32,11 +32,11 @@ $$
 x_{ij} = \alpha_j + \lambda_j \cdot \eta_i + \varepsilon_{ij}
 $$
 
-Dabei ist $\alpha_j$ der Achsenabschnitt (Interzept) des Items, $\lambda_j$ seine Ladung, $\eta_i$ der Wert der Person auf der latenten Variable und $\varepsilon_{ij}$ der Messfehler; die Fehler eines Items haben die Fehlervarianz $Var(\varepsilon_j)$. Die Grafiken und die Folien der Übung lassen den Personenindex weg und nummerieren die Items mit $x_1, x_2, \dots$; im Lollipop-Plot ist jeder Punkt eine Person.
+Dabei ist $\alpha_j$ der Achsenabschnitt (Interzept) des Items, $\lambda_j$ seine Ladung, $\eta_i$ der Wert der Person auf der latenten Variable und $\varepsilon_{ij}$ der Messfehler; die Fehler eines Items haben die Fehlervarianz $Var(\varepsilon_j)$. Die Grafiken und die Folien der Übung lassen den Personenindex weg und nummerieren die Items mit $x_1, x_2, \dots$; im Liniendiagramm ist jeder Punkt eine Person. In den Grafiken stehen $i$ und $j$ dagegen für zwei Items, etwa in $\alpha_i \neq \alpha_j$.
 
 ## Die fünf Modelle
 
-Zu jedem Modell erzeugt der Code ein Objekt `x` und zeigt es auf vier Arten: `x` gibt Mittelwerte und Kovarianzmatrix aus wie in Kapitel 13, `summary(x)` die Parameter der Items; darauf folgen das Pfaddiagramm und das Liniendiagramm. Das Pfaddiagramm zeigt die Parameter: Parameter, die bei allen Items gleich sind, stehen ohne Index. Das Liniendiagramm zeigt links für jedes Item die Gerade $\alpha_j + \lambda_j \cdot \eta$ mit den Antworten von 200 simulierten Personen, rechts deren Fehler. Mit `idealized = TRUE` sind die Parameter fest gewählt, sodass sich das Muster leicht erkennen lässt. Die Personen werden zufällig gezogen; wenn Sie den Code selbst ausführen, liegen die Punkte daher etwas anders.
+Zu jedem Modell erzeugt der Code ein Objekt `x` und zeigt es auf vier Arten: `x` gibt Mittelwerte und Kovarianzmatrix aus wie in Kapitel 13, `summary(x)` die Parameter der Items; darauf folgen das Pfaddiagramm und das Liniendiagramm. Das Pfaddiagramm zeigt die Parameter: Parameter, die bei allen Items gleich sind, stehen ohne Index. Das Liniendiagramm zeigt links für jedes Item die Gerade $\tau_j = \alpha_j + \lambda_j \cdot \eta$: den wahren Wert, also den Erwartungswert der Antworten bei diesem $\eta$. Jeder Punkt ist die beobachtete Antwort $x_j = \tau_j + \varepsilon_j$ einer von 200 simulierten Personen, der Strich zur Geraden ihr Fehler; das rechte Feld zeigt die Fehler je Item. Mit `idealized = TRUE` sind die Parameter fest gewählt, sodass sich das Muster leicht erkennen lässt. Die Personen werden zufällig gezogen; wenn Sie den Code selbst ausführen, liegen die Punkte daher etwas anders.
 
 Die Tabelle, die `x` ausgibt, folgt aus den Parametern, die `summary(x)` zeigt. Die latente Variable $\eta$ hat den Mittelwert 0 und die Varianz 1, die Fehler haben den Mittelwert 0 und hängen weder mit $\eta$ noch untereinander zusammen. Daraus folgt:
 

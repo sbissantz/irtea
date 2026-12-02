@@ -13,6 +13,8 @@ install.packages("pak")
 pak::pak("sbissantz/irtea")
 ```
 
+Haben Sie `irtea` schon früher installiert, führen Sie `pak::pak("sbissantz/irtea")` erneut aus, um die aktuelle Version zu erhalten; welche Version installiert ist, zeigt `packageVersion("irtea")`.
+
 ## Datensätze
 
 | Datensatz | Inhalt | Übungsheft |
@@ -32,7 +34,7 @@ data(personality_items, package = "irtea")
 | Funktion | Zweck | Übungsheft |
 |----------|-------|------------|
 | `simulate_model()` | Erzeugt Mittelwerte und Kovarianzmatrix von Items, die einem der fünf Messmodelle der Klassischen Testtheorie folgen; `summary()` zeigt die Parameter des Modells, `plot()` zeichnet es als Linien- oder Pfaddiagramm | [Kapitel 13](workbook/guete-ii-ex.qmd), [Kapitel 14](workbook/extras.qmd) |
-| `play_roulette()` | Quiz in der Konsole: Erkennen Sie das Messmodell? | [Kapitel 13](workbook/guete-ii-ex.qmd) |
+| `play_roulette()` | Quiz in der Konsole: Erkennen Sie das Messmodell? | [Kapitel 13](workbook/guete-ii-ex.qmd), [Kapitel 14](workbook/extras.qmd) |
 
 Das Quiz starten Sie mit:
 

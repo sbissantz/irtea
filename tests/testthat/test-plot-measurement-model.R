@@ -285,6 +285,26 @@ test_that("plot() restores the graphics parameters it changes", {
   }
 })
 
+test_that("plot() restores the graphics parameters in a tiny plot", {
+  # the default margins do not fit, so the caller's plt is invalid
+  x <- simulate_model("parallel", idealized = TRUE)
+  cases <- list(
+    list(inches = 0.5, type = "path"),
+    list(inches = 1, type = "path"),
+    list(inches = 1, type = "lines")
+  )
+  for (case in cases) {
+    grDevices::pdf(NULL, width = case$inches, height = case$inches)
+    before <- graphics::par(no.readonly = TRUE)
+    set.seed(35)
+    expect_no_error(plot(x, type = case$type))
+    after <- graphics::par(no.readonly = TRUE)
+    grDevices::dev.off()
+    kept <- setdiff(names(before), c("usr", "xaxp", "yaxp"))
+    expect_identical(after[kept], before[kept])
+  }
+})
+
 test_that("plot() fills the caller's next cell of par(mfrow)", {
   grDevices::pdf(NULL, width = 10, height = 8)
   on.exit(grDevices::dev.off())

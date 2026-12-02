@@ -32,9 +32,10 @@ Farbe.
 \section{Liniendiagramm}{
 
 Das linke Feld zeigt für jedes Item \eqn{i} die Gerade
-\eqn{\alpha_i + \lambda_i \eta}{alpha_i + lambda_i eta}, die erwartete
-Antwort in Abhängigkeit von der latenten Variable \eqn{\eta}. Die Punkte
-sind die Antworten der Personen, die dünnen Striche von den Punkten zur
+\eqn{\alpha_i + \lambda_i \eta}{alpha_i + lambda_i eta}: den wahren Wert
+\eqn{\tau_i}{tau_i}, also den Erwartungswert der Antworten in Abhängigkeit
+von der latenten Variable \eqn{\eta}. Die Punkte sind die beobachteten
+Antworten der Personen, die dünnen Striche von den Punkten zur
 Geraden ihre Fehler \eqn{\varepsilon_i}{epsilon_i}. Die Punkte eines Items
 sind leicht seitlich versetzt, damit die Striche einer Person nebeneinander
 stehen. Items mit gleichem Achsenabschnitt und gleicher Ladung liegen auf

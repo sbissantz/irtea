@@ -18,6 +18,13 @@ record_path_diagram <- function(x) {
     rect = function(xleft, ybottom, xright, ytop, col = NA, ...) {
       if (identical(col, "white")) {
         drawn$labels <<- cbind(xleft, xright, ybottom, ytop)
+      } else {
+        drawn$boxes[[length(drawn$boxes) + 1]] <<- c(
+          xleft,
+          xright,
+          ybottom,
+          ytop
+        )
       }
       graphics::rect(xleft, ybottom, xright, ytop, col = col, ...)
     },
@@ -43,6 +50,105 @@ is_apart <- function(boxes) {
     b <- boxes[pair[2], ]
     a[2] <= b[1] || b[2] <= a[1] || a[4] <= b[3] || b[4] <= a[3]
   }))
+}
+
+# Length of each segment (rows: x0, y0, x1, y1) inside the box (left, right,
+# bottom, top), by Liang-Barsky clipping.
+clip_segments <- function(segments, box) {
+  start <- segments[, 1:2, drop = FALSE]
+  delta <- segments[, 3:4, drop = FALSE] - start
+  enter <- rep(0, nrow(segments))
+  leave <- rep(1, nrow(segments))
+  outside <- rep(FALSE, nrow(segments))
+  sides <- list(
+    list(p = -delta[, 1], q = start[, 1] - box[1]),
+    list(p = delta[, 1], q = box[2] - start[, 1]),
+    list(p = -delta[, 2], q = start[, 2] - box[3]),
+    list(p = delta[, 2], q = box[4] - start[, 2])
+  )
+  for (side in sides) {
+    parallel <- side$p == 0
+    outside <- outside | (parallel & side$q < 0)
+    t <- side$q / side$p
+    entering <- !parallel & side$p < 0
+    leaving <- !parallel & side$p > 0
+    enter[entering] <- pmax(enter[entering], t[entering])
+    leave[leaving] <- pmin(leave[leaving], t[leaving])
+  }
+  inside <- pmax(0, leave - enter) * sqrt(rowSums(delta^2))
+  inside[outside] <- 0
+  inside
+}
+
+# The arrows drawn by arrows(): shafts and the two strokes of each head, with
+# the arrow's number as owner.
+trace_arrows <- function(args) {
+  shafts <- cbind(args[[1]], args[[2]], args[[3]], args[[4]])
+  back <- atan2(shafts[, 2] - shafts[, 4], shafts[, 1] - shafts[, 3])
+  heads <- lapply(c(-1, 1) * pi / 6, \(turn) {
+    cbind(
+      shafts[, 3],
+      shafts[, 4],
+      shafts[, 3] + args$length * cos(back + turn),
+      shafts[, 4] + args$length * sin(back + turn)
+    )
+  })
+  owner <- seq_len(nrow(shafts))
+  list(segments = rbind(shafts, heads[[1]], heads[[2]]), owner = rep(owner, 3))
+}
+
+# The outlines of the shapes: polygons and item boxes, as segments.
+trace_shapes <- function(drawn) {
+  polygons <- lapply(drawn$shapes, \(shape) {
+    x <- c(shape$x, shape$x[1])
+    y <- c(shape$y, shape$y[1])
+    cbind(utils::head(x, -1), utils::head(y, -1), x[-1], y[-1])
+  })
+  boxes <- lapply(drawn$boxes, \(b) {
+    cbind(
+      b[c(1, 2, 2, 1)],
+      b[c(3, 3, 4, 4)],
+      b[c(2, 2, 1, 1)],
+      b[c(3, 4, 4, 3)]
+    )
+  })
+  do.call(rbind, c(polygons, boxes))
+}
+
+# Labels whose box touches a line or text that is not their own: arrows and
+# arrow heads, shape outlines, and the text of x, epsilon, 1 and eta. The
+# boxes are the white backgrounds and the text of the error variances, widened
+# by half the arrows' line width.
+find_label_hits <- function(drawn) {
+  labels <- vapply(drawn$text, \(text) text$label, "")
+  texts <- do.call(rbind, lapply(drawn$text, \(text) text$box))
+  on_arrows <- grepl("^(alpha|lambda)", labels)
+  below_errors <- grepl("^Var", labels)
+  boxes <- rbind(drawn$labels, texts[below_errors, , drop = FALSE])
+  label_names <- c(labels[on_arrows], labels[below_errors])
+  # the labels on the arrows come in the arrows' order: alpha, then lambda;
+  # the error variances own no arrow
+  owners <- c(seq_len(sum(on_arrows)), rep(0, sum(below_errors)))
+  half_line <- drawn$arrows$lwd / 96 / 2
+  arrows <- trace_arrows(drawn$arrows)
+  shapes <- trace_shapes(drawn)
+  others <- texts[!on_arrows & !below_errors, , drop = FALSE]
+  hits <- character(0)
+  for (k in seq_len(nrow(boxes))) {
+    box <- boxes[k, ] + c(-1, 1, -1, 1) * half_line
+    foreign <- arrows$owner != owners[k]
+    on_text <- !(box[2] <= others[, 1] |
+      others[, 2] <= box[1] |
+      box[4] <= others[, 3] |
+      others[, 4] <= box[3])
+    touched <- any(clip_segments(arrows$segments[foreign, ], box) > 0) ||
+      any(clip_segments(shapes, box) > 0) ||
+      any(on_text)
+    if (touched) {
+      hits <- c(hits, label_names[k])
+    }
+  }
+  hits
 }
 
 test_that("labels show equal parameters without index, free ones with", {
@@ -114,6 +220,65 @@ test_that("labels neither overlap nor leave the plot region", {
   }
 })
 
+test_that("labels touch no arrow but their own, no shape and no other text", {
+  # the chapter's size as a PNG at 192 pixels per inch, a smaller plot, and
+  # cells of par(mfrow)
+  cells <- list(
+    list(device = "png", size = c(7, 5.5), mfrow = c(1, 1)),
+    list(device = "pdf", size = c(7, 5.5), mfrow = c(1, 1)),
+    list(device = "pdf", size = c(5, 4), mfrow = c(1, 1)),
+    list(device = "pdf", size = c(7, 5.5), mfrow = c(1, 2)),
+    list(device = "pdf", size = c(7, 5.5), mfrow = c(2, 2))
+  )
+  if (!capabilities("png")) {
+    cells <- cells[-1]
+  }
+  set.seed(36)
+  for (cell in cells) {
+    if (cell$device == "png") {
+      grDevices::png(
+        tempfile(fileext = ".png"),
+        width = cell$size[1],
+        height = cell$size[2],
+        units = "in",
+        res = 192
+      )
+    } else {
+      grDevices::pdf(NULL, width = cell$size[1], height = cell$size[2])
+    }
+    graphics::par(mfrow = cell$mfrow)
+    for (n_items in 3:6) {
+      for (model in models) {
+        for (idealized in c(TRUE, FALSE)) {
+          x <- simulate_model(model, n_items = n_items, idealized = idealized)
+          drawn <- record_path_diagram(x)
+          case <- sprintf(
+            "%s %s, mfrow %s, %d items, %s, idealized %s",
+            cell$device,
+            paste(cell$size, collapse = " x "),
+            paste(cell$mfrow, collapse = " x "),
+            n_items,
+            model,
+            idealized
+          )
+          expect_identical(find_label_hits(drawn), character(0), info = case)
+          boxes <- drawn$labels
+          usr <- drawn$usr
+          expect_true(
+            all(boxes[, 1] >= usr[1] & boxes[, 2] <= usr[2]),
+            info = case
+          )
+          expect_true(
+            all(boxes[, 3] >= usr[3] & boxes[, 4] <= usr[4]),
+            info = case
+          )
+        }
+      }
+    }
+    grDevices::dev.off()
+  }
+})
+
 test_that("the layout keeps labels apart in any region shape", {
   grDevices::pdf(NULL)
   on.exit(grDevices::dev.off())
@@ -122,7 +287,8 @@ test_that("the layout keeps labels apart in any region shape", {
   for (n_items in 3:6) {
     x <- simulate_model("tau_congeneric", n_items = n_items, idealized = TRUE)
     sizes <- measure_path_labels(make_path_labels(x), n_items)
-    for (aspect in list(NULL, 0.3, 0.7, 1, 2)) {
+    # from wide to tall, past the largest lift
+    for (aspect in list(NULL, 0.3, 0.5, 0.7, 0.8, 1, 1.2, 1.5, 2)) {
       diagram <- place_path_diagram(
         n_items,
         label = sizes$label / line,
@@ -139,6 +305,21 @@ test_that("the layout keeps labels apart in any region shape", {
       expect_true(is_apart(boxes))
       expect_true(all(boxes[, 1] >= 0 & boxes[, 2] <= diagram$size[1]))
       expect_true(all(boxes[, 3] >= 0 & boxes[, 4] <= diagram$size[2]))
+
+      # labels on the arrows stay clear of the other arrows; arrow heads are
+      # at most half a line long
+      arrows <- diagram$arrows
+      lines <- trace_arrows(list(
+        arrows$x0,
+        arrows$y0,
+        arrows$x1,
+        arrows$y1,
+        length = 0.5
+      ))
+      for (k in which(labels$kind != "error_var")) {
+        foreign <- lines$segments[lines$owner != k, ]
+        expect_true(all(clip_segments(foreign, boxes[k, ]) == 0))
+      }
     }
   }
 })

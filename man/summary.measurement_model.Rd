@@ -35,15 +35,15 @@ Mittelwerte und Kovarianzmatrix.
 }
 \details{
 Enthält \code{object} eine Stichprobe (mit \code{n} erzeugt), nennt die Ausgabe
-deren Größe. Die Parameter sind auch dann die wahren Werte des Modells,
-aus dem die Stichprobe stammt, keine Schätzungen aus der Stichprobe.
+deren Größe. Die Parameter stammen auch dann aus dem Modell, aus dem die
+Stichprobe gezogen wurde; es sind keine Schätzungen aus der Stichprobe.
 }
 \examples{
 x <- simulate_model("essentially_tau_equivalent", idealized = TRUE)
 x
 summary(x)
 
-# simulierte Stichprobe: die Parameter sind die wahren Werte des Modells
+# simulierte Stichprobe: die Parameter stammen aus dem Modell
 set.seed(1)
 simulate_model("tau_congeneric", n = 300) |> summary()
 }

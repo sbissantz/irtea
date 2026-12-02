@@ -9,9 +9,10 @@
 #'
 #' @section Liniendiagramm:
 #' Das linke Feld zeigt für jedes Item \eqn{i} die Gerade
-#' \eqn{\alpha_i + \lambda_i \eta}{alpha_i + lambda_i eta}, die erwartete
-#' Antwort in Abhängigkeit von der latenten Variable \eqn{\eta}. Die Punkte
-#' sind die Antworten der Personen, die dünnen Striche von den Punkten zur
+#' \eqn{\alpha_i + \lambda_i \eta}{alpha_i + lambda_i eta}: den wahren Wert
+#' \eqn{\tau_i}{tau_i}, also den Erwartungswert der Antworten in Abhängigkeit
+#' von der latenten Variable \eqn{\eta}. Die Punkte sind die beobachteten
+#' Antworten der Personen, die dünnen Striche von den Punkten zur
 #' Geraden ihre Fehler \eqn{\varepsilon_i}{epsilon_i}. Die Punkte eines Items
 #' sind leicht seitlich versetzt, damit die Striche einer Person nebeneinander
 #' stehen. Items mit gleichem Achsenabschnitt und gleicher Ladung liegen auf
@@ -101,9 +102,10 @@ plot.measurement_model <- function(
 
   # layout() cannot be saved with par(), so the plot never calls it: it takes
   # the caller's next cell and places its panels inside that cell with
-  # par(plt). Only the parameters set here are restored, in this order:
-  # setting mar recomputes plt from the text size, and setting it last gives
-  # the caller's next plot its margins back.
+  # par(plt). Only the parameters set here are restored, mar last: setting
+  # mar recomputes plt from the margins and gives the caller's next plot its
+  # margins back. plt itself is not restored; in a tiny cell the caller's plt
+  # can be invalid, and setting it would fail before mar is restored.
   old_par <- par(c(
     "cex",
     "col.axis",
@@ -115,7 +117,6 @@ plot.measurement_model <- function(
     "tcl",
     "cex.main",
     "font.main",
-    "plt",
     "mar"
   ))
   on.exit(par(old_par))
