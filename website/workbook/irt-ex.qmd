@@ -47,8 +47,6 @@ lik_hand <- function(theta, x, beta) {
 loglik_hand <- function(theta, x, beta) log(lik_hand(theta, x, beta))
 ```
 
-{{< include _revision-note.qmd >}}
-
 In diesem Kapitel üben Sie das Rasch-Modell [@moosbrugger2020]. Sie berechnen von Hand Lösungswahrscheinlichkeiten, Likelihoods und die Testinformation für einen Test aus vier Items mit bekannten Itemparametern. In @exr-rasch-r sehen Sie, wie das Modell in R für einen echten Datensatz geschätzt werden kann, und lernen, den Output zu interpretieren.
 
 ::: {#exr-rasch-basics}

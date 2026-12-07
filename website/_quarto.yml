@@ -32,6 +32,8 @@ website:
             text: "05 Klassische Testtheorie"
           - href: slides/diagnostic-i-inp.qmd
             text: "06 Diagnostische Rechenkompetenzen I"
+          - href: slides/irt-inp.qmd
+            text: "07 Item-Response-Theorie"
           - href: slides/efa-inp.qmd
             text: "08 Exploratorische Faktorenanalyse"
       - text: Übungsheft

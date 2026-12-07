@@ -238,7 +238,7 @@ set.seed(2026)
 simulate_model("essentially_tau_equivalent", n_items = 4, n = 300) |> plot()
 ```
 
-## Zum Üben
+## Ex-R-cise
 
 Das Quiz zeigt Mittelwerte und Kovarianzmatrix eines zufällig gezogenen Messmodells, und Sie bestimmen, welches Modell es ist. Sie starten es in R mit:
 
