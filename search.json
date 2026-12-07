@@ -252,6 +252,188 @@
     "text": "Literatur\n\n\nBandalos, D. L. (2018). Measurement theory and applications for the social sciences. Guilford Press.\n\n\nMoosbrugger, H., & Kelava, A. (Hrsg.). (2020). Testtheorie und Fragebogenkonstruktion (3. Aufl.). Springer Berlin Heidelberg. https://doi.org/10.1007/978-3-662-61532-4"
   },
   {
+    "objectID": "slides/irt-inp.html#semesterübersicht",
+    "href": "slides/irt-inp.html#semesterübersicht",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Semesterübersicht",
+    "text": "Semesterübersicht\n\n\n\n\n\n\n\n\nNr.\nDatum\nThema\n\n\n\n\n1\nab 20.10.\nRechenkompetenzen\n\n\n2\nab 27.10.\nGütekriterien I\n\n\n3\nab 03.11.\nSchritte der Testkonstruktion\n\n\n4\nab 10.11.\nErstellung eines Testentwurfs\n\n\n\n\nLektürewoche\n\n\n5\nab 24.11.\nDiagnostische Rechenkompetenzen I\n\n\n6\nab 01.12.\nKlassische Testtheorie\n\n\n7\nab 08.12.\nItem-Response-Theorie\n\n\n8\nab 15.12.\nExploratorische Faktorenanalyse I\n\n\n\n\nWeihnachtsferien\n\n\n9\nab 05.01.\nExploratorische Faktorenanalyse II\n\n\n10\nab 12.01.\nItemanalyse I\n\n\n11\nab 19.01.\nItemanalyse II, Itemselektion und Testrevision\n\n\n12\nab 26.01.\nDiagnostische Rechenkompetenzen II\n\n\n13\nab 02.02.\nGütekriterien II"
+  },
+  {
+    "objectID": "slides/irt-inp.html#item-response-theorie",
+    "href": "slides/irt-inp.html#item-response-theorie",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Item-Response-Theorie",
+    "text": "Item-Response-Theorie\n\n\n\n\n\n\n\n\nAnnahme\n\n\nEine oder mehrere latente Fähigkeiten beeinflussen die Wahrscheinlichkeit, dass ein bestimmtes Testverhalten gezeigt wird.\n\n\n\n\nLatente Fähigkeit/Eigenschaft nicht beobachtbar\nTestverhalten (Antworten auf die Items) beobachtbar\n\n\n\n\n\n\n\n\n\nFähigkeit/EigenschaftItem 1Item 2Item 3"
+  },
+  {
+    "objectID": "slides/irt-inp.html#item-response-theorie-1",
+    "href": "slides/irt-inp.html#item-response-theorie-1",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Item-Response-Theorie",
+    "text": "Item-Response-Theorie\n\nErlaubt es, Personen und Items auf einem latenten Kontinuum zu verorten\nBesonderheit: dichotome (oder auch kategorial geordnete) Antworten\nIdee: Lösungswahrscheinlichkeit eines Items ist abhängig von der latenten Merkmalsausprägung einer Person und der Aufgabenschwierigkeit\nModelle:\n\nRasch-Modell (1PL)\nBirnbaum-Modell (2PL)\n3PL-Modelle, …"
+  },
+  {
+    "objectID": "slides/irt-inp.html#rasch-modell-1",
+    "href": "slides/irt-inp.html#rasch-modell-1",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Rasch-Modell",
+    "text": "Rasch-Modell\nAnnahmen\n\nEine kontinuierliche latente Variable, die das interessierende Konstrukt repräsentiert\nErfassung des Konstrukts mithilfe von dichotomen Items\nSchätzung von Personenfähigkeit und Itemschwierigkeit auf einer gemeinsamen Skala"
+  },
+  {
+    "objectID": "slides/irt-inp.html#rasch-modell-2",
+    "href": "slides/irt-inp.html#rasch-modell-2",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Rasch-Modell",
+    "text": "Rasch-Modell\n\n\n\n\n\n\n\n\nAbbildung 1: Latentes Kontinuum mit einer Person und fünf Items (nach De Ayala, 2009, S. 12)"
+  },
+  {
+    "objectID": "slides/irt-inp.html#rasch-modell-3",
+    "href": "slides/irt-inp.html#rasch-modell-3",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Rasch-Modell",
+    "text": "Rasch-Modell\nModellgleichung\n\\[\nP(u_{ij} = 1 \\mid \\theta_i, \\beta_j) = \\frac{e^{\\theta_i - \\beta_j}}{1 + e^{\\theta_i - \\beta_j}}\n\\tag{1}\\]\n\n\\(\\theta\\): latente Variable (Fähigkeit/Eigenschaft)\n\\(\\beta\\): Itemschwierigkeit\n\nModelliert wird die Wahrscheinlichkeit, dass Person \\(i\\) mit Fähigkeit \\(\\theta_i\\) ein Item \\(j\\) mit der Schwierigkeit \\(\\beta_j\\) löst."
+  },
+  {
+    "objectID": "slides/irt-inp.html#rasch-modell-4",
+    "href": "slides/irt-inp.html#rasch-modell-4",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Rasch-Modell",
+    "text": "Rasch-Modell\n\n\nItem Characteristic Curve (ICC)\nVerlauf der Lösungswahrscheinlichkeit für ein Item in Abhängigkeit von der Personenfähigkeit"
+  },
+  {
+    "objectID": "slides/irt-inp.html#rasch-modell-5",
+    "href": "slides/irt-inp.html#rasch-modell-5",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Rasch-Modell",
+    "text": "Rasch-Modell\nAnnahmen und Eigenschaften\n\nSuffiziente Statistiken\nEindimensionalität\nLokale stochastische Unabhängigkeit\nSpezifische Objektivität"
+  },
+  {
+    "objectID": "slides/irt-inp.html#rasch-modell-6",
+    "href": "slides/irt-inp.html#rasch-modell-6",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Rasch-Modell",
+    "text": "Rasch-Modell\nNormierung und Messniveau\n\nSkala der Personenfähigkeiten und Itemschwierigkeiten ist eine latente Skala \\(\\rightarrow\\) Skala besitzt keinen natürlichen Ursprung\nBei der Normierung wird der Nullpunkt festgelegt\n\n\n\nSummennormierung\nSumme der Itemschwierigkeiten als Nullpunkt:\n\\[\n\\sum_{j=1}^{m} \\beta_j = 0\n\\tag{2}\\]\n\nMittelpunktsnormierung\nDie durchschnittliche Fähigkeit der Personen wird als Nullpunkt festgelegt:\n\\[\n\\mu_\\theta = 0\n\\tag{3}\\]\n\n\\(\\theta &gt; 0\\): überdurchschnittlich\n\\(\\theta &lt; 0\\): unterdurchschnittlich"
+  },
+  {
+    "objectID": "slides/irt-inp.html#pl--2pl--und-3pl-modell",
+    "href": "slides/irt-inp.html#pl--2pl--und-3pl-modell",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "1PL-, 2PL- und 3PL-Modell",
+    "text": "1PL-, 2PL- und 3PL-Modell\n\n\n\n\n\n\n\n\nAbbildung 2: Itemcharakteristische Kurven im 1PL-, 2PL- und 3PL-Modell"
+  },
+  {
+    "objectID": "slides/irt-inp.html#literatur",
+    "href": "slides/irt-inp.html#literatur",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Literatur",
+    "text": "Literatur\n\n\nDe Ayala, R. J. (2009). The Theory and Practice of Item Response Theory. Guilford Press."
+  },
+  {
+    "objectID": "slides/efa-inp.html#semesterübersicht",
+    "href": "slides/efa-inp.html#semesterübersicht",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Semesterübersicht",
+    "text": "Semesterübersicht\n\n\n\n\n\n\n\n\nNr.\nDatum\nThema\n\n\n\n\n1\nab 20.10.\nEinführung & Rechenkompetenzen\n\n\n2\nab 27.10.\nRechenkompetenzen\n\n\n3\nab 03.11.\nGütekriterien\n\n\n4\nab 10.11.\nSchritte der Testkonstruktion & Erstellung eines Testentwurfs\n\n\n\n\nLektürewoche\n\n\n5\nab 24.11.\nKlassische Testtheorie\n\n\n6\nab 01.12.\nDiagnostische Rechenkompetenzen I\n\n\n7\nab 08.12.\nItem-Response-Theorie\n\n\n8\nab 15.12.\nExploratorische Faktorenanalyse I\n\n\n\n\nWeihnachtsferien\n\n\n9\nab 05.01.\nExploratorische Faktorenanalyse II\n\n\n10\nab 12.01.\nItemanalyse I\n\n\n11\nab 19.01.\nItemanalyse II, Itemselektion und Testrevision\n\n\n12\nab 26.01.\nDiagnostische Rechenkompetenzen II\n\n\n13\nab 02.02.\nGütekriterien II"
+  },
+  {
+    "objectID": "slides/efa-inp.html#datenreduktion-vs.-struktursuche",
+    "href": "slides/efa-inp.html#datenreduktion-vs.-struktursuche",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Datenreduktion vs. Struktursuche",
+    "text": "Datenreduktion vs. Struktursuche\n\nDatenreduktion\n\nz. B. Hauptkomponentenanalyse\nz. B. Clusteranalyse\n\nStruktursuche\n\nz. B. explorative Likert-Skalierung\nz. B. Hauptachsenanalyse\nz. B. Maximum-Likelihood-Faktorenanalyse"
+  },
+  {
+    "objectID": "slides/efa-inp.html#faktorenanalyse-disclaimer",
+    "href": "slides/efa-inp.html#faktorenanalyse-disclaimer",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Faktorenanalyse: Disclaimer",
+    "text": "Faktorenanalyse: Disclaimer\n\nUnfortunately, factor analysis is frequently misunderstood and often misused. Some researchers appear to use factor analysis as a kind of divining rod, hoping to find gold hidden underneath tons of dirt. But there is nothing magical about the technique. . . . Factor analysis will yield meaningful results only when the research was meaningful to begin with. (Gregory, 2015, S. 165)"
+  },
+  {
+    "objectID": "slides/efa-inp.html#faktorenanalyse-ein-hürdenlauf",
+    "href": "slides/efa-inp.html#faktorenanalyse-ein-hürdenlauf",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Faktorenanalyse: ein Hürdenlauf",
+    "text": "Faktorenanalyse: ein Hürdenlauf\n\nExtraktionsproblem\nRotationsproblem\nAnzahl zu extrahierender Faktoren"
+  },
+  {
+    "objectID": "slides/efa-inp.html#minimal-voraussetzungen-der-faktorenanalyse",
+    "href": "slides/efa-inp.html#minimal-voraussetzungen-der-faktorenanalyse",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "(Minimal-)Voraussetzungen der Faktorenanalyse",
+    "text": "(Minimal-)Voraussetzungen der Faktorenanalyse\nIst die Daten- bzw. Korrelationsmatrix zur faktorenanalytischen Auswertung „geeignet“? Ansätze sind u.a.\n\nBartlett-Test\nKaiser-Meyer-Olkin-Kriterium"
+  },
+  {
+    "objectID": "slides/efa-inp.html#extraktionsproblem",
+    "href": "slides/efa-inp.html#extraktionsproblem",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Extraktionsproblem",
+    "text": "Extraktionsproblem\nWie ermittelt man die zur Reproduktion nötigen Faktoren/Komponenten? Ansätze sind u.a.\n\nBestimmung der Hauptkomponenten (PCA)\nIterative Bestimmung der Hauptachsen (PAF)\nSuche nach den plausibelsten Werten (MLFA)"
+  },
+  {
+    "objectID": "slides/efa-inp.html#rotationsproblem",
+    "href": "slides/efa-inp.html#rotationsproblem",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Rotationsproblem",
+    "text": "Rotationsproblem\nWie rotiert man die erhaltene Ladungsmatrix derart, dass eine möglichst einfach interpretierbare Lösung daraus hervorgeht? Ansätze sind u.a.\n\nVisuelle Rotation\nOrthogonale Rotation (z. B. Varimax)\nOblique Rotation (z. B. Oblimin)\n\nDie Entscheidung für eine Rotationsmethode sollte (weitgehend) auf Überlegungen zu Zwischenfaktorkorrelationen basieren!"
+  },
+  {
+    "objectID": "slides/efa-inp.html#problem-der-anzahl-zu-extrahierender-faktoren",
+    "href": "slides/efa-inp.html#problem-der-anzahl-zu-extrahierender-faktoren",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Problem der Anzahl zu extrahierender Faktoren",
+    "text": "Problem der Anzahl zu extrahierender Faktoren\nWie ermittle ich die Anzahl der zu extrahierenden Faktoren, ohne sie zu kennen? Ansätze sind u.a.\n\nKaiser-Guttman-Kriterium\nScree-Test\nHorns Parallelanalyse\nHull-Methode1\nBayesianische exploratorische Faktorenanalyse\n\n\n\n\n\nEine von zahlreichen Weiterentwicklungen der drei „klassischen Verfahren“ (Lorenzo-Seva et al., 2011; Timmerman et al., 2018)."
+  },
+  {
+    "objectID": "slides/efa-inp.html#übungen",
+    "href": "slides/efa-inp.html#übungen",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Übungen",
+    "text": "Übungen\nÜbungen zu diesem Thema: Übungsheft, Kapitel 8 & 9"
+  },
+  {
+    "objectID": "slides/efa-inp.html#literatur",
+    "href": "slides/efa-inp.html#literatur",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "Literatur",
+    "text": "Literatur\n\n\nGregory, R. J. (2015). Psychological Testing: History, Principles, and Applications (7. Aufl.). Pearson.\n\n\nLorenzo-Seva, U., Timmerman, M. E., & Kiers, H. A. L. (2011). The Hull Method for Selecting the Number of Common Factors. Multivariate Behavioral Research, 46(2), 340–364. https://doi.org/10.1080/00273171.2011.564527\n\n\nTimmerman, M. E., Lorenzo-Seva, U., & Ceulemans, E. (2018). The Number of Factors Problem. In P. Irwing, T. Booth, & D. J. Hughes (Hrsg.), The Wiley Handbook of Psychometric Testing (S. 305–324). Wiley. https://doi.org/10.1002/9781118489772.ch11"
+  },
+  {
+    "objectID": "package.html",
+    "href": "package.html",
+    "title": "R-Paket irtea",
+    "section": "",
+    "text": "Das Paket irtea enthält die Datensätze für die Aufgaben im Übungsheft und Funktionen zum Üben."
+  },
+  {
+    "objectID": "package.html#installation",
+    "href": "package.html#installation",
+    "title": "R-Paket irtea",
+    "section": "Installation",
+    "text": "Installation\ninstall.packages(\"pak\")\npak::pak(\"sbissantz/irtea\")\nHaben Sie irtea schon früher installiert, führen Sie pak::pak(\"sbissantz/irtea\") erneut aus, um die aktuelle Version zu erhalten; welche Version installiert ist, zeigt packageVersion(\"irtea\")."
+  },
+  {
+    "objectID": "package.html#datensätze",
+    "href": "package.html#datensätze",
+    "title": "R-Paket irtea",
+    "section": "Datensätze",
+    "text": "Datensätze\n\n\n\nDatensatz\nInhalt\nÜbungsheft\n\n\n\n\npersonality_items\nAntworten von 7 Personen auf 3 Items\nKapitel 1 & 2\n\n\ntest_anxiety\nAntworten von 2000 Personen auf 20 Items zur Prüfungsangst (simuliert)\nKapitel 8 & 9\n\n\nhmt_short\nAntworten von 800 Personen auf die sechs Aufgaben der Kurzform des Hagen Matrices Test, am Computer oder am Smartphone (simuliert)\nKapitel 11\n\n\n\nEinen Datensatz laden Sie mit:\ndata(personality_items, package = \"irtea\")"
+  },
+  {
+    "objectID": "package.html#funktionen",
+    "href": "package.html#funktionen",
+    "title": "R-Paket irtea",
+    "section": "Funktionen",
+    "text": "Funktionen\n\n\n\nFunktion\nZweck\nÜbungsheft\n\n\n\n\nsimulate_model()\nErzeugt Mittelwerte und Kovarianzmatrix von Items, die einem der fünf Messmodelle der Klassischen Testtheorie folgen; summary() zeigt die Parameter des Modells, plot() zeichnet es als Linien- oder Pfaddiagramm\nKapitel 13, Kapitel 14\n\n\nplay_roulette()\nQuiz in der Konsole: Erkennen Sie das Messmodell?\nKapitel 13, Kapitel 14\n\n\n\nDas Quiz starten Sie mit:\nirtea::play_roulette()\nVoreingestellt ist eine Runde; mit play_roulette(rounds = 5) spielen Sie fünf Runden hintereinander und erfahren am Ende, wie viele Messmodelle Sie richtig erkannt haben. Mit play_roulette(n_items = 4) spielen Sie nur mit vier Items, mit play_roulette(n = 300) mit simulierten Stichproben, in denen die Muster nur noch ungefähr gelten.\nMit plot() zeichnen Sie ein Messmodell als Liniendiagramm: links für jedes Item die Gerade mit den Antworten simulierter Personen, rechts deren Fehler. Mit plot(type = \"path\") zeichnen Sie es als Pfaddiagramm mit allen Parametern. Mit idealized = TRUE sind die Parameter fest gewählt, sodass sich das Muster des Modells leicht erkennen lässt:\nirtea::simulate_model(\"tau_equivalent\", idealized = TRUE) |&gt; plot()\nirtea::simulate_model(\"tau_equivalent\", idealized = TRUE) |&gt; plot(type = \"path\")\nKapitel 14 zeigt alle fünf Messmodelle in beiden Darstellungen."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
+    "section": "",
+    "text": "Diese Seite bündelt die Materialien zur Übung B.F.3 an der RPTU Kaiserslautern-Landau.\n\nFolien: die Folien jeder Sitzung als Präsentation (HTML).\nÜbungsheft: Aufgaben zu jedem Thema.\nR-Paket: Datensätze für die Aufgaben, installierbar in R.\n\nEin Link zur PDF-Version der Folien ist auf der Titelfolie."
+  },
+  {
     "objectID": "slides/diagnostic-i-inp.html#semesterübersicht",
     "href": "slides/diagnostic-i-inp.html#semesterübersicht",
     "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
@@ -341,111 +523,6 @@
     "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
     "section": "Literatur",
     "text": "Literatur\n\n\nMoosbrugger, H., & Kelava, A. (Hrsg.). (2020). Testtheorie und Fragebogenkonstruktion (3. Aufl.). Springer Berlin Heidelberg. https://doi.org/10.1007/978-3-662-61532-4\n\n\nSchmidt-Atzert, L., & Amelang, M. (2012). Psychologische Diagnostik (5. Aufl.). Springer Berlin Heidelberg. https://doi.org/10.1007/978-3-642-17001-0\n\n\nZiegler, M., & Bühner, M. (2012). Grundlagen der psychologischen Diagnostik. VS Verlag für Sozialwissenschaften. https://doi.org/10.1007/978-3-531-93423-5"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "",
-    "text": "Diese Seite bündelt die Materialien zur Übung B.F.3 an der RPTU Kaiserslautern-Landau.\n\nFolien: die Folien jeder Sitzung als Präsentation (HTML).\nÜbungsheft: Aufgaben zu jedem Thema.\nR-Paket: Datensätze für die Aufgaben, installierbar in R.\n\nEin Link zur PDF-Version der Folien ist auf der Titelfolie."
-  },
-  {
-    "objectID": "package.html",
-    "href": "package.html",
-    "title": "R-Paket irtea",
-    "section": "",
-    "text": "Das Paket irtea enthält die Datensätze für die Aufgaben im Übungsheft und Funktionen zum Üben."
-  },
-  {
-    "objectID": "package.html#installation",
-    "href": "package.html#installation",
-    "title": "R-Paket irtea",
-    "section": "Installation",
-    "text": "Installation\ninstall.packages(\"pak\")\npak::pak(\"sbissantz/irtea\")\nHaben Sie irtea schon früher installiert, führen Sie pak::pak(\"sbissantz/irtea\") erneut aus, um die aktuelle Version zu erhalten; welche Version installiert ist, zeigt packageVersion(\"irtea\")."
-  },
-  {
-    "objectID": "package.html#datensätze",
-    "href": "package.html#datensätze",
-    "title": "R-Paket irtea",
-    "section": "Datensätze",
-    "text": "Datensätze\n\n\n\nDatensatz\nInhalt\nÜbungsheft\n\n\n\n\npersonality_items\nAntworten von 7 Personen auf 3 Items\nKapitel 1 & 2\n\n\ntest_anxiety\nAntworten von 2000 Personen auf 20 Items zur Prüfungsangst (simuliert)\nKapitel 8 & 9\n\n\nhmt_short\nAntworten von 800 Personen auf die sechs Aufgaben der Kurzform des Hagen Matrices Test, am Computer oder am Smartphone (simuliert)\nKapitel 11\n\n\n\nEinen Datensatz laden Sie mit:\ndata(personality_items, package = \"irtea\")"
-  },
-  {
-    "objectID": "package.html#funktionen",
-    "href": "package.html#funktionen",
-    "title": "R-Paket irtea",
-    "section": "Funktionen",
-    "text": "Funktionen\n\n\n\nFunktion\nZweck\nÜbungsheft\n\n\n\n\nsimulate_model()\nErzeugt Mittelwerte und Kovarianzmatrix von Items, die einem der fünf Messmodelle der Klassischen Testtheorie folgen; summary() zeigt die Parameter des Modells, plot() zeichnet es als Linien- oder Pfaddiagramm\nKapitel 13, Kapitel 14\n\n\nplay_roulette()\nQuiz in der Konsole: Erkennen Sie das Messmodell?\nKapitel 13, Kapitel 14\n\n\n\nDas Quiz starten Sie mit:\nirtea::play_roulette()\nVoreingestellt ist eine Runde; mit play_roulette(rounds = 5) spielen Sie fünf Runden hintereinander und erfahren am Ende, wie viele Messmodelle Sie richtig erkannt haben. Mit play_roulette(n_items = 4) spielen Sie nur mit vier Items, mit play_roulette(n = 300) mit simulierten Stichproben, in denen die Muster nur noch ungefähr gelten.\nMit plot() zeichnen Sie ein Messmodell als Liniendiagramm: links für jedes Item die Gerade mit den Antworten simulierter Personen, rechts deren Fehler. Mit plot(type = \"path\") zeichnen Sie es als Pfaddiagramm mit allen Parametern. Mit idealized = TRUE sind die Parameter fest gewählt, sodass sich das Muster des Modells leicht erkennen lässt:\nirtea::simulate_model(\"tau_equivalent\", idealized = TRUE) |&gt; plot()\nirtea::simulate_model(\"tau_equivalent\", idealized = TRUE) |&gt; plot(type = \"path\")\nKapitel 14 zeigt alle fünf Messmodelle in beiden Darstellungen."
-  },
-  {
-    "objectID": "slides/efa-inp.html#semesterübersicht",
-    "href": "slides/efa-inp.html#semesterübersicht",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Semesterübersicht",
-    "text": "Semesterübersicht\n\n\n\n\n\n\n\n\nNr.\nDatum\nThema\n\n\n\n\n1\nab 20.10.\nEinführung & Rechenkompetenzen\n\n\n2\nab 27.10.\nRechenkompetenzen\n\n\n3\nab 03.11.\nGütekriterien\n\n\n4\nab 10.11.\nSchritte der Testkonstruktion & Erstellung eines Testentwurfs\n\n\n\n\nLektürewoche\n\n\n5\nab 24.11.\nKlassische Testtheorie\n\n\n6\nab 01.12.\nDiagnostische Rechenkompetenzen I\n\n\n7\nab 08.12.\nItem-Response-Theorie\n\n\n8\nab 15.12.\nExploratorische Faktorenanalyse I\n\n\n\n\nWeihnachtsferien\n\n\n9\nab 05.01.\nExploratorische Faktorenanalyse II\n\n\n10\nab 12.01.\nItemanalyse I\n\n\n11\nab 19.01.\nItemanalyse II, Itemselektion und Testrevision\n\n\n12\nab 26.01.\nDiagnostische Rechenkompetenzen II\n\n\n13\nab 02.02.\nGütekriterien II"
-  },
-  {
-    "objectID": "slides/efa-inp.html#datenreduktion-vs.-struktursuche",
-    "href": "slides/efa-inp.html#datenreduktion-vs.-struktursuche",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Datenreduktion vs. Struktursuche",
-    "text": "Datenreduktion vs. Struktursuche\n\nDatenreduktion\n\nz. B. Hauptkomponentenanalyse\nz. B. Clusteranalyse\n\nStruktursuche\n\nz. B. explorative Likert-Skalierung\nz. B. Hauptachsenanalyse\nz. B. Maximum-Likelihood-Faktorenanalyse"
-  },
-  {
-    "objectID": "slides/efa-inp.html#faktorenanalyse-disclaimer",
-    "href": "slides/efa-inp.html#faktorenanalyse-disclaimer",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Faktorenanalyse: Disclaimer",
-    "text": "Faktorenanalyse: Disclaimer\n\nUnfortunately, factor analysis is frequently misunderstood and often misused. Some researchers appear to use factor analysis as a kind of divining rod, hoping to find gold hidden underneath tons of dirt. But there is nothing magical about the technique. . . . Factor analysis will yield meaningful results only when the research was meaningful to begin with. (Gregory, 2015, S. 165)"
-  },
-  {
-    "objectID": "slides/efa-inp.html#faktorenanalyse-ein-hürdenlauf",
-    "href": "slides/efa-inp.html#faktorenanalyse-ein-hürdenlauf",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Faktorenanalyse: ein Hürdenlauf",
-    "text": "Faktorenanalyse: ein Hürdenlauf\n\nExtraktionsproblem\nRotationsproblem\nAnzahl zu extrahierender Faktoren"
-  },
-  {
-    "objectID": "slides/efa-inp.html#minimal-voraussetzungen-der-faktorenanalyse",
-    "href": "slides/efa-inp.html#minimal-voraussetzungen-der-faktorenanalyse",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "(Minimal-)Voraussetzungen der Faktorenanalyse",
-    "text": "(Minimal-)Voraussetzungen der Faktorenanalyse\nIst die Daten- bzw. Korrelationsmatrix zur faktorenanalytischen Auswertung „geeignet“? Ansätze sind u.a.\n\nBartlett-Test\nKaiser-Meyer-Olkin-Kriterium"
-  },
-  {
-    "objectID": "slides/efa-inp.html#extraktionsproblem",
-    "href": "slides/efa-inp.html#extraktionsproblem",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Extraktionsproblem",
-    "text": "Extraktionsproblem\nWie ermittelt man die zur Reproduktion nötigen Faktoren/Komponenten? Ansätze sind u.a.\n\nBestimmung der Hauptkomponenten (PCA)\nIterative Bestimmung der Hauptachsen (PAF)\nSuche nach den plausibelsten Werten (MLFA)"
-  },
-  {
-    "objectID": "slides/efa-inp.html#rotationsproblem",
-    "href": "slides/efa-inp.html#rotationsproblem",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Rotationsproblem",
-    "text": "Rotationsproblem\nWie rotiert man die erhaltene Ladungsmatrix derart, dass eine möglichst einfach interpretierbare Lösung daraus hervorgeht? Ansätze sind u.a.\n\nVisuelle Rotation\nOrthogonale Rotation (z. B. Varimax)\nOblique Rotation (z. B. Oblimin)\n\nDie Entscheidung für eine Rotationsmethode sollte (weitgehend) auf Überlegungen zu Zwischenfaktorkorrelationen basieren!"
-  },
-  {
-    "objectID": "slides/efa-inp.html#problem-der-anzahl-zu-extrahierender-faktoren",
-    "href": "slides/efa-inp.html#problem-der-anzahl-zu-extrahierender-faktoren",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Problem der Anzahl zu extrahierender Faktoren",
-    "text": "Problem der Anzahl zu extrahierender Faktoren\nWie ermittle ich die Anzahl der zu extrahierenden Faktoren, ohne sie zu kennen? Ansätze sind u.a.\n\nKaiser-Guttman-Kriterium\nScree-Test\nHorns Parallelanalyse\nHull-Methode1\nBayesianische exploratorische Faktorenanalyse\n\n\n\n\n\nEine von zahlreichen Weiterentwicklungen der drei „klassischen Verfahren“ (Lorenzo-Seva et al., 2011; Timmerman et al., 2018)."
-  },
-  {
-    "objectID": "slides/efa-inp.html#übungen",
-    "href": "slides/efa-inp.html#übungen",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Übungen",
-    "text": "Übungen\nÜbungen zu diesem Thema: Übungsheft, Kapitel 8 & 9"
-  },
-  {
-    "objectID": "slides/efa-inp.html#literatur",
-    "href": "slides/efa-inp.html#literatur",
-    "title": "B.F.3 Übung zu Diagnostik/Testtheorie",
-    "section": "Literatur",
-    "text": "Literatur\n\n\nGregory, R. J. (2015). Psychological Testing: History, Principles, and Applications (7. Aufl.). Pearson.\n\n\nLorenzo-Seva, U., Timmerman, M. E., & Kiers, H. A. L. (2011). The Hull Method for Selecting the Number of Common Factors. Multivariate Behavioral Research, 46(2), 340–364. https://doi.org/10.1080/00273171.2011.564527\n\n\nTimmerman, M. E., Lorenzo-Seva, U., & Ceulemans, E. (2018). The Number of Factors Problem. In P. Irwing, T. Booth, & D. J. Hughes (Hrsg.), The Wiley Handbook of Psychometric Testing (S. 305–324). Wiley. https://doi.org/10.1002/9781118489772.ch11"
   },
   {
     "objectID": "slides/ctt-inp.html#semesterübersicht",
@@ -847,18 +924,18 @@
     "text": "Ent-R-tainment\nOhne idealized = TRUE zieht simulate_model() die Parameter zufällig, wie im Quiz. Mit set.seed() erhalten Sie bei jedem Aufruf dieselben Werte, mit n_items wählen Sie 3 bis 6 Items. x zeigt Mittelwerte und Kovarianzmatrix wie in Kapitel 13, summary(x) die gezogenen Parameter. summary() rundet auf zwei Dezimalstellen. Die Ladungen in diesem Beispiel haben mehr Stellen, daher ergeben die Formeln oben mit den gerundeten Werten die Tabelle nur ungefähr.\n\nset.seed(2026)\nx &lt;- simulate_model(\"essentially_tau_equivalent\", n_items = 4)\nx\n\n             x1   x2   x3   x4\nMittelwert 4.30 3.90 1.50 2.00\nx1         0.55               \nx2         0.40 0.70          \nx3         0.40 0.40 0.85     \nx4         0.40 0.40 0.40 0.95\n\nsummary(x)\n\nModell: essenziell tau-äquivalent\n\n   Achsenabschnitt Ladung Fehlervarianz\nx1            4.30   0.63          0.15\nx2            3.90   0.63          0.30\nx3            1.50   0.63          0.45\nx4            2.00   0.63          0.55\n\nx |&gt; plot(type = \"path\")\n\n\n\n\n\n\n\n\nEin zweites Beispiel zieht die Parameter eines tau-kongenerischen Modells mit vier Items:\n\nset.seed(30)\nx &lt;- simulate_model(\"tau_congeneric\", n_items = 4)\nx\n\n             x1   x2   x3   x4\nMittelwert 2.40 4.30 3.20 2.80\nx1         0.26               \nx2         0.40 1.20          \nx3         0.28 0.70 1.09     \nx4         0.32 0.80 0.56 0.99\n\nsummary(x)\n\nModell: tau-kongenerisch\n\n   Achsenabschnitt Ladung Fehlervarianz\nx1            2.40   0.40          0.10\nx2            4.30   1.00          0.20\nx3            3.20   0.70          0.60\nx4            2.80   0.80          0.35\n\n\n\nx |&gt; plot(type = \"path\")\n\n\n\n\n\n\n\n\n\nx |&gt; plot()\n\n\n\n\n\n\n\n\nDie Ladungen unterscheiden sich, deshalb sind die Geraden verschieden steil, am steilsten bei \\(x_2\\) mit \\(\\lambda_2 = 1.0\\), am flachsten bei \\(x_1\\) mit \\(\\lambda_1 = 0.4\\). In der Tabelle sind daher alle sechs Kovarianzen verschieden, etwa \\(0.7 \\cdot 0.8 = 0.56\\) für \\(x_3\\) und \\(x_4\\).\nMit n simuliert simulate_model() eine Stichprobe dieser Größe. Die Punkte im Liniendiagramm sind dann die Personen der Stichprobe, und die Muster des Modells gelten nur noch ungefähr.\n\nset.seed(2026)\nsimulate_model(\"essentially_tau_equivalent\", n_items = 4, n = 300) |&gt; plot()"
   },
   {
-    "objectID": "workbook/extras.html#zum-üben",
-    "href": "workbook/extras.html#zum-üben",
+    "objectID": "workbook/extras.html#ex-r-cise",
+    "href": "workbook/extras.html#ex-r-cise",
     "title": "14 Zusatzmaterial",
-    "section": "Zum Üben",
-    "text": "Zum Üben\nDas Quiz zeigt Mittelwerte und Kovarianzmatrix eines zufällig gezogenen Messmodells, und Sie bestimmen, welches Modell es ist. Sie starten es in R mit:\nirtea::play_roulette()\nBis zu Ihrer Antwort sieht eine Runde etwa so aus:\n\n\n             x1   x2   x3   x4   x5\nMittelwert 2.00 4.50 2.20 3.10 4.20\nx1         0.50                    \nx2         0.45 1.41               \nx3         0.30 0.54 0.86          \nx4         0.40 0.72 0.48 0.79     \nx5         0.20 0.36 0.24 0.32 0.56\n\nUm welches Messmodell handelt es sich?\n(a) parallel\n(b) essenziell parallel\n(c) tau-äquivalent\n(d) essenziell tau-äquivalent\n(e) tau-kongenerisch\nIhre Antwort (a bis e, q beendet): \n\n\nSie tippen den Buchstaben des Modells ein und drücken die Eingabetaste; das Quiz sagt Ihnen dann, ob Ihre Antwort richtig war, und begründet es. Voreingestellt ist eine Runde; mit irtea::play_roulette(rounds = 5) spielen Sie fünf Runden hintereinander. Weitere Optionen finden Sie auf der Seite R-Paket."
+    "section": "Ex-R-cise",
+    "text": "Ex-R-cise\nDas Quiz zeigt Mittelwerte und Kovarianzmatrix eines zufällig gezogenen Messmodells, und Sie bestimmen, welches Modell es ist. Sie starten es in R mit:\nirtea::play_roulette()\nBis zu Ihrer Antwort sieht eine Runde etwa so aus:\n\n\n             x1   x2   x3   x4   x5\nMittelwert 2.00 4.50 2.20 3.10 4.20\nx1         0.50                    \nx2         0.45 1.41               \nx3         0.30 0.54 0.86          \nx4         0.40 0.72 0.48 0.79     \nx5         0.20 0.36 0.24 0.32 0.56\n\nUm welches Messmodell handelt es sich?\n(a) parallel\n(b) essenziell parallel\n(c) tau-äquivalent\n(d) essenziell tau-äquivalent\n(e) tau-kongenerisch\nIhre Antwort (a bis e, q beendet): \n\n\nSie tippen den Buchstaben des Modells ein und drücken die Eingabetaste; das Quiz sagt Ihnen dann, ob Ihre Antwort richtig war, und begründet es. Voreingestellt ist eine Runde; mit irtea::play_roulette(rounds = 5) spielen Sie fünf Runden hintereinander. Weitere Optionen finden Sie auf der Seite R-Paket."
   },
   {
     "objectID": "workbook/irt-ex.html",
     "href": "workbook/irt-ex.html",
     "title": "7 Item-Response-Theorie",
     "section": "",
-    "text": "WichtigWork in Progress\n\n\n\nDieses Kapitel wird derzeit intern überarbeitet. Aufgaben, Daten und Lösungen können sich noch ändern. Bitte bearbeiten Sie die Aufgaben erst, wenn die Überarbeitung abgeschlossen ist und dieser Hinweis entfernt wurde.\nIn diesem Kapitel üben Sie das Rasch-Modell (Moosbrugger & Kelava, 2020). Sie berechnen von Hand Lösungswahrscheinlichkeiten, Likelihoods und die Testinformation für einen Test aus vier Items mit bekannten Itemparametern. In Aufgabe 4 sehen Sie, wie das Modell in R für einen echten Datensatz geschätzt werden kann, und lernen, den Output zu interpretieren."
+    "text": "In diesem Kapitel üben Sie das Rasch-Modell (Moosbrugger & Kelava, 2020). Sie berechnen von Hand Lösungswahrscheinlichkeiten, Likelihoods und die Testinformation für einen Test aus vier Items mit bekannten Itemparametern. In Aufgabe 4 sehen Sie, wie das Modell in R für einen echten Datensatz geschätzt werden kann, und lernen, den Output zu interpretieren."
   },
   {
     "objectID": "workbook/irt-ex.html#literatur",

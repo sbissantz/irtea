@@ -213,6 +213,10 @@ window.Quarto = {
  <span class="dropdown-text">06 Diagnostische Rechenkompetenzen I</span></a>
   </li>  
         <li>
+    <a class="dropdown-item" href="../slides/irt-inp.html">
+ <span class="dropdown-text">07 Item-Response-Theorie</span></a>
+  </li>  
+        <li>
     <a class="dropdown-item" href="../slides/efa-inp.html">
  <span class="dropdown-text">08 Exploratorische Faktorenanalyse</span></a>
   </li>  
@@ -312,19 +316,6 @@ window.Quarto = {
 </header>
 
 
-<div class="callout callout-style-default callout-important callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Wichtig</span>Work in Progress
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Dieses Kapitel wird derzeit intern überarbeitet. Aufgaben, Daten und Lösungen können sich noch ändern. Bitte bearbeiten Sie die Aufgaben erst, wenn die Überarbeitung abgeschlossen ist und dieser Hinweis entfernt wurde.</p>
-</div>
-</div>
 <p>In diesem Kapitel üben Sie das Rasch-Modell <span class="citation" data-cites="moosbrugger2020">(<a href="#ref-moosbrugger2020" role="doc-biblioref">Moosbrugger &amp; Kelava, 2020</a>)</span>. Sie berechnen von Hand Lösungswahrscheinlichkeiten, Likelihoods und die Testinformation für einen Test aus vier Items mit bekannten Itemparametern. In <a href="#exr-rasch-r" class="quarto-xref">Aufgabe&nbsp;4</a> sehen Sie, wie das Modell in R für einen echten Datensatz geschätzt werden kann, und lernen, den Output zu interpretieren.</p>
 <div id="exr-rasch-basics" class="theorem exercise">
 <p><span class="theorem-title"><strong>Aufgabe 1 (Lösungswahrscheinlichkeiten)</strong></span> Ein Test erfasst eine Fähigkeit mit vier Items, die dem Rasch-Modell folgen. Die Items sind bereits kalibriert:</p>
@@ -358,7 +349,7 @@ Tabelle&nbsp;1: Itemschwierigkeiten der vier Items
 </figure>
 </div>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -367,7 +358,7 @@ Tabelle&nbsp;1: Itemschwierigkeiten der vier Items
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><span class="math display">\[
 P_j(\theta) = \frac{e^{\theta - \beta_j}}{1 + e^{\theta - \beta_j}}
@@ -377,6 +368,25 @@ P_j(\theta) = \frac{e^{\theta - \beta_j}}{1 + e^{\theta - \beta_j}}
 </div>
 <ol type="a">
 <li>Welches der vier Items ist am leichtesten? Begründen Sie Ihre Antwort.</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tipp</span>Lösung
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Item 1: Es hat den kleinsten Schwierigkeitsparameter (<span class="math inline">\(\beta_1 = -1.20\)</span>).</p>
+</div>
+</div>
+</div>
+<ol start="2" type="a">
+<li>Eine Person hat die Fähigkeit <span class="math inline">\(\theta = 0\)</span>. Wie wahrscheinlich löst sie Item 3 <em>nicht</em>?</li>
 </ol>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
@@ -390,25 +400,6 @@ P_j(\theta) = \frac{e^{\theta - \beta_j}}{1 + e^{\theta - \beta_j}}
 </div>
 <div id="callout-3" class="callout-3-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Item 1: Es hat den kleinsten Schwierigkeitsparameter (<span class="math inline">\(\beta_1 = -1.20\)</span>).</p>
-</div>
-</div>
-</div>
-<ol start="2" type="a">
-<li>Eine Person hat die Fähigkeit <span class="math inline">\(\theta = 0\)</span>. Wie wahrscheinlich löst sie Item 3 <em>nicht</em>?</li>
-</ol>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tipp</span>Lösung
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-4" class="callout-4-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
 <p><span class="math inline">\(1 - P_3(0) = 0.57\)</span></p>
 </div>
 </div>
@@ -417,7 +408,7 @@ P_j(\theta) = \frac{e^{\theta - \beta_j}}{1 + e^{\theta - \beta_j}}
 <li>Eine Person hat genau die Fähigkeit <span class="math inline">\(\theta = \beta_4 = 1.40\)</span>. Wie wahrscheinlich löst sie Item 4?</li>
 </ol>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -426,14 +417,14 @@ P_j(\theta) = \frac{e^{\theta - \beta_j}}{1 + e^{\theta - \beta_j}}
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Hinweis: Sie müssen dafür nicht rechnen.</p>
 </div>
 </div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -442,7 +433,7 @@ P_j(\theta) = \frac{e^{\theta - \beta_j}}{1 + e^{\theta - \beta_j}}
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>0.50, denn bei <span class="math inline">\(\theta = \beta_j\)</span> ist <span class="math inline">\(P_j(\theta) = e^0 / (1 + e^0) = 0.50\)</span>.</p>
 </div>
@@ -464,6 +455,25 @@ P_j(\theta) = \frac{e^{\theta - \beta_j}}{1 + e^{\theta - \beta_j}}
 <li>Welche Grafik passt zu den vier Rasch-Items aus <a href="#tbl-rasch-b1" class="quarto-xref">Tabelle&nbsp;1</a>?</li>
 </ol>
 <div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tipp</span>Lösung
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Grafik A: parallele Kurven, die die Linie 0.5 an den Schwierigkeiten aus <a href="#tbl-rasch-b1" class="quarto-xref">Tabelle&nbsp;1</a> schneiden.</p>
+</div>
+</div>
+</div>
+<ol start="2" type="a">
+<li>Warum passen die beiden anderen Grafiken nicht?</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -474,25 +484,6 @@ P_j(\theta) = \frac{e^{\theta - \beta_j}}{1 + e^{\theta - \beta_j}}
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-7" class="callout-7-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Grafik A: parallele Kurven, die die Linie 0.5 an den Schwierigkeiten aus <a href="#tbl-rasch-b1" class="quarto-xref">Tabelle&nbsp;1</a> schneiden.</p>
-</div>
-</div>
-</div>
-<ol start="2" type="a">
-<li>Warum passen die beiden anderen Grafiken nicht?</li>
-</ol>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tipp</span>Lösung
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-8" class="callout-8-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ul>
 <li>B: Die Schwierigkeiten liegen an den falschen Stellen.</li>
@@ -584,7 +575,7 @@ Tabelle&nbsp;2: Antwortmuster von vier Personen
 <li>Berechnen Sie die Likelihood <span class="math inline">\(L(0)\)</span> und die Log-Likelihood <span class="math inline">\(\ell(0)\)</span> für das Muster von Person D.</li>
 </ol>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -593,7 +584,7 @@ Tabelle&nbsp;2: Antwortmuster von vier Personen
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-9" class="callout-9-contents callout-collapse collapse">
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><span class="math display">\[
 L(\theta_i) = \prod_{j=1}^{m} P_j(\theta_i)^{u_{ij}} \bigl(1 - P_j(\theta_i)\bigr)^{1 - u_{ij}}
@@ -606,6 +597,25 @@ L(\theta_i) = \prod_{j=1}^{m} P_j(\theta_i)^{u_{ij}} \bigl(1 - P_j(\theta_i)\big
 </div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tipp</span>Lösung
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-9" class="callout-9-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\(L(0) = 0.0252\)</span>, <span class="math inline">\(\ell(0) = -3.68\)</span></p>
+</div>
+</div>
+</div>
+<ol start="2" type="a">
+<li>Warum maximiert man in der Praxis meist die Log-Likelihood <span class="math inline">\(\ell(\theta)\)</span> statt der Likelihood <span class="math inline">\(L(\theta)\)</span>?</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -617,12 +627,12 @@ L(\theta_i) = \prod_{j=1}^{m} P_j(\theta_i)^{u_{ij}} \bigl(1 - P_j(\theta_i)\big
 </div>
 <div id="callout-10" class="callout-10-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><span class="math inline">\(L(0) = 0.0252\)</span>, <span class="math inline">\(\ell(0) = -3.68\)</span></p>
+<p><span class="math inline">\(L(\theta)\)</span> wird bei vielen Items extrem klein; <span class="math inline">\(\ell(\theta)\)</span> ist eine Summe, lässt sich stabil berechnen und hat ihr Maximum an derselben Stelle.</p>
 </div>
 </div>
 </div>
-<ol start="2" type="a">
-<li>Warum maximiert man in der Praxis meist die Log-Likelihood <span class="math inline">\(\ell(\theta)\)</span> statt der Likelihood <span class="math inline">\(L(\theta)\)</span>?</li>
+<ol start="3" type="a">
+<li>Ist <span class="math inline">\(L(-3)\)</span> für dasselbe Muster größer oder kleiner als <span class="math inline">\(L(0)\)</span>? Begründen Sie Ihre Antwort, ohne zu rechnen.</li>
 </ol>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
@@ -636,12 +646,12 @@ L(\theta_i) = \prod_{j=1}^{m} P_j(\theta_i)^{u_{ij}} \bigl(1 - P_j(\theta_i)\big
 </div>
 <div id="callout-11" class="callout-11-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><span class="math inline">\(L(\theta)\)</span> wird bei vielen Items extrem klein; <span class="math inline">\(\ell(\theta)\)</span> ist eine Summe, lässt sich stabil berechnen und hat ihr Maximum an derselben Stelle.</p>
+<p>Kleiner: Person D hat drei von vier Items gelöst, darunter die beiden schwersten. Eine Person mit so geringer Fähigkeit würde die meisten Items nicht lösen; das Muster passt deshalb noch schlechter zu <span class="math inline">\(\theta = -3\)</span> als zu <span class="math inline">\(\theta = 0\)</span>.</p>
 </div>
 </div>
 </div>
-<ol start="3" type="a">
-<li>Ist <span class="math inline">\(L(-3)\)</span> für dasselbe Muster größer oder kleiner als <span class="math inline">\(L(0)\)</span>? Begründen Sie Ihre Antwort, ohne zu rechnen.</li>
+<ol start="4" type="a">
+<li>Welche der vier Personen erhalten im Rasch-Modell denselben Schätzwert <span class="math inline">\(\hat{\theta}\)</span>? Begründen Sie Ihre Antwort.</li>
 </ol>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
@@ -654,25 +664,6 @@ L(\theta_i) = \prod_{j=1}^{m} P_j(\theta_i)^{u_{ij}} \bigl(1 - P_j(\theta_i)\big
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-12" class="callout-12-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Kleiner: Person D hat drei von vier Items gelöst, darunter die beiden schwersten. Eine Person mit so geringer Fähigkeit würde die meisten Items nicht lösen; das Muster passt deshalb noch schlechter zu <span class="math inline">\(\theta = -3\)</span> als zu <span class="math inline">\(\theta = 0\)</span>.</p>
-</div>
-</div>
-</div>
-<ol start="4" type="a">
-<li>Welche der vier Personen erhalten im Rasch-Modell denselben Schätzwert <span class="math inline">\(\hat{\theta}\)</span>? Begründen Sie Ihre Antwort.</li>
-</ol>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tipp</span>Lösung
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-13" class="callout-13-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>A und B sowie C und D: Sie haben denselben Summenwert, und der ist im Rasch-Modell suffizient für <span class="math inline">\(\theta\)</span>.</p>
 </div>
@@ -700,7 +691,7 @@ L(\theta_i) = \prod_{j=1}^{m} P_j(\theta_i)^{u_{ij}} \bigl(1 - P_j(\theta_i)\big
 </div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -709,7 +700,7 @@ L(\theta_i) = \prod_{j=1}^{m} P_j(\theta_i)^{u_{ij}} \bigl(1 - P_j(\theta_i)\big
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-14" class="callout-14-contents callout-collapse collapse">
+<div id="callout-13" class="callout-13-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>8 Personen.</p>
 </div>
@@ -722,7 +713,7 @@ L(\theta_i) = \prod_{j=1}^{m} P_j(\theta_i)^{u_{ij}} \bigl(1 - P_j(\theta_i)\big
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>rm1 <span class="ot">&lt;-</span> <span class="fu">mirt</span>(<span class="at">data =</span> raven, <span class="at">model =</span> <span class="dv">1</span>, <span class="at">itemtype =</span> ________)</span></code></pre></div><button title="In die Zwischenablage kopieren" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -731,7 +722,7 @@ L(\theta_i) = \prod_{j=1}^{m} P_j(\theta_i)^{u_{ij}} \bigl(1 - P_j(\theta_i)\big
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-15" class="callout-15-contents callout-collapse collapse">
+<div id="callout-14" class="callout-14-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><code>itemtype = "Rasch"</code>; außerdem z. B. <code>"2PL"</code>, <code>"3PL"</code> und <code>"4PL"</code>.</p>
 </div>
@@ -780,7 +771,7 @@ rav33 1  3.69 0 1</code></pre>
 </div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -789,7 +780,7 @@ rav33 1  3.69 0 1</code></pre>
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-16" class="callout-16-contents callout-collapse collapse">
+<div id="callout-15" class="callout-15-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>rav2 (<span class="math inline">\(\beta = -3.80\)</span>).</p>
 </div>
@@ -814,7 +805,7 @@ rav33 1  3.69 0 1</code></pre>
 </div>
 <p>Welche Normierung hat mirt hier vorgenommen? Begründen Sie Ihre Antwort mit den beiden Ausgaben.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -823,7 +814,7 @@ rav33 1  3.69 0 1</code></pre>
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-17" class="callout-17-contents callout-collapse collapse">
+<div id="callout-16" class="callout-16-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Normiert sind die Personen (<span class="math inline">\(\bar{\theta} = 0\)</span>), nicht die Items (<span class="math inline">\(\sum_j \beta_j = -31.51\)</span>).</p>
 </div>
@@ -842,7 +833,7 @@ rav33 1  3.69 0 1</code></pre>
 </div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -851,7 +842,7 @@ rav33 1  3.69 0 1</code></pre>
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-18" class="callout-18-contents callout-collapse collapse">
+<div id="callout-17" class="callout-17-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Von 0.50 geht man waagerecht zur Kurve und senkrecht hinunter zur <span class="math inline">\(\theta\)</span>-Achse und liest <span class="math inline">\(\beta \approx 1.0\)</span> ab.</p>
 </div>
@@ -883,7 +874,7 @@ rav33 1  3.69 0 1</code></pre>
 </div>
 <p>Warum erhalten alle diese Personen denselben Personenparameter?</p>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-19-contents" aria-controls="callout-19" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -892,7 +883,7 @@ rav33 1  3.69 0 1</code></pre>
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-19" class="callout-19-contents callout-collapse collapse">
+<div id="callout-18" class="callout-18-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Im Rasch-Modell ist der Summenwert suffizient für <span class="math inline">\(\theta\)</span>: Es zählt nur, <em>wie viele</em> Aufgaben gelöst wurden, nicht <em>welche</em>.</p>
 </div>
@@ -915,7 +906,7 @@ rav33 1  3.69 0 1</code></pre>
 </div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-20-contents" aria-controls="callout-20" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-19-contents" aria-controls="callout-19" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -924,7 +915,7 @@ rav33 1  3.69 0 1</code></pre>
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-20" class="callout-20-contents callout-collapse collapse">
+<div id="callout-19" class="callout-19-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Die ICC schneiden sich: Welche Aufgabe leichter ist, hängt von <span class="math inline">\(\theta\)</span> ab, und der Summenwert ist nicht mehr suffizient.</p>
 </div>
@@ -949,7 +940,7 @@ rav33 1  3.69 0 1</code></pre>
 </div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-21-contents" aria-controls="callout-21" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-20-contents" aria-controls="callout-20" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -958,7 +949,7 @@ rav33 1  3.69 0 1</code></pre>
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-21" class="callout-21-contents callout-collapse collapse">
+<div id="callout-20" class="callout-20-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Nur eingeschränkt: Zwischen rav27 (<span class="math inline">\(\beta = 1.98\)</span>) und rav30 (<span class="math inline">\(\beta = 3.19\)</span>) fehlen Aufgaben, und darüber liegen nur 6.</p>
 </div>
@@ -968,7 +959,7 @@ rav33 1  3.69 0 1</code></pre>
 <div id="exr-rasch-information" class="theorem exercise">
 <p><span class="theorem-title"><strong>Aufgabe 5 (Item- und Testinformation)</strong></span> Die folgenden Aufgaben beziehen sich wieder auf die vier Items aus <a href="#tbl-rasch-b1" class="quarto-xref">Tabelle&nbsp;1</a> (<span class="math inline">\(\beta_j = -1.20, -0.50, 0.30, 1.40\)</span>). Die Iteminformation <span class="math inline">\(I_j(\theta)\)</span> gibt an, wie genau Item <span class="math inline">\(j\)</span> Personen mit der Fähigkeit <span class="math inline">\(\theta\)</span> misst; die Testinformation <span class="math inline">\(I(\theta)\)</span> ist die Summe der Iteminformationen.</p>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-22-contents" aria-controls="callout-22" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-21-contents" aria-controls="callout-21" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -977,7 +968,7 @@ rav33 1  3.69 0 1</code></pre>
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-22" class="callout-22-contents callout-collapse collapse">
+<div id="callout-21" class="callout-21-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Im Rasch-Modell gilt für die Iteminformation (in anderen Modellen, z. B. dem 2PL-Modell, sieht die Formel anders aus):</p>
 <p><span class="math display">\[
@@ -990,7 +981,7 @@ I_j(\theta) = P_j(\theta) \cdot \bigl(1 - P_j(\theta)\bigr), \qquad I(\theta) = 
 <li>Eine Person hat die Fähigkeit <span class="math inline">\(\theta = -1\)</span>. Berechnen Sie für jedes der vier Items die Lösungswahrscheinlichkeit <span class="math inline">\(P_j(-1)\)</span> und die Iteminformation <span class="math inline">\(I_j(-1)\)</span>.</li>
 </ol>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-23-contents" aria-controls="callout-23" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-22-contents" aria-controls="callout-22" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -999,7 +990,7 @@ I_j(\theta) = P_j(\theta) \cdot \bigl(1 - P_j(\theta)\bigr), \qquad I(\theta) = 
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-23" class="callout-23-contents callout-collapse collapse">
+<div id="callout-22" class="callout-22-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <table class="caption-top table">
 <thead>
@@ -1044,7 +1035,7 @@ I_j(\theta) = P_j(\theta) \cdot \bigl(1 - P_j(\theta)\bigr), \qquad I(\theta) = 
 <li>Berechnen Sie die Testinformation <span class="math inline">\(I(-1)\)</span> für diese Person.</li>
 </ol>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-24-contents" aria-controls="callout-24" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-23-contents" aria-controls="callout-23" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1053,7 +1044,7 @@ I_j(\theta) = P_j(\theta) \cdot \bigl(1 - P_j(\theta)\bigr), \qquad I(\theta) = 
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-24" class="callout-24-contents callout-collapse collapse">
+<div id="callout-23" class="callout-23-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><span class="math inline">\(I(-1) = 0.25 + 0.24 + 0.17 + 0.07 = 0.73\)</span></p>
 </div>
@@ -1063,7 +1054,7 @@ I_j(\theta) = P_j(\theta) \cdot \bigl(1 - P_j(\theta)\bigr), \qquad I(\theta) = 
 <li>Berechnen Sie den Standardmessfehler <span class="math inline">\(s_e(-1)\)</span> für diese Person. Was bedeutet eine größere Testinformation für die Messung?</li>
 </ol>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-25-contents" aria-controls="callout-25" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-24-contents" aria-controls="callout-24" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1072,7 +1063,7 @@ I_j(\theta) = P_j(\theta) \cdot \bigl(1 - P_j(\theta)\bigr), \qquad I(\theta) = 
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-25" class="callout-25-contents callout-collapse collapse">
+<div id="callout-24" class="callout-24-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><span class="math display">\[
 s_e(\theta) = \frac{1}{\sqrt{I(\theta)}}
@@ -1081,7 +1072,7 @@ s_e(\theta) = \frac{1}{\sqrt{I(\theta)}}
 </div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-26-contents" aria-controls="callout-26" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-25-contents" aria-controls="callout-25" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1090,7 +1081,7 @@ s_e(\theta) = \frac{1}{\sqrt{I(\theta)}}
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-26" class="callout-26-contents callout-collapse collapse">
+<div id="callout-25" class="callout-25-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><span class="math inline">\(s_e(-1) = 1.17\)</span>; je größer die Testinformation, desto kleiner der Standardmessfehler.</p>
 </div>
@@ -1109,7 +1100,7 @@ s_e(\theta) = \frac{1}{\sqrt{I(\theta)}}
 </div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-27-contents" aria-controls="callout-27" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-26-contents" aria-controls="callout-26" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1118,7 +1109,7 @@ s_e(\theta) = \frac{1}{\sqrt{I(\theta)}}
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-27" class="callout-27-contents callout-collapse collapse">
+<div id="callout-26" class="callout-26-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><span class="math inline">\(\theta = 0\)</span>: Dort tragen alle vier Items deutlich zur Information bei (jede Kurve liegt bei mindestens <span class="math inline">\(0.16\)</span>). Bei <span class="math inline">\(\theta = -3\)</span> und <span class="math inline">\(\theta = 2\)</span> tragen nur die Items mit nahe gelegener Schwierigkeit nennenswert bei.</p>
 </div>
